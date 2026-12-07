@@ -1,0 +1,57 @@
+/* Chispa UI · Globo de carga */
+.ch-bal {
+  --s1: #cfe8ff; --s2: #eaf5ff; --s3: #fff7f0; --zone: #ffffffd6; --zk: #1e3a56; --zs: #4f6b85; --zl: #9cc3e6; --cl: #fff;
+  background: linear-gradient(180deg, var(--s1) 0, var(--s2) 55%, var(--s3) 100%);
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 18px 20px;
+}
+.ch-bal[data-skin="noche"] {
+  --s1: #0a1230; --s2: #1b2356; --s3: #2d2a63; --zone: #ffffff14; --zk: #eef2ff; --zs: #aab4d6; --zl: #5a66a8; --cl: #ffffff16;
+}
+.ch-bal-cloud { position: absolute; background: var(--cl); border-radius: 999px; animation: ch-bal-drift 26s linear infinite alternate; }
+.ch-bal-cloud::before, .ch-bal-cloud::after { content: ""; position: absolute; background: var(--cl); border-radius: 50%; }
+.ch-bal-cloud::before { width: 46%; height: 150%; left: 16%; top: -70%; }
+.ch-bal-cloud::after { width: 36%; height: 120%; left: 48%; top: -45%; }
+@keyframes ch-bal-drift { from { transform: translateX(-40px); } to { transform: translateX(60px); } }
+.ch-bal-moon {
+  position: absolute; top: 56px; right: 22px; width: 44px; height: 44px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fffbe6, #e9d7a0); box-shadow: 0 0 30px #fff3c060;
+}
+.ch-bal-stars { position: absolute; inset: 0; pointer-events: none; }
+.ch-bal-w { position: relative; width: 150px; height: 262px; margin-bottom: -6px; z-index: 2; }
+.ch-bal-w svg { width: 100%; height: 100%; overflow: visible; transform-origin: 75px 262px; animation: ch-bal-sway var(--sw, 3.2s) ease-in-out infinite alternate; }
+@keyframes ch-bal-sway { from { rotate: -3deg; } to { rotate: 3deg; } }
+.ch-bal-g { transform-origin: 60px 152px; }
+.ch-bal-pct { font: 700 22px "Space Grotesk", sans-serif; fill: #fff; }
+.ch-bal-drop {
+  position: relative; z-index: 3; width: min(100%, 360px); border: 2px dashed var(--zl); background: var(--zone); border-radius: 16px;
+  padding: 14px 16px; display: grid; gap: 2px; text-align: center; cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s, opacity 0.3s; color: var(--zk);
+}
+.ch-bal-drop b { font: 700 16px "Space Grotesk", sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ch-bal-drop > span { font-size: 14px; color: var(--zs); }
+.ch-bal-drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.ch-bal-drop.is-over { border-color: var(--ac); transform: scale(1.03); }
+.ch-bal-drop.is-busy { pointer-events: none; }
+.ch-bal-bar { height: 6px; border-radius: 6px; background: #9cc3e640; overflow: hidden; margin-top: 6px; display: none; }
+.ch-bal-bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--ac-l), var(--ac)); border-radius: 6px; }
+.ch-bal-drop.is-busy .ch-bal-bar { display: block; }
+.ch-bal-drop.is-err { animation: ch-shk 0.4s; border-color: #d63031; }
+.ch-bal-try {
+  position: absolute; top: 12px; right: 12px; z-index: 4; border: 1px solid var(--zl); background: var(--zone); color: var(--zk);
+  border-radius: 999px; padding: 7px 12px; font-weight: 600; font-size: 14px; cursor: pointer; min-height: 38px;
+}
+.ch-bal-ok {
+  position: absolute; inset: 0; margin: auto; width: min(290px, 86%); height: max-content; background: #fff; border-radius: 20px;
+  padding: 22px; text-align: center; box-shadow: 0 20px 50px #1e3a5629; z-index: 6; display: grid; gap: 6px; justify-items: center;
+  opacity: 0; transform: scale(0.8); pointer-events: none; transition: 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.ch-bal-ok.is-on { opacity: 1; transform: none; pointer-events: auto; }
+.ch-bal-ok svg { width: 58px; height: 58px; }
+.ch-bal-ok .ch-ck { stroke-dasharray: 40; stroke-dashoffset: 40; transition: stroke-dashoffset 0.5s 0.25s; }
+.ch-bal-ok.is-on .ch-ck { stroke-dashoffset: 0; }
+.ch-bal-ok b { font: 700 18px "Space Grotesk", sans-serif; color: #13293d; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ch-bal-ok span { font-size: 14px; color: #5d7186; }
+.ch-bal-ok button { margin-top: 6px; border: 0; border-radius: 10px; background: #13293d; color: #fff; padding: 9px 16px; font-weight: 600; cursor: pointer; min-height: 42px; }
+.ch-bal .ch-hint { color: var(--zk); opacity: 0.8; top: 16px; right: auto; max-width: calc(100% - 210px); }
+.ch-bal-air { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #ffffffcc; pointer-events: none; z-index: 2; }
+@media (max-width: 420px) { .ch-bal .ch-hint { display: none; } }

@@ -1,0 +1,23 @@
+/* Chispa UI · Verificación en terminal */
+.ch-term {
+  --tb: #e8e4d8; --tw: #fdf6e3; --tt: #eee8d5; --tk: #586e75; --tg: #2aa198; --tr: #dc322f; --tm: #93a1a1;
+  background: var(--tb); display: grid; place-items: center; padding: 16px;
+}
+.ch-term[data-skin="noche"] { --tb: #06080c; --tw: #0d1117; --tt: #161b22; --tk: #c9d1d9; --tg: #3fb950; --tr: #f85149; --tm: #6e7681; }
+.ch-term-win {
+  width: min(460px, 100%); height: 330px; border-radius: 12px; background: var(--tw); box-shadow: 0 20px 40px #0003;
+  overflow: hidden; display: flex; flex-direction: column; border: 1px solid #00000014;
+}
+.ch-term-bar { display: flex; align-items: center; gap: 7px; padding: 9px 12px; background: var(--tt); font: 500 13px "JetBrains Mono", monospace; color: var(--tm); }
+.ch-term-bar i { width: 11px; height: 11px; border-radius: 50%; }
+.ch-term-bar span { flex: 1; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ch-term-bar button { border: 0; background: none; color: var(--tm); font: 600 13px Inter, sans-serif; cursor: pointer; }
+.ch-term-body { flex: 1; padding: 12px 14px; font: 500 13.5px/1.6 "JetBrains Mono", monospace; color: var(--tk); overflow: auto; }
+.ch-term-body > div { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ch-term-body .is-p { color: var(--ac); }
+.ch-term-body .is-g { color: var(--tg); }
+.ch-term-body .is-r { color: var(--tr); }
+.ch-term-body .is-m { color: var(--tm); }
+.ch-term-in { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ch-term-in input { border: 0; background: transparent; color: var(--tk); font: 600 16px "JetBrains Mono", monospace; width: 8ch; caret-color: var(--ac); padding: 0; letter-spacing: 0.1em; }
+.ch-term-in input:focus { outline: none; }

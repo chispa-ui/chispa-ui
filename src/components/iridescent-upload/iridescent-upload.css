@@ -1,0 +1,30 @@
+/* Chispa UI · Carga en vidrio iridiscente */
+.ch-iru { display: grid; place-items: center; padding: 16px; }
+.ch-iru-c { position: relative; width: min(380px, 100%); border-radius: 28px; padding: 16px; display: grid; gap: 10px; z-index: 2; }
+.ch-iru-c h4 { font-size: 20px; }
+.ch-iru-dz { position: relative; border-radius: 20px; padding: 12px; display: grid; justify-items: center; gap: 6px; text-align: center; cursor: pointer; transition: transform 0.25s; }
+.ch-iru-dz.is-over { transform: scale(1.03); }
+.ch-iru-dz input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.ch-iru-orb {
+  width: 46px; height: 46px; border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fff, color-mix(in srgb, var(--ac) 50%, #c4b5fd) 70%);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--ac) 30%, transparent); display: grid; place-items: center; color: #fff;
+}
+.ch-iru-dz b { font-size: 15px; }
+.ch-iru-dz > span:last-child { font-size: 13px; color: var(--is); }
+.ch-iru-list { display: grid; gap: 8px; }
+.ch-iru-row { border-radius: 16px; padding: 9px 12px; display: grid; gap: 6px; }
+.ch-iru-row .ch-iru-t { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.ch-iru-t b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ch-iru-t span { color: var(--is); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ch-iru-p { height: 10px; border-radius: 999px; background: #ffffff50; overflow: hidden; box-shadow: inset 0 1px 2px #0000001a; }
+.ch-iru-p i {
+  display: block; height: 100%; width: 0; border-radius: 999px;
+  background: linear-gradient(90deg, #f0abfc, var(--ac), #93c5fd, #f0abfc); background-size: 200% 100%;
+  animation: ch-iru-shine 2s linear infinite; box-shadow: inset 0 1px 0 #ffffffa0;
+}
+@keyframes ch-iru-shine { to { background-position: -200% 0; } }
+.ch-iru-row.is-done .ch-iru-t span { color: #16a34a; font-weight: 700; }
+.ch-iru-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--is); }
+.ch-iru-foot button { border: 0; border-radius: 999px; background: var(--ik); color: #fff; font-weight: 600; padding: 9px 16px; cursor: pointer; min-height: 40px; }
+.ch-iru[data-skin="noche"] .ch-iru-foot button { background: #fff; color: #1e1b3a; }

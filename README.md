@@ -1,0 +1,135 @@
+<p align="center">
+  <img src="docs/logo.png" width="96" alt="Chispa UI">
+</p>
+
+<h1 align="center">Chispa UI</h1>
+
+<p align="center">
+  Componentes animados para React y Tailwind, hechos en México.<br>
+  Cada uno se mueve como un objeto real, trae versión de día y de noche, y se pinta con el color de tu marca.
+</p>
+
+<p align="center">
+  <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6">
+  <img alt="Tailwind 4" src="https://img.shields.io/badge/Tailwind-4-38bdf8">
+  <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-16a34a">
+</p>
+
+---
+
+## Componentes gratis
+
+Seis componentes de la colección **Archivos y formularios**, dos de cada familia.
+
+| | |
+|:---:|:---:|
+| <img src="docs/gifs/bote-que-traga.gif" width="400" alt="Bote que traga"><br>**Bote que traga** · Ilustrados<br><sub>Arrastra archivos al bote: la tapa se abre, el papel arrugado lo llena y al final se vacía y cae limpio.</sub> | <img src="docs/gifs/globo-de-carga.gif" width="400" alt="Globo de carga"><br>**Globo de carga** · Ilustrados<br><sub>El globo se infla con el progreso de la subida y revienta en confeti al 100%.</sub> |
+| <img src="docs/gifs/codigo-matriz-de-puntos.gif" width="400" alt="Código en matriz de puntos"><br>**Código en matriz de puntos** · Premium<br><sub>Cada dígito se enciende punto por punto, como un marcador LED.</sub> | <img src="docs/gifs/verificacion-en-terminal.gif" width="400" alt="Verificación en terminal"><br>**Verificación en terminal** · Premium<br><sub>El código se pide en una consola que escribe sola, con barra de progreso en texto.</sub> |
+| <img src="docs/gifs/carga-vidrio-iridiscente.gif" width="400" alt="Carga en vidrio iridiscente"><br>**Carga en vidrio iridiscente** · Efectos<br><sub>Vidrio líquido sobre un fondo tornasol, con barras que brillan como nácar.</sub> | <img src="docs/gifs/codigo-en-particulas.gif" width="400" alt="Código en partículas"><br>**Código en partículas**  · Efectos<br><sub>Miles de partículas forman cada dígito y se vuelven palomita al verificar.</sub> |
+
+## Pruébalos en tu máquina
+
+```bash
+git clone https://github.com/chispa-ui/chispa-ui.git
+cd chispa-ui
+npm install
+npm run dev
+```
+
+Abre la dirección que aparece en la terminal. Ahí puedes cambiar cada componente entre día y noche, probar seis colores y encender el sonido.
+
+## Úsalos en tu proyecto
+
+Chispa UI funciona estilo "copia y pega": el código queda en tu proyecto y lo puedes modificar a tu gusto.
+
+**1. Copia estas carpetas** a tu proyecto, por ejemplo en `src/chispa/`:
+
+```
+src/lib/          utilidades compartidas (sonido, confeti, partículas)
+src/styles/       estilos base
+src/components/   copia solo los componentes que vayas a usar
+```
+
+**2. Importa los estilos base una vez**, en `main.tsx` o en el `layout.tsx` de Next.js:
+
+```tsx
+import "./chispa/styles/chispa.css";
+```
+
+**3. Carga las tipografías** (Inter, Space Grotesk y JetBrains Mono). En HTML:
+
+```html
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+```
+
+**4. Úsalos:**
+
+```tsx
+import { BalloonUpload } from "./chispa/components/balloon-upload/BalloonUpload";
+
+export function SubirContrato() {
+  return (
+    <BalloonUpload
+      className="h-[440px] rounded-3xl"
+      accent="#2563eb"
+      skin="noche"
+      upload={async (file, onProgress) => {
+        // sube el archivo a tu servidor y reporta el avance
+        await subirConProgreso(file, onProgress);
+      }}
+      onComplete={(f) => console.log("Listo:", f.name)}
+    />
+  );
+}
+```
+
+### Props que comparten todos
+
+| Prop | Tipo | Qué hace |
+|---|---|---|
+| `accent` | `string` | Color de marca. El tono claro y el oscuro se calculan solos. |
+| `skin` | `"dia" \| "noche"` | Versión de día o de noche. |
+| `className` | `string` | Clases de Tailwind para el contenedor. Dale una altura, por ejemplo `h-[440px]`. |
+| `labels` | `object` | Todos los textos, por si quieres cambiarlos o traducirlos. |
+
+### Cada componente
+
+| Componente | Props principales |
+|---|---|
+| `TrashBin` | `files`, `onDelete`, `onRestore`, `onEmpty`, `loop` |
+| `BalloonUpload` | `upload`, `onComplete`, `maxSize`, `accept`, `showDemo` |
+| `LedOtp` | `length`, `onVerify`, `onResend`, `resendSeconds`, `destination` |
+| `TerminalVerify` | `length`, `onVerify`, `maxTries`, `command`, `destination`, `welcome` |
+| `IridescentUpload` | `upload`, `onComplete`, `maxRows`, `multiple`, `accept` |
+| `ParticleCode` | `length`, `onVerify`, `onSuccess`, `successColor` |
+
+`onVerify` recibe el código y devuelve `true` o `false` (también puede ser una promesa). Si no lo pasas, el componente funciona en modo demo con un código de prueba visible.
+
+`upload` recibe el archivo y una función `onProgress(0..100)`. Si no lo pasas, el progreso es simulado y el archivo no sale del navegador.
+
+### Sonido
+
+Los sonidos se sintetizan en el navegador, sin archivos de audio. Están apagados por defecto:
+
+```tsx
+import { setSoundEnabled } from "./chispa/lib/sound";
+
+<button onClick={() => setSoundEnabled(true)}>Encender sonido</button>
+```
+
+### Accesibilidad
+
+- Funcionan con teclado y lector de pantalla.
+- Si la persona pidió reducir el movimiento en su sistema, las animaciones se apagan y todo sigue funcionando.
+- Los componentes de Next.js ya traen `"use client"`.
+
+## Chispa UI Pro
+
+La colección completa de **Archivos y formularios** tiene 43 componentes, entre ellos una caja fuerte con perilla, una maleta que se empaca, un captcha de perro, una tarjeta 3D para pagos y una contraseña de cromo líquido. Vienen más colecciones: botones, tarjetas, navegación y tablas.
+
+La versión Pro abre muy pronto.
+
+## Licencia
+
+[MIT](LICENSE). Úsalos en proyectos personales y comerciales.

@@ -1,0 +1,36 @@
+/* Chispa UI · fondo tornasol, anillos de cristal, burbujas y vidrio líquido (familia Efectos) */
+.ch-irid {
+  --i1: #f5d0fe; --i2: #c7d2fe; --i3: #a5f3fc; --i4: #fbcfe8; --ik: #1e1b3a; --is: #5b5784; --ig: #ffffff59; --ib: #ffffffb3;
+  background:
+    radial-gradient(60% 60% at 15% 20%, var(--i1), transparent 70%),
+    radial-gradient(55% 55% at 85% 25%, var(--i2), transparent 70%),
+    radial-gradient(60% 60% at 70% 90%, var(--i3), transparent 70%),
+    radial-gradient(50% 50% at 20% 85%, color-mix(in srgb, var(--ac) 40%, var(--i4)), transparent 70%),
+    #eef0ff;
+  background-size: 140% 140%;
+  animation: ch-irbg 14s ease-in-out infinite alternate;
+  color: var(--ik);
+}
+.ch-irid[data-skin="noche"] {
+  --i1: #5b2a86; --i2: #2b3a8f; --i3: #0e5a6e; --i4: #7a2a5e; --ik: #f3f0ff; --is: #c3bde6; --ig: #ffffff14; --ib: #ffffff33;
+  background-color: #0d0b1e;
+}
+@keyframes ch-irbg { to { background-position: 100% 100%; } }
+.ch-gring {
+  position: absolute; border-radius: 50%; border: 26px solid transparent;
+  background: conic-gradient(from 0deg, #ffffff90, #c4b5fd80, #93c5fd80, #f0abfc80, #ffffff90) border-box;
+  -webkit-mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0);
+  mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0);
+  opacity: 0.75; animation: ch-rot 30s linear infinite; pointer-events: none;
+}
+.ch-bub {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 30% 28%, #fff 0 12%, #ffffff40 30%, #c4b5fd30 60%, #ffffff70 100%);
+  box-shadow: inset -4px -6px 12px #a5b4fc60, 0 6px 18px #6366f122;
+  animation: ch-flt 4s ease-in-out infinite alternate;
+}
+.ch-glass {
+  background: var(--ig); border: 1px solid var(--ib);
+  backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 #ffffffb0, 0 20px 50px #4338ca1a;
+}

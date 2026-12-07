@@ -1,0 +1,92 @@
+/* Chispa UI · base compartida
+   Importa este archivo una vez en tu app (por ejemplo en main.tsx o layout.tsx). */
+
+.ch {
+  --ac: #ff4d2e;
+  --ac-l: color-mix(in srgb, var(--ac) 42%, #fff);
+  --ac-d: color-mix(in srgb, var(--ac) 70%, #000);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.ch *,
+.ch *::before,
+.ch *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.ch h4 {
+  font-family: "Space Grotesk", Inter, sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: 0;
+}
+.ch button,
+.ch input,
+.ch textarea,
+.ch select {
+  font: inherit;
+}
+.ch :focus-visible {
+  outline: 3px solid var(--ac);
+  outline-offset: 2px;
+}
+.ch-hint {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  right: 16px;
+  z-index: 5;
+  font-size: 14px;
+  font-weight: 600;
+  pointer-events: none;
+  margin: 0;
+}
+/* Elementos que solo se ven de noche */
+.ch .ch-night {
+  display: none;
+}
+.ch[data-skin="noche"] .ch-night {
+  display: block;
+}
+.ch-stars i {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  animation: ch-tw 2.6s ease-in-out infinite alternate;
+}
+.ch-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+@keyframes ch-tw {
+  from { opacity: 0.15; }
+  to { opacity: 0.95; }
+}
+@keyframes ch-shk {
+  25% { translate: -7px 0; }
+  75% { translate: 7px 0; }
+}
+@keyframes ch-rot {
+  to { transform: rotate(1turn); }
+}
+@keyframes ch-flt {
+  to { transform: translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ch *,
+  .ch *::before,
+  .ch *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

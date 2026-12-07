@@ -1,0 +1,15 @@
+/* Chispa UI · Código en partículas */
+.ch-pco {
+  background: radial-gradient(70% 60% at 50% 40%, #10131c, #000); color: #f2f2f2;
+  display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 0 16px 18px; gap: 8px;
+}
+.ch-pco[data-skin="dia"] { background: radial-gradient(70% 60% at 50% 40%, #ffffff, #e9ebf0); color: #111; }
+.ch-pco canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ch-pco-boxes { display: flex; gap: 8px; z-index: 2; }
+.ch-pco-boxes input {
+  width: 46px; height: 52px; border-radius: 12px; border: 1px solid #ffffff2a; background: #ffffff0d; color: inherit;
+  text-align: center; font: 600 22px "Space Grotesk", sans-serif; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.ch-pco[data-skin="dia"] .ch-pco-boxes input { border-color: #0000001f; background: #ffffffb0; }
+.ch-pco-boxes input:focus { outline: none; border-color: var(--ac); box-shadow: 0 0 18px color-mix(in srgb, var(--ac) 50%, transparent); }
+.ch-pco-m { z-index: 2; margin: 0; font-size: 13px; opacity: 0.75; text-align: center; min-height: 18px; }

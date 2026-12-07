@@ -1,0 +1,66 @@
+/* Chispa UI · Bote que traga */
+.ch-trash {
+  --b1: #fbf9f5; --b2: #e9e1d3; --fc2: #fff; --fk: #2b2419; --fs: #8b7d68; --fl: #eee6d8; --hn: #7a6a52;
+  background: radial-gradient(120% 80% at 70% 100%, var(--b2) 0, var(--b1) 70%);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  padding: 44px 18px 56px;
+  gap: 10px;
+}
+.ch-trash[data-skin="noche"] {
+  --b1: #15171c; --b2: #2c313b; --fc2: #23272f; --fk: #eef0f4; --fs: #9aa3b2; --fl: #343a46; --hn: #9aa3b2;
+}
+.ch-trash .ch-lamp { position: absolute; inset: 0; background: radial-gradient(38% 55% at 74% 58%, #ffe2a030, transparent 70%); pointer-events: none; }
+.ch-trash .ch-hint { color: var(--hn); }
+.ch-trash-files { display: grid; gap: 14px; justify-items: start; z-index: 3; }
+.ch-trash-file {
+  position: relative; display: flex; align-items: center; gap: 10px; background: var(--fc2); border-radius: 14px;
+  padding: 10px 8px 10px 10px; width: 100%; max-width: 215px; box-shadow: 0 1px 0 #0000000d, 0 6px 16px #5a46281a;
+  cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; border: 1px solid var(--fl);
+}
+.ch-trash-file::before {
+  content: ""; position: absolute; inset: 4px -4px -5px 4px; border-radius: 14px; background: var(--fc2);
+  border: 1px solid var(--fl); z-index: -1; opacity: 0.7;
+}
+.ch-trash-file.is-drag { cursor: grabbing; box-shadow: 0 26px 44px #00000040; z-index: 20; }
+.ch-trash-file.is-gone { visibility: hidden; }
+.ch-trash-ic {
+  position: relative; flex: none; width: 34px; height: 42px; border-radius: 5px; background: var(--fc);
+  clip-path: polygon(0 0, 70% 0, 100% 24%, 100% 100%, 0 100%); display: grid; place-items: end center; padding-bottom: 5px;
+}
+.ch-trash-ic::after { content: ""; position: absolute; top: 0; right: 0; width: 30%; height: 24%; background: #ffffff70; }
+.ch-trash-ic span { font: 700 10px Inter, sans-serif; color: #fff; }
+.ch-trash-fn { display: grid; line-height: 1.25; flex: 1; }
+.ch-trash-fn b { font-size: 14px; color: var(--fk); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ch-trash-fn small { font-size: 13px; color: var(--fs); }
+.ch-trash-del {
+  flex: none; width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--fl); background: transparent;
+  color: var(--fs); cursor: pointer; display: grid; place-items: center;
+}
+.ch-trash-del:hover { color: var(--ac); border-color: var(--ac); }
+.ch-trash-can { justify-self: center; width: min(170px, 100%); position: relative; }
+.ch-trash-can svg { width: 100%; overflow: visible; display: block; }
+.ch-trash-lid { transform-origin: 140px 62px; transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1); }
+.ch-trash-can.is-open .ch-trash-lid { transform: rotate(-36deg); }
+.ch-trash-hole, .ch-trash-ring { opacity: 0; transition: opacity 0.2s; }
+.ch-trash-can.is-open .ch-trash-hole, .ch-trash-can.is-open .ch-trash-ring { opacity: 1; }
+.ch-trash-can.is-open .ch-trash-body { animation: ch-trash-breathe 0.9s ease-in-out infinite alternate; }
+@keyframes ch-trash-breathe { to { transform: scale(1.03, 1.015); } }
+.ch-trash-body { transform-origin: 80px 200px; }
+.ch-trash-ball { transform: scale(0); transform-box: fill-box; transform-origin: center; transition: transform 0.5s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.ch-trash-ball.is-on { transform: scale(1); }
+.ch-trash-toast {
+  position: absolute; left: 50%; bottom: 14px; transform: translate(-50%, 20px); opacity: 0; background: #2b2419; color: #fff;
+  border-radius: 12px; padding: 8px 8px 8px 14px; font-size: 14px; display: flex; gap: 10px; align-items: center;
+  white-space: nowrap; transition: 0.35s cubic-bezier(0.3, 1.4, 0.5, 1); z-index: 10; max-width: 92%; pointer-events: none;
+}
+.ch-trash-toast.is-on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.ch-trash-toast span { overflow: hidden; text-overflow: ellipsis; }
+.ch-trash-toast button { border: 0; border-radius: 8px; background: var(--ac); color: #fff; font-weight: 700; padding: 6px 10px; cursor: pointer; }
+@media (max-width: 520px) {
+  .ch-trash { grid-template-columns: minmax(0, 1fr) 108px; padding-inline: 12px; gap: 6px; }
+  .ch-trash-file { gap: 8px; padding: 8px 6px 8px 8px; }
+  .ch-trash-ic { width: 28px; height: 36px; }
+  .ch-trash-del { width: 30px; height: 30px; }
+}

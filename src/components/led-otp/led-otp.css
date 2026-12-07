@@ -1,0 +1,33 @@
+/* Chispa UI · Código en matriz de puntos */
+.ch-led {
+  --bgk: #0b0b0c; --bgk2: #1a1a1d; --off: #252528; --tx: #f1f1f1; --sb: #8b8b92; --cb: #ffffff07; --cl: #ffffff12;
+  background: radial-gradient(80% 70% at 50% 40%, var(--bgk2), var(--bgk));
+  display: grid; place-items: center; color: var(--tx);
+}
+.ch-led[data-skin="dia"] {
+  --bgk: #e9e9e4; --bgk2: #ffffff; --off: #d6d6d1; --tx: #18181b; --sb: #66666d; --cb: #00000005; --cl: #00000012;
+}
+.ch-led-c { display: grid; justify-items: center; gap: 10px; text-align: center; padding: 0 12px; }
+.ch-led-c h4 { font-size: 22px; }
+.ch-led-c p { margin: 0; color: var(--sb); font-size: 14px; }
+.ch-led-w { position: relative; display: block; cursor: text; margin: 6px 0; }
+.ch-led-w input { position: absolute; inset: 0; opacity: 0; font-size: 16px; width: 100%; cursor: text; }
+.ch-led-cells { display: flex; gap: 8px; align-items: center; }
+.ch-led-sep { width: 6px; height: 3px; border-radius: 2px; background: var(--off); }
+.ch-led-cell { padding: 8px; border-radius: 10px; background: var(--cb); border: 1px solid var(--cl); display: grid; grid-template-columns: repeat(5, 5px); gap: 2px; transition: border-color 0.2s; }
+.ch-led-cell i { width: 5px; height: 5px; border-radius: 50%; background: var(--off); transition: background 0.15s, box-shadow 0.15s; }
+.ch-led-cell i.is-on { background: var(--ac); box-shadow: 0 0 6px var(--ac); }
+.ch-led-w.is-focus .ch-led-cell.is-cur { border-color: var(--ac); animation: ch-led-cur 1s steps(1) infinite; }
+@keyframes ch-led-cur { 50% { border-color: var(--cl); } }
+.ch-led-w.is-ok .ch-led-cell i.is-on { background: #3ddc84; box-shadow: 0 0 6px #3ddc84; }
+.ch-led-w.is-bad .ch-led-cell i.is-on { background: #ff4d4d; box-shadow: 0 0 6px #ff4d4d; }
+.ch-led-w.is-bad .ch-led-cells { animation: ch-shk 0.4s; }
+.ch-led-m { font-size: 14px; }
+.ch-led-m button { border: 0; background: none; color: var(--tx); font-weight: 700; text-decoration: underline; cursor: pointer; padding: 4px; }
+.ch-led-m button:disabled { color: var(--sb); text-decoration: none; cursor: default; }
+.ch-led-c small { font-size: 13px; color: var(--sb); }
+@media (max-width: 520px) {
+  .ch-led-cell { padding: 6px; grid-template-columns: repeat(5, 4px); }
+  .ch-led-cell i { width: 4px; height: 4px; }
+  .ch-led-cells { gap: 5px; }
+}
