@@ -1,0 +1,35 @@
+/* Chispa UI · Guardar con estados */
+.ch-save {
+  --ok: #16a34a; --err: #dc2626; --mute: #64748b;
+  display: inline-grid; gap: 8px; justify-items: start; overflow: visible; padding: 4px;
+}
+.ch-save[data-skin="noche"] { --ok: #22c55e; --err: #f87171; --mute: #8b95a7; }
+.ch-save.is-block { display: grid; justify-items: stretch; }
+.ch-save-b {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 196px; height: 44px; padding: 0 18px; border: 0; border-radius: 12px; cursor: pointer; white-space: nowrap;
+  background: var(--ac); color: #fff; color: oklch(from var(--ac) clamp(0, (0.72 - l) * 999, 1) 0 0);
+  font-weight: 600; font-size: 15px;
+  box-shadow: inset 0 1px 0 #ffffff3d, 0 1px 2px #0f172a33, 0 8px 18px -10px var(--ac);
+  transition: background 0.3s, transform 0.12s, filter 0.2s, box-shadow 0.3s;
+}
+.ch-save-b:hover { filter: brightness(1.07); }
+.ch-save-b:active { transform: scale(0.98); }
+.ch-save-b:disabled { opacity: 0.55; cursor: not-allowed; }
+.ch-save-b[aria-busy="true"] { cursor: progress; filter: saturate(0.85); }
+.ch-save-b.is-ok { background: var(--ok); color: #fff; box-shadow: inset 0 1px 0 #ffffff3d, 0 8px 18px -10px var(--ok); }
+.ch-save-b.is-err { background: var(--err); color: #fff; box-shadow: inset 0 1px 0 #ffffff3d, 0 8px 18px -10px var(--err); animation: ch-shk 0.4s; }
+.ch-save-ic { display: grid; place-items: center; width: 18px; height: 18px; }
+.ch-save-ic svg { width: 18px; height: 18px; }
+.ch-save-ck path { stroke-dasharray: 20; stroke-dashoffset: 20; animation: ch-save-ck 0.35s 0.05s forwards; }
+@keyframes ch-save-ck { to { stroke-dashoffset: 0; } }
+.ch-save-spin { width: 17px; height: 17px; border-radius: 50%; border: 2.2px solid currentColor; border-right-color: transparent; animation: ch-save-spin 0.7s linear infinite; }
+@keyframes ch-save-spin { to { rotate: 360deg; } }
+.ch-save-m { margin: 0; min-height: 18px; font-size: 13px; color: var(--mute); }
+.ch-save-m.is-ok { color: var(--ok); font-weight: 600; }
+.ch-save-m.is-err { color: var(--err); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) {
+  .ch-save-b.is-err { animation: none; }
+  .ch-save-spin { animation-duration: 2s; }
+  .ch-save-ck path { animation: none; stroke-dashoffset: 0; }
+}

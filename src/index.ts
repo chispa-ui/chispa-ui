@@ -6,6 +6,8 @@ export { LedOtp, type LedOtpProps } from "./components/led-otp/LedOtp";
 export { TerminalVerify, type TerminalVerifyProps } from "./components/terminal-verify/TerminalVerify";
 export { IridescentUpload, type IridescentUploadProps } from "./components/iridescent-upload/IridescentUpload";
 export { ParticleCode, type ParticleCodeProps } from "./components/particle-code/ParticleCode";
+export { SaveButton, type SaveButtonProps, type SaveState } from "./components/save-button/SaveButton";
+export { ArchiveWithUndo, type ArchiveWithUndoProps, type UndoItem } from "./components/archive-undo/ArchiveWithUndo";
 
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";

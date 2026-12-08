@@ -4,6 +4,8 @@ import {
   IridescentUpload,
   LedOtp,
   ParticleCode,
+  ArchiveWithUndo,
+  SaveButton,
   TerminalVerify,
   TrashBin,
   isSoundEnabled,
@@ -13,8 +15,8 @@ import {
   type Skin,
 } from "../index";
 
-type Family = "ilu" | "pre" | "efx";
-const FAMILIES: Record<Family, string> = { ilu: "Ilustrados", pre: "Premium", efx: "Efectos" };
+type Family = "ilu" | "pre" | "efx" | "prf";
+const FAMILIES: Record<Family, string> = { ilu: "Ilustrados", pre: "Premium", efx: "Efectos", prf: "Profesionales" };
 const SWATCHES = ["#ff4d2e", "#2563eb", "#16a34a", "#7c3aed", "#ec4899"];
 
 interface Entry {
@@ -26,6 +28,25 @@ interface Entry {
   accent: string;
   skin: Skin;
   render: (p: { accent: string; skin: Skin }) => ReactNode;
+}
+
+
+/** Tarjeta de ajustes para mostrar SaveButton con una falla simulada. */
+function SaveDemo({ accent, skin }: { accent: string; skin: Skin }) {
+  const [fail, setFail] = useState(false);
+  const night = skin === "noche";
+  return (
+    <div className={`grid h-[440px] place-items-center p-[18px] ${night ? "bg-[#090b10] text-zinc-100" : "bg-[#f4f5f7] text-slate-900"}`}>
+      <div className={`grid w-full max-w-[380px] gap-3.5 rounded-[18px] border p-[18px] ${night ? "border-[#222836] bg-[#11141b]" : "border-[#e3e7ee] bg-white"}`}>
+        <div className="flex items-center justify-between"><b className="text-[15px] font-semibold">Configuración de la tienda</b><small className="text-[13px] text-slate-500">Cambios sin guardar</small></div>
+        <label className="grid gap-1.5 text-[13px] font-semibold text-slate-500">Nombre de la tienda
+          <input defaultValue="Café La Chispa" className={`h-[42px] rounded-[10px] border px-3 text-sm font-medium outline-none ${night ? "border-[#222836] bg-[#0c0f15] text-zinc-100" : "border-[#e3e7ee] bg-[#f6f7f9] text-slate-900"}`} />
+        </label>
+        <label className="flex cursor-pointer items-center gap-2 text-[13px] text-slate-500"><input type="checkbox" checked={fail} onChange={(e) => setFail(e.target.checked)} style={{ accentColor: accent }} />Simular falla de red</label>
+        <SaveButton accent={accent} skin={skin} onSave={() => new Promise((ok, no) => setTimeout(fail ? no : ok, 1300))} />
+      </div>
+    </div>
+  );
 }
 
 const ENTRIES: Entry[] = [
@@ -64,6 +85,18 @@ const ENTRIES: Entry[] = [
     desc: "Cada dígito que escribes se arma con partículas que salen de la esfera. Si el código es correcto se transforman en palomita; si no, estallan.",
     tags: ["Ciberseguridad", "Fintech", "Gaming", "SaaS"],
     render: (p) => <ParticleCode {...p} className="h-[440px]" />,
+  },
+  {
+    id: "save-button", title: "Guardar con estados", family: "prf", accent: "#2563eb", skin: "dia",
+    desc: "Guarda con indicador de carga y se bloquea para no enviar dos veces. Confirma con palomita y \"Guardado\"; si falla, se pone en rojo, explica qué pasó y ofrece reintentar.",
+    tags: ["SaaS", "Paneles de control", "Tiendas en línea", "Formularios"],
+    render: (p) => <SaveDemo {...p} />,
+  },
+  {
+    id: "archive-undo", title: "Archivar con deshacer", family: "prf", accent: "#4f46e5", skin: "dia",
+    desc: "En lugar de preguntar \"¿estás seguro?\", archiva al instante y ofrece deshacer durante cinco segundos, con un anillo que marca el tiempo. Funciona con clic o con Ctrl+Z.",
+    tags: ["Correo", "Gestión de tareas", "CRM", "Soporte"],
+    render: (p) => <ArchiveWithUndo {...p} className="h-[440px]" />,
   },
 ];
 
@@ -150,7 +183,7 @@ export function App() {
             <img src="/logo.png" alt="" className="size-7 rounded-md" />
             Chispa UI
           </a>
-          <span className="font-medium text-zinc-500">Archivos y formularios</span>
+          <span className="font-medium text-zinc-500">Componentes</span>
           <button
             type="button"
             aria-pressed={sound}
@@ -195,7 +228,7 @@ export function App() {
 
       <main className="px-[max(5vw,16px)] pb-16">
         <div className="mx-auto mb-[18px] flex max-w-[1240px] flex-wrap gap-2">
-          {(["all", "ilu", "pre", "efx"] as const).map((f) => (
+          {(["all", "ilu", "pre", "efx", "prf"] as const).map((f) => (
             <button
               key={f}
               type="button"

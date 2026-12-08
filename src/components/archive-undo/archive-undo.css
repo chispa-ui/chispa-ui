@@ -1,0 +1,54 @@
+/* Chispa UI · Archivar con deshacer */
+.ch-undo {
+  --p1: #f4f5f7; --pc: #ffffff; --pk: #0f172a; --ps: #64748b; --pl: #e3e7ee; --pm: #f6f7f9; --pg: #0f172a0a;
+  --tb: #111827; --tk: #f3f4f6;
+  background: radial-gradient(var(--pg) 1px, transparent 1.4px) 0 0 / 18px 18px, var(--p1);
+  display: grid; place-items: center; padding: 18px 18px 72px; color: var(--pk); outline: 0;
+}
+.ch-undo[data-skin="noche"] {
+  --p1: #090b10; --pc: #11141b; --pk: #e7eaf0; --ps: #8b95a7; --pl: #222836; --pm: #0c0f15; --pg: #ffffff0d;
+  --tb: #f3f4f6; --tk: #111827;
+}
+.ch-undo-card { width: min(380px, 100%); background: var(--pc); border: 1px solid var(--pl); border-radius: 18px; padding: 18px; display: grid; gap: 14px; box-shadow: 0 1px 0 #0000000a, 0 18px 40px -24px #0f172a40; }
+.ch-undo-h { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ch-undo-h b { font-weight: 600; font-size: 15px; }
+.ch-undo-go {
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border: 0; border-radius: 12px; cursor: pointer;
+  background: var(--ac); color: #fff; color: oklch(from var(--ac) clamp(0, (0.72 - l) * 999, 1) 0 0); font-weight: 600; font-size: 14px;
+  box-shadow: inset 0 1px 0 #ffffff3d, 0 8px 18px -10px var(--ac); transition: transform 0.12s, filter 0.2s;
+}
+.ch-undo-go svg { width: 18px; height: 18px; }
+.ch-undo-go:hover { filter: brightness(1.07); }
+.ch-undo-go:active { transform: scale(0.98); }
+.ch-undo-go:disabled { opacity: 0.5; cursor: not-allowed; }
+.ch-undo-l { display: grid; border: 1px solid var(--pl); border-radius: 12px; overflow: hidden; }
+.ch-undo-r {
+  display: grid; grid-template-columns: 18px 30px 1fr auto; align-items: center; gap: 10px; padding: 9px 12px; max-height: 60px; overflow: hidden;
+  background: var(--pc); border-bottom: 1px solid var(--pl); font-size: 13px;
+  transition: opacity 0.3s, translate 0.35s cubic-bezier(0.5, 0, 0.3, 1), max-height 0.35s 0.15s, padding 0.35s 0.15s;
+}
+.ch-undo-r:last-of-type { border-bottom: 0; }
+.ch-undo-r.is-gone { opacity: 0; translate: 60px 0; max-height: 0; padding-block: 0; border-bottom-width: 0; pointer-events: none; }
+.ch-undo-r b { display: block; font-weight: 600; }
+.ch-undo-r > div > span { display: block; color: var(--ps); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ch-undo-r em { font-style: normal; color: var(--ps); font-size: 12px; }
+.ch-undo-r input { accent-color: var(--ac); width: 16px; height: 16px; margin: 0; }
+.ch-undo-av { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 11px; }
+.ch-undo-empty { display: grid; place-items: center; gap: 4px; padding: 18px; text-align: center; color: var(--ps); font-size: 13px; }
+.ch-undo-empty b { color: var(--pk); }
+.ch-undo-empty button { border: 0; background: none; color: var(--ac); font-weight: 600; font-size: 13px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.ch-undo-t {
+  position: absolute; left: 50%; bottom: 16px; translate: -50% 24px; opacity: 0; pointer-events: none; z-index: 4;
+  display: flex; align-items: center; gap: 12px; white-space: nowrap; border-radius: 12px; padding: 8px 8px 8px 14px;
+  background: var(--tb); color: var(--tk); font-size: 13px; box-shadow: 0 18px 40px -14px #0008;
+  transition: opacity 0.25s, translate 0.35s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.ch-undo-t.is-on { opacity: 1; translate: -50% 0; pointer-events: auto; }
+.ch-undo-t button { display: flex; align-items: center; gap: 8px; border: 0; border-radius: 8px; background: color-mix(in srgb, var(--tk) 12%, transparent); color: inherit; font-weight: 600; font-size: 13px; padding: 7px 10px; cursor: pointer; }
+.ch-undo-t svg { width: 18px; height: 18px; rotate: -90deg; }
+.ch-undo-t kbd { font: inherit; font-size: 11px; opacity: 0.6; }
+.ch-undo-ring { animation: ch-undo-ring linear forwards; }
+@keyframes ch-undo-ring { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 56.5; } }
+@media (prefers-reduced-motion: reduce) {
+  .ch-undo-r { transition: none; }
+}

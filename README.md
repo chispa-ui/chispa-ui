@@ -20,13 +20,14 @@
 
 ## Componentes gratis
 
-Seis componentes de la colección **Archivos y formularios**, dos de cada familia.
+Ocho componentes: seis de **Archivos y formularios**, dos de cada familia, y dos de **Botones** de la familia Profesionales.
 
 | | |
 |:---:|:---:|
 | <img src="docs/gifs/bote-que-traga.gif" width="400" alt="Bote que traga"><br>**Bote que traga** · Ilustrados<br><sub>Arrastra archivos al bote: la tapa se abre, el papel arrugado lo llena y al final se vacía y cae limpio.</sub> | <img src="docs/gifs/globo-de-carga.gif" width="400" alt="Globo de carga"><br>**Globo de carga** · Ilustrados<br><sub>El globo se infla con el progreso de la subida y revienta en confeti al 100%.</sub> |
 | <img src="docs/gifs/codigo-matriz-de-puntos.gif" width="400" alt="Código en matriz de puntos"><br>**Código en matriz de puntos** · Premium<br><sub>Cada dígito se enciende punto por punto, como un marcador LED.</sub> | <img src="docs/gifs/verificacion-en-terminal.gif" width="400" alt="Verificación en terminal"><br>**Verificación en terminal** · Premium<br><sub>El código se pide en una consola que escribe sola, con barra de progreso en texto.</sub> |
 | <img src="docs/gifs/carga-vidrio-iridiscente.gif" width="400" alt="Carga en vidrio iridiscente"><br>**Carga en vidrio iridiscente** · Efectos<br><sub>Vidrio líquido sobre un fondo tornasol, con barras que brillan como nácar.</sub> | <img src="docs/gifs/codigo-en-particulas.gif" width="400" alt="Código en partículas"><br>**Código en partículas**  · Efectos<br><sub>Miles de partículas forman cada dígito y se vuelven palomita al verificar.</sub> |
+| <img src="docs/gifs/guardar-con-estados.gif" width="400" alt="Guardar con estados"><br>**Guardar con estados** · Profesionales<br><sub>Carga, guardado y error con reintento. Se bloquea mientras guarda para no enviar dos veces.</sub> | <img src="docs/gifs/archivar-con-deshacer.gif" width="400" alt="Archivar con deshacer"><br>**Archivar con deshacer** · Profesionales<br><sub>Archiva al instante y deja deshacer cinco segundos, con clic o con Ctrl+Z.</sub> |
 
 ## Pruébalos en tu máquina
 
@@ -84,6 +85,14 @@ export function SubirContrato() {
 }
 ```
 
+Para guardar de verdad, pasa una función que devuelva una promesa; si se rechaza, el botón muestra el error y ofrece reintentar:
+
+```tsx
+import { SaveButton } from "./chispa/components/save-button/SaveButton";
+
+<SaveButton accent="#2563eb" onSave={() => fetch("/api/ajustes", { method: "PUT", body }).then((r) => { if (!r.ok) throw r; })} />
+```
+
 ### Props que comparten todos
 
 | Prop | Tipo | Qué hace |
@@ -103,6 +112,8 @@ export function SubirContrato() {
 | `TerminalVerify` | `length`, `onVerify`, `maxTries`, `command`, `destination`, `welcome` |
 | `IridescentUpload` | `upload`, `onComplete`, `maxRows`, `multiple`, `accept` |
 | `ParticleCode` | `length`, `onVerify`, `onSuccess`, `successColor` |
+| `SaveButton` | `onSave` (si la promesa falla, muestra el error), `labels`, `messages`, `savedFor`, `onStateChange`, `block` |
+| `ArchiveWithUndo` | `items`, `undoSeconds`, `onCommit` (aquí archivas de verdad), `onUndo`, `keyboard` |
 
 `onVerify` recibe el código y devuelve `true` o `false` (también puede ser una promesa). Si no lo pasas, el componente funciona en modo demo con un código de prueba visible.
 
@@ -126,7 +137,7 @@ import { setSoundEnabled } from "./chispa/lib/sound";
 
 ## Chispa UI Pro
 
-La colección completa de **Archivos y formularios** tiene 43 componentes, entre ellos una caja fuerte con perilla, una maleta que se empaca, un captcha de perro, una tarjeta 3D para pagos y una contraseña de cromo líquido. Vienen más colecciones: botones, tarjetas, navegación y tablas.
+La colección completa de **Archivos y formularios** tiene 49 componentes, entre ellos una caja fuerte con perilla, una maleta que se empaca, un captcha de perro, una tarjeta 3D para pagos, una contraseña de cromo líquido y seis inicios de sesión con escena viva. La colección de **Botones** ya tiene 55, entre ellos un interruptor con cadena, miel que escurre, una paleta de comandos, pagos aprobados en el celular y un sello de lacre. Vienen más colecciones: tarjetas, navegación y tablas.
 
 La versión Pro abre muy pronto.
 
