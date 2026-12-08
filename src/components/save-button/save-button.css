@@ -5,7 +5,7 @@
 }
 .ch-save[data-skin="noche"] { --ok: #22c55e; --err: #f87171; --mute: #8b95a7; }
 .ch-save.is-block { display: grid; justify-items: stretch; }
-.ch-save-b {
+.ch .ch-save-b {
   position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-width: 196px; height: 44px; padding: 0 18px; border: 0; border-radius: 12px; cursor: pointer; white-space: nowrap;
   background: var(--ac); color: #fff; color: oklch(from var(--ac) clamp(0, (0.72 - l) * 999, 1) 0 0);
