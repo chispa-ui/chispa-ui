@@ -511,7 +511,7 @@
     "Gaming"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "fuseSt"
   },
   {
@@ -529,7 +529,7 @@
     "Farmacia"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "scrSt"
   },
   {
