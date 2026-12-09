@@ -115,7 +115,7 @@
     "Tours"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "suitSt"
   },
   {
@@ -331,7 +331,7 @@
     "Hosting"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "silkSt"
   },
   {
@@ -349,7 +349,7 @@
     "Banco"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "luxSt"
   },
   {
@@ -367,12 +367,12 @@
     "Contabilidad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "finSt"
   },
   {
    "slug": "card-payment-3d",
-   "name": "CardPayment3d",
+   "name": "CardPayment3D",
    "title": "Pago con tarjeta 3D",
    "description": "La tarjeta se llena mientras escribes, cambia de color según la red, se inclina con el cursor y gira para mostrar el código de seguridad.",
    "section": "archivos-formularios",
@@ -385,7 +385,7 @@
     "Gimnasio"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "paySt"
   },
   {
@@ -2730,7 +2730,7 @@
   },
   {
    "slug": "payment-terminal-3d",
-   "name": "PaymentTerminal3d",
+   "name": "PaymentTerminal3D",
    "title": "Terminal de pago",
    "description": "Una terminal punto de venta en 3D con teclado, pantalla viva y ranura de papel. La tarjeta se acerca girando, salen ondas sin contacto, la pantalla pasa de \"Acerque su tarjeta\" a \"Procesando\" y \"Aprobado\", suena el bip y el comprobante sale por arriba.",
    "section": "negocio",
@@ -3342,7 +3342,7 @@
   },
   {
    "slug": "rolodex-3d",
-   "name": "Rolodex3d",
+   "name": "Rolodex3D",
    "title": "Rolodex 3D",
    "description": "Un tarjetero de escritorio de los de antes, en 3D: las tarjetas de contacto cuelgan de un eje metálico y caen una tras otra al girar la perilla. Se arrastra hacia arriba o abajo, responde a la rueda del ratón y el índice de letras salta directo al contacto. Cada tarjeta suena al caer.",
    "section": "navegacion-tarjetas",
@@ -3828,7 +3828,7 @@
   },
   {
    "slug": "smart-home-3d",
-   "name": "SmartHome3d",
+   "name": "SmartHome3D",
    "title": "Casa inteligente 3D",
    "description": "El plano de un departamento en 3D isométrico con muebles: cada cuarto se ilumina de verdad al encender su luz (desde el panel o tocándolo en el plano) y el consumo de energía se actualiza. La perilla de clima se arrastra en círculo y tiñe la casa de frío a cálido. Al llegar la noche, las ventanas y lámparas brillan más.",
    "section": "dashboards-pantallas",
@@ -4044,7 +4044,7 @@
   },
   {
    "slug": "warehouse-3d",
-   "name": "Warehouse3d",
+   "name": "Warehouse3D",
    "title": "Almacén 3D",
    "description": "Un tablero de inventario sobre un almacén en 3D: cada caja de los racks se pinta según su nivel de existencias, los filtros por categoría apagan lo demás, el cursor muestra el detalle de cada ubicación y un robot recorre el pasillo recogiendo pedidos mientras el contador de la cola baja. Inspirado en los dashboards de almacén con tonos suaves y jerarquía clara.",
    "section": "dashboards-pantallas",
