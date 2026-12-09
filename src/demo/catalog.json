@@ -781,7 +781,7 @@
     "Juguetería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "claySt"
   },
   {
@@ -799,7 +799,7 @@
     "Agencia de marketing"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "orbSt"
   },
   {
