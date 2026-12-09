@@ -745,7 +745,7 @@
     "Joyería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "chrSt"
   },
   {
@@ -763,7 +763,7 @@
     "Joyería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "edSt"
   },
   {
