@@ -673,7 +673,7 @@
     "Gaming"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pclSt"
   },
   {
@@ -709,7 +709,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "irlSt"
   },
   {
