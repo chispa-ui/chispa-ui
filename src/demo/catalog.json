@@ -403,7 +403,7 @@
     "Universidad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "upSt"
   },
   {
@@ -439,7 +439,7 @@
     "Punto de venta"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "neuSt"
   },
   {
