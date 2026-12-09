@@ -1,0 +1,4118 @@
+{
+ "version": 1,
+ "total": 227,
+ "sections": [
+  {
+   "slug": "archivos-formularios",
+   "name": "Archivos y formularios"
+  },
+  {
+   "slug": "botones",
+   "name": "Botones"
+  },
+  {
+   "slug": "carga-estados",
+   "name": "Carga y estados"
+  },
+  {
+   "slug": "negocio",
+   "name": "Negocio"
+  },
+  {
+   "slug": "navegacion-tarjetas",
+   "name": "Navegación y tarjetas"
+  },
+  {
+   "slug": "dashboards-pantallas",
+   "name": "Dashboards y pantallas"
+  }
+ ],
+ "components": [
+  {
+   "slug": "trash-bin",
+   "name": "TrashBin",
+   "title": "Bote que traga",
+   "description": "La tapa se abre al acercar un archivo, el papel arrugado llena el bote y al tercero se vacía, se esfuma y cae limpio levantando polvo.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Apps",
+    "Software",
+    "Despachos",
+    "Tiendas en línea"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "trash"
+  },
+  {
+   "slug": "balloon-upload",
+   "name": "BalloonUpload",
+   "title": "Globo de carga",
+   "description": "El globo arrugado se infla con el progreso, se mece más rápido al llenarse y revienta en confeti al 100%. El progreso es simulado: tu archivo no sale del navegador.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Inmobiliaria",
+    "Recursos humanos",
+    "Escuela",
+    "Seguros"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "bal"
+  },
+  {
+   "slug": "paper-plane-send",
+   "name": "PaperPlaneSend",
+   "title": "Avión de papel",
+   "description": "Al enviar, la hoja se dobla en avión, despega con una ráfaga de aire, hace una pirueta y sale volando dejando su estela.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Despacho legal",
+    "Consultoría",
+    "Agencia de marketing",
+    "Escuela"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "plane"
+  },
+  {
+   "slug": "safe-dial",
+   "name": "SafeDial",
+   "title": "Caja fuerte",
+   "description": "Gira la perilla con el mouse, el dedo o las flechas. Con la combinación correcta la manija gira, la puerta se abre con peso y un brillo recorre el oro.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Banco",
+    "Fintech",
+    "Casa de empeño",
+    "Ciberseguridad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "safeSt"
+  },
+  {
+   "slug": "packing-suitcase",
+   "name": "PackingSuitcase",
+   "title": "Maleta que se empaca",
+   "description": "Cada dato mete algo a la maleta. Al reservar se cierra, sube el cierre, le pegan la calcomanía del destino, cuelga la etiqueta y se va rodando.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Agencia de viajes",
+    "Hotel",
+    "Aerolínea",
+    "Tours"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "suitSt"
+  },
+  {
+   "slug": "falling-stars-rating",
+   "name": "FallingStarsRating",
+   "title": "Estrellas que caen",
+   "description": "Cada estrella cae, rebota en su lugar y la luna cambia de gesto (de día es un sol). Al enviar, suben y se unen en una constelación.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Restaurante",
+    "Hotel",
+    "Salón de belleza",
+    "Tours"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "star"
+  },
+  {
+   "slug": "dog-captcha",
+   "name": "DogCaptcha",
+   "title": "Captcha del perro",
+   "description": "El perro parpadea, sigue el hueso con la mirada, abre el hocico al acercarlo, lo mastica y mueve la cola. De noche salen las luciérnagas.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Veterinaria",
+    "Tienda en línea",
+    "Apps",
+    "Asociación civil"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "dog"
+  },
+  {
+   "slug": "password-padlock",
+   "name": "PasswordPadlock",
+   "title": "Candado de contraseña",
+   "description": "Cada regla cumplida gira una rueda del candado hasta la palomita verde. Con las cuatro, el arco salta y el candado se abre.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Banco",
+    "Apps",
+    "SaaS",
+    "Ciberseguridad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lockSt"
+  },
+  {
+   "slug": "polaroid-upload",
+   "name": "PolaroidUpload",
+   "title": "Foto Polaroid",
+   "description": "La cámara dispara su flash, la foto sale del rodillo y se revela poco a poco. Agítala para que se revele más rápido y escribe el nombre a mano.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Redes sociales",
+    "Escuela",
+    "Coworking",
+    "Fotografía"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "polSt"
+  },
+  {
+   "slug": "mailbox-contact",
+   "name": "MailboxContact",
+   "title": "Buzón de contacto",
+   "description": "Al enviar, el mensaje se vuelve sobre, vuela al buzón, la portezuela se cierra y la banderita se levanta para avisar que llegó.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Consultoría",
+    "Inmobiliaria",
+    "Taller mecánico",
+    "Asociación civil"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "mailSt"
+  },
+  {
+   "slug": "birthday-cake-date",
+   "name": "BirthdayCakeDate",
+   "title": "Pastel de cumpleaños",
+   "description": "Al elegir día, mes y año se arma el pastel, se ponen las velas con la edad que vas a cumplir y te dice cuántos días faltan y tu signo. Luego soplas las velas.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Pastelería",
+    "Salón de fiestas",
+    "Restaurante",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cakeSt"
+  },
+  {
+   "slug": "satisfaction-thermometer",
+   "name": "SatisfactionThermometer",
+   "title": "Termómetro de satisfacción",
+   "description": "Arrastra el termómetro o usa las flechas: el líquido burbujea, cambia de frío a caliente y la cara reacciona. Al enviar, hierve de gusto.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Restaurante",
+    "Clínica",
+    "Hotel",
+    "Gobierno municipal"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "thSt"
+  },
+  {
+   "slug": "puzzle-code",
+   "name": "PuzzleCode",
+   "title": "Rompecabezas ilustrado",
+   "description": "Cada pieza guarda un pedazo del paisaje. Con el código correcto se unen, el paisaje se completa y lo recorre un destello; si no, rebotan y no encajan.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Banco",
+    "Apps",
+    "Juguetería",
+    "Escuela"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "puzSt"
+  },
+  {
+   "slug": "door-key-login",
+   "name": "DoorKeyLogin",
+   "title": "Puerta con llave",
+   "description": "Al entrar, la llave vuela a la cerradura, gira y la puerta se abre a un cuarto iluminado. Si los datos están mal, la llave se atora, tiembla y se cae.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Apps",
+    "Inmobiliaria",
+    "Hotel",
+    "Coworking"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "doorSt"
+  },
+  {
+   "slug": "slot-machine-code",
+   "name": "SlotMachineCode",
+   "title": "Código tragamonedas",
+   "description": "Cada dígito que escribes hace girar un rodillo. Al completar el código se jala la palanca: si es correcto, las luces enloquecen y caen monedas.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Gaming",
+    "Fintech",
+    "Banco",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "slotSt"
+  },
+  {
+   "slug": "led-otp",
+   "name": "LedOtp",
+   "title": "Código en matriz de puntos",
+   "description": "Cada dígito se enciende punto por punto, como un marcador LED. Al verificar, todo el tablero cambia a verde; si falla, parpadea en rojo.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Fintech",
+    "Banco",
+    "Telecomunicaciones",
+    "SaaS"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "ledw"
+  },
+  {
+   "slug": "silk-glass-verify",
+   "name": "SilkGlassVerify",
+   "title": "Verificación en vidrio sobre seda",
+   "description": "Vidrio esmerilado con esquinas biseladas sobre una seda que ondula. Una luz sigue tu cursor y al verificar un destello recorre la tarjeta.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "SaaS",
+    "Fintech",
+    "Apps",
+    "Hosting"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "silkSt"
+  },
+  {
+   "slug": "black-gold-verify",
+   "name": "BlackGoldVerify",
+   "title": "Verificación negro y oro",
+   "description": "Borde dorado fino, esquinas de joyería y hilos de oro con un brillo que corre. Pensado para marcas exclusivas y servicios premium.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Joyería",
+    "Inversiones",
+    "Hotel",
+    "Banco"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "luxSt"
+  },
+  {
+   "slug": "fintech-login",
+   "name": "FintechLogin",
+   "title": "Inicio de sesión fintech",
+   "description": "Dos paneles: a la izquierda el saldo sube contando y la gráfica se dibuja; a la derecha un formulario limpio con carga, validación y llave de acceso.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Fintech",
+    "Financiera",
+    "SaaS",
+    "Contabilidad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "finSt"
+  },
+  {
+   "slug": "card-payment-3d",
+   "name": "CardPayment3d",
+   "title": "Pago con tarjeta 3D",
+   "description": "La tarjeta se llena mientras escribes, cambia de color según la red, se inclina con el cursor y gira para mostrar el código de seguridad.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Tienda en línea",
+    "Hotel",
+    "Escuela",
+    "Gimnasio"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "paySt"
+  },
+  {
+   "slug": "minimal-upload",
+   "name": "MinimalUpload",
+   "title": "Carga minimalista",
+   "description": "Limpia y profesional: cada archivo muestra su anillo de progreso, que se convierte en palomita al terminar. Acepta varios archivos a la vez. La subida del demo es simulada.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "SaaS",
+    "Despacho legal",
+    "Recursos humanos",
+    "Universidad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "upSt"
+  },
+  {
+   "slug": "terminal-verify",
+   "name": "TerminalVerify",
+   "title": "Verificación en terminal",
+   "description": "Para productos de desarrolladores: el código se pide en una consola que escribe sola, con barra de progreso en texto y respuestas de éxito o error.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Software",
+    "Hosting",
+    "Ciberseguridad",
+    "SaaS"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "tRe"
+  },
+  {
+   "slug": "neumorphic-pin",
+   "name": "NeumorphicPin",
+   "title": "Teclado PIN suave",
+   "description": "Neumorfismo: teclas en relieve que se hunden al presionar, puntos que se llenan y un candado que se abre. También funciona con el teclado numérico.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Banco",
+    "Caja de ahorro",
+    "Apps",
+    "Punto de venta"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "neuSt"
+  },
+  {
+   "slug": "aurora-countdown-verify",
+   "name": "AuroraCountdownVerify",
+   "title": "Verificación suave con cuenta regresiva",
+   "description": "Minimalista sobre una aurora que se mueve despacio. Las casillas entran escalonadas, acepta pegar el código y un anillo cuenta el tiempo para reenviar.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Apps",
+    "SaaS",
+    "Tienda en línea",
+    "Clínica"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "aurSt"
+  },
+  {
+   "slug": "train-stepper-form",
+   "name": "TrainStepperForm",
+   "title": "Tren de pasos",
+   "description": "Un formulario por pasos: cada paso completado engancha un vagón a la locomotora. Al confirmar, el tren arranca echando humo.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Tienda en línea",
+    "Paquetería",
+    "Escuela",
+    "Tours"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "trainSt"
+  },
+  {
+   "slug": "quantity-scale",
+   "name": "QuantityScale",
+   "title": "Báscula de cantidad",
+   "description": "Elige producto y cantidad: los productos caen al platillo, la aguja gira y el precio se calcula solo. Ideal para vender por kilo.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Abarrotes",
+    "Tortillería",
+    "Mariscos",
+    "Dulcería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "scaleSt"
+  },
+  {
+   "slug": "fuse-char-counter",
+   "name": "FuseCharCounter",
+   "title": "Contador con mecha",
+   "description": "Cada letra quema la mecha. Cerca del límite la dinamita tiembla y al llegar a 140 caracteres explota. Si borras, vuelve a la normalidad.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Restaurante",
+    "Blog",
+    "Creador de contenido",
+    "Gaming"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "fuseSt"
+  },
+  {
+   "slug": "scratch-coupon",
+   "name": "ScratchCoupon",
+   "title": "Cupón para raspar",
+   "description": "Raspa con el mouse o el dedo para descubrir el descuento. Al destaparlo cae confeti y el cupón se aplica al total con su conteo.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Tienda en línea",
+    "Restaurante",
+    "Boutique de ropa",
+    "Farmacia"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "scrSt"
+  },
+  {
+   "slug": "table-booking",
+   "name": "TableBooking",
+   "title": "Reserva de mesa",
+   "description": "Cada persona agrega una silla alrededor de la mesa, al elegir la hora se enciende la vela y al reservar aparecen los platos servidos.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "ilu",
+   "tags": [
+    "Restaurante",
+    "Bar",
+    "Mariscos",
+    "Hotel"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tabSt"
+  },
+  {
+   "slug": "id-scanner",
+   "name": "IdScanner",
+   "title": "Escáner de identificación",
+   "description": "Un láser recorre el documento, las esquinas se ajustan al borde y una lista revisa nitidez, luz y datos antes de mostrar lo extraído. La revisión del demo es simulada.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Banco",
+    "Financiera",
+    "Renta de autos",
+    "Notaría"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "scanSt"
+  },
+  {
+   "slug": "fingerprint-confirm",
+   "name": "FingerprintConfirm",
+   "title": "Huella para confirmar",
+   "description": "Mantén presionado: las líneas de la huella se iluminan una por una mientras el anillo se llena. Si sueltas antes, se apaga. También funciona manteniendo la barra espaciadora.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Fintech",
+    "Banco",
+    "Punto de venta",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "fpSt"
+  },
+  {
+   "slug": "file-compressor",
+   "name": "FileCompressor",
+   "title": "Compresor de archivos",
+   "description": "Una prensa hidráulica baja, aplasta el archivo y el contador de peso cae en vivo hasta mostrar cuánto ahorraste. La compresión del demo es simulada.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Software",
+    "Fotografía",
+    "Despacho legal",
+    "Escuela"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cmpSt"
+  },
+  {
+   "slug": "price-histogram-filter",
+   "name": "PriceHistogramFilter",
+   "title": "Filtro de precio con histograma",
+   "description": "Dos manijas sobre un histograma de productos: las barras dentro del rango se iluminan y el número de resultados se actualiza en vivo. Con atajos de rango.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Tienda en línea",
+    "Inmobiliaria",
+    "Agencia de autos",
+    "Mueblería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "hist"
+  },
+  {
+   "slug": "smart-postal-code",
+   "name": "SmartPostalCode",
+   "title": "Código postal inteligente",
+   "description": "Escribe el código postal y se llenan solos el estado, el municipio y las colonias; el mapa deja caer un pin. Hecho para direcciones de México.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "pre",
+   "tags": [
+    "Tienda en línea",
+    "Paquetería",
+    "Farmacia",
+    "Florería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cpIn"
+  },
+  {
+   "slug": "iridescent-upload",
+   "name": "IridescentUpload",
+   "title": "Carga en vidrio iridiscente",
+   "description": "Vidrio líquido sobre un fondo tornasol que se mueve, anillos de cristal y burbujas. La barra de progreso brilla como nácar. La subida es simulada.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Fintech",
+    "SaaS",
+    "Inteligencia artificial",
+    "Seguros"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "iruSt"
+  },
+  {
+   "slug": "particle-upload",
+   "name": "ParticleUpload",
+   "title": "Carga en partículas",
+   "description": "Miles de partículas giran como esfera, se reorganizan para escribir el porcentaje de subida y al terminar dibujan la palomita. La subida es simulada.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Inteligencia artificial",
+    "Software",
+    "Hosting",
+    "Gaming"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pclSt"
+  },
+  {
+   "slug": "particle-code",
+   "name": "ParticleCode",
+   "title": "Código en partículas",
+   "description": "Cada dígito que escribes se arma con partículas que salen de la esfera. Si el código es correcto se transforman en palomita; si no, estallan y vuelven a girar.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Ciberseguridad",
+    "Fintech",
+    "Gaming",
+    "SaaS"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "pcoSt"
+  },
+  {
+   "slug": "iridescent-login",
+   "name": "IridescentLogin",
+   "title": "Inicio de sesión iridiscente",
+   "description": "Vidrio líquido tornasol con anillos de cristal, una píldora de color en el título, interruptor de gel y un botón oscuro tipo píldora. Al entrar, la burbuja revienta.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Inteligencia artificial",
+    "Fintech",
+    "SaaS",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "irlSt"
+  },
+  {
+   "slug": "live-border-subscribe",
+   "name": "LiveBorderSubscribe",
+   "title": "Suscripción con borde vivo",
+   "description": "Un borde de luz recorre la píldora sin parar y deja un brillo debajo. Al suscribirte, la píldora se encoge en una palomita verde.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Blog",
+    "Revista",
+    "Podcast",
+    "Creador de contenido"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "liveSt"
+  },
+  {
+   "slug": "liquid-chrome-password",
+   "name": "LiquidChromePassword",
+   "title": "Contraseña de cromo líquido",
+   "description": "Un tubo se llena de metal líquido con oleaje conforme la contraseña es más fuerte. Al ser fuerte, el cromo toma el color de tu marca.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Banco",
+    "Ciberseguridad",
+    "Agencia de autos",
+    "Joyería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "chrSt"
+  },
+  {
+   "slug": "editorial-grain-contact",
+   "name": "EditorialGrainContact",
+   "title": "Contacto editorial con grano",
+   "description": "Elegancia de revista: papel con grano, tipografía serif grande, etiquetas que flotan y líneas que se dibujan al escribir. El agradecimiento entra como una cortina.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Arquitectura",
+    "Despacho legal",
+    "Fotografía",
+    "Joyería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "edSt"
+  },
+  {
+   "slug": "clay-signup",
+   "name": "ClaySignup",
+   "title": "Registro en arcilla 3D",
+   "description": "Claymorphism: todo parece de plastilina inflada, con campos hundidos, una casilla que se aplasta al marcarla y esferas que flotan. Al registrarte, caen bolitas de arcilla.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "Apps",
+    "Escuela",
+    "Guardería",
+    "Juguetería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "claySt"
+  },
+  {
+   "slug": "light-orb-form",
+   "name": "LightOrbForm",
+   "title": "Formulario con orbe de luz",
+   "description": "Un orbe de luz sigue tu cursor detrás del vidrio y enciende el borde de los campos cercanos. Sin cursor, flota solo. Al enviar, la tarjeta destella.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "efx",
+   "tags": [
+    "SaaS",
+    "Consultoría",
+    "Software",
+    "Agencia de marketing"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "orbSt"
+  },
+  {
+   "slug": "lighthouse-login",
+   "name": "LighthouseLogin",
+   "title": "Faro que te guía",
+   "description": "El faro gira en la noche. Cuando eliges un campo, su luz se detiene y apunta a tu formulario; con la contraseña baja la intensidad para no mirar. Al entrar, un barco llega al puerto y enciende sus ventanas; si te equivocas, el foco parpadea en rojo y suena la sirena de niebla.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Logística",
+    "Navieras",
+    "Seguros",
+    "Banca"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "faroSt"
+  },
+  {
+   "slug": "shy-axolotl-login",
+   "name": "ShyAxolotlLogin",
+   "title": "Ajolote tímido",
+   "description": "Ajo sigue con la mirada lo que escribes y suelta burbujas con cada letra. Cuando llegas a la contraseña se tapa los ojos; si la muestras, espía entre los dedos. Al entrar brinca de gusto y se sonroja; si algo falla, niega con la cabeza.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Educación",
+    "Apps para niños",
+    "Comunidades",
+    "Videojuegos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "axoSt"
+  },
+  {
+   "slug": "house-lights-login",
+   "name": "HouseLightsLogin",
+   "title": "Casa que enciende sus luces",
+   "description": "Cada letra enciende una ventana de la casa. Con la contraseña las cortinas se quedan cerradas; si la muestras, se asoma el gato. Al entrar se abre la puerta, se prende el farol y la luz cae sobre el camino. La puerta toma el color de tu marca.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Inmobiliaria",
+    "Renta vacacional",
+    "Hotelería",
+    "Seguro de hogar"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "casaSt"
+  },
+  {
+   "slug": "coffee-maker-login",
+   "name": "CoffeeMakerLogin",
+   "title": "Cafetera que prepara tu entrada",
+   "description": "Tu correo sirve el espresso y la contraseña agrega la leche al vaso. El manómetro sube mientras escribes y la tarjeta de lealtad recibe un sello. Al entrar, el vapor dibuja un corazón. La cafetera se pinta del color de tu marca.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Cafetería",
+    "Panadería",
+    "Restaurante",
+    "Programa de lealtad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cafeSt"
+  },
+  {
+   "slug": "constellation-login",
+   "name": "ConstellationLogin",
+   "title": "Constelación que nace",
+   "description": "Cada letra enciende una estrella y la une con la anterior. Al terminar, aparece un colibrí en el cielo con tu nombre y cruza una estrella fugaz. Si te equivocas, la constelación titila y se recupera. Las líneas toman el color de tu marca.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Bienestar",
+    "Astrología",
+    "Meditación",
+    "Startups"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "consSt"
+  },
+  {
+   "slug": "curtain-premiere-login",
+   "name": "CurtainPremiereLogin",
+   "title": "Telón de estreno",
+   "description": "Un reflector recorre el escenario y se detiene en ti cuando eliges un campo. Las luces del letrero corren con cada letra; si muestras la contraseña, el telón se entreabre. Al entrar se abre por completo, cae confeti y el público aplaude. El telón toma el color de tu marca.",
+   "section": "archivos-formularios",
+   "sectionName": "Archivos y formularios",
+   "kind": "scn",
+   "tags": [
+    "Eventos",
+    "Boletera",
+    "Cine",
+    "Teatro"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "teaSt"
+  },
+  {
+   "slug": "pull-chain-switch",
+   "name": "PullChainSwitch",
+   "title": "Interruptor de luz con cadena",
+   "description": "Jala la cadena: se estira, regresa con resorte, el foco parpadea al encender y se mece. Sirve para cambiar entre modo claro y oscuro.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Apps",
+    "Hotel",
+    "Cafetería",
+    "Diseño de interiores"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lpS"
+  },
+  {
+   "slug": "shopping-bag-button",
+   "name": "ShoppingBagButton",
+   "title": "Bolsa de compra",
+   "description": "El producto salta a la bolsa de papel, la bolsa se aplasta con el peso y lo que compraste se asoma por arriba. El contador y el total suben con cada producto.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Tienda en línea",
+    "Cafetería",
+    "Panadería",
+    "Artesanías"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bgS"
+  },
+  {
+   "slug": "receipt-button",
+   "name": "ReceiptButton",
+   "title": "Ticket que se imprime",
+   "description": "Al cobrar, la miniprinter parpadea y saca el ticket renglón por renglón con su total y código de barras; al final lo corta y queda colgando.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Punto de venta",
+    "Restaurante",
+    "Cafetería",
+    "Abarrotes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tkS"
+  },
+  {
+   "slug": "jelly-like-button",
+   "name": "JellyLikeButton",
+   "title": "Gelatina de mosaico",
+   "description": "Un botón de \"me gusta\" que es una gelatina: se aplasta al presionarla, se tambalea con física de resorte, se inclina si la arrastras y suelta corazones.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Redes sociales",
+    "Repostería",
+    "Restaurante",
+    "Blog"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "jlS"
+  },
+  {
+   "slug": "toaster-order",
+   "name": "ToasterOrder",
+   "title": "Tostador de pedidos",
+   "description": "Elige qué tan tostado: la palanca baja, las ranuras se ponen al rojo, el reloj avanza con su tic tac y el pan salta dorado con un \"ding\".",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Cafetería",
+    "Panadería",
+    "Restaurante",
+    "Apps de comida"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tsS"
+  },
+  {
+   "slug": "seed-follow-button",
+   "name": "SeedFollowButton",
+   "title": "Semilla que florece",
+   "description": "Al seguir, la regadera riega, brota el tallo, se abren las hojas y la flor florece en el color de tu marca. Si dejas de seguir, los pétalos se caen.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Vivero",
+    "Florería",
+    "Redes sociales",
+    "Productos orgánicos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "sdS"
+  },
+  {
+   "slug": "gumball-machine",
+   "name": "GumballMachine",
+   "title": "Máquina de chicles",
+   "description": "La perilla gira con su clic-clic, los chicles se sacuden dentro del cristal y cae uno por la rampa con un premio sorpresa: descuento, envío gratis o regalo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Dulcería",
+    "Tienda en línea",
+    "Cafetería",
+    "Programa de lealtad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gmS"
+  },
+  {
+   "slug": "notification-bell",
+   "name": "NotificationBell",
+   "title": "Campana de notificaciones",
+   "description": "Al activarla, la campana repica con su badajo, salen ondas de sonido y llegan las notificaciones. Al apagarla, se cruza una línea y la campana se duerme.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Apps",
+    "Tienda en línea",
+    "Noticias",
+    "Paquetería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "blS"
+  },
+  {
+   "slug": "hold-to-delete",
+   "name": "HoldToDelete",
+   "title": "Mantener para eliminar",
+   "description": "Para acciones peligrosas: hay que mantenerlo presionado. El color avanza e invierte el texto, el botón tiembla al final y queda un aviso con deshacer y cuenta regresiva.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "pre",
+   "tags": [
+    "SaaS",
+    "Banco",
+    "Almacenamiento en la nube",
+    "Apps"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "hdS"
+  },
+  {
+   "slug": "odometer-add-button",
+   "name": "OdometerAddButton",
+   "title": "Agregar con odómetro",
+   "description": "El botón se encoge en un círculo que carga, dibuja la palomita y se convierte en selector de cantidad. El total y el carrito giran como odómetro.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "pre",
+   "tags": [
+    "Tienda en línea",
+    "Electrónica",
+    "Moda",
+    "Farmacia"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "odS"
+  },
+  {
+   "slug": "magnetic-letters-button",
+   "name": "MagneticLettersButton",
+   "title": "Botones magnéticos con letras",
+   "description": "Los botones se acercan al cursor como imanes, las letras ruedan una por una al pasar encima y al dar clic sale una onda desde donde tocaste.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "pre",
+   "tags": [
+    "SaaS",
+    "Agencia",
+    "Portafolio",
+    "Startups"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "mgS"
+  },
+  {
+   "slug": "copy-morph-button",
+   "name": "CopyMorphButton",
+   "title": "Copiar con morph",
+   "description": "El ícono de portapapeles se transforma en palomita, un brillo recorre el texto copiado y aparece la confirmación. Incluye mostrar y ocultar llaves.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "pre",
+   "tags": [
+    "Software",
+    "Fintech",
+    "Documentación",
+    "Hosting"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "cpS"
+  },
+  {
+   "slug": "slide-to-pay",
+   "name": "SlideToPay",
+   "title": "Deslizar para pagar",
+   "description": "Para confirmar pagos sin tocar por error: arrastra la perilla hasta el final. Si sueltas antes regresa con resorte; al llegar, carga y la pista se vuelve verde.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "pre",
+   "tags": [
+    "Fintech",
+    "Banco",
+    "Punto de venta",
+    "Apps de pago"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "slS"
+  },
+  {
+   "slug": "dust-dismiss",
+   "name": "DustDismiss",
+   "title": "Desintegración en polvo",
+   "description": "Al descartar, la tarjeta se deshace en miles de partículas que se lleva el viento de izquierda a derecha. Al recuperarla, el polvo regresa y la vuelve a armar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "efx",
+   "tags": [
+    "Correo",
+    "Notas",
+    "CRM",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "duS"
+  },
+  {
+   "slug": "sparkler-border-button",
+   "name": "SparklerBorderButton",
+   "title": "Bengala de chispas",
+   "description": "Una chispa recorre el borde sin parar; al pasar el cursor saltan chispas como de bengala y al dar clic estalla una lluvia de chispas con estela y gravedad.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "efx",
+   "tags": [
+    "Lanzamientos",
+    "Eventos",
+    "Gaming",
+    "Pirotecnia"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "skS"
+  },
+  {
+   "slug": "liquid-glass-segmented",
+   "name": "LiquidGlassSegmented",
+   "title": "Gota de vidrio líquido",
+   "description": "Un selector de periodo hecho de vidrio: la gota se estira al viajar entre opciones, rebota al llegar y agranda la palabra que tiene debajo. Las barras cambian con el periodo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "efx",
+   "tags": [
+    "Dashboards",
+    "Fintech",
+    "SaaS",
+    "Inteligencia artificial"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lgS"
+  },
+  {
+   "slug": "gooey-split-button",
+   "name": "GooeySplitButton",
+   "title": "Gotas que se separan",
+   "description": "El botón es una gota de líquido: al presionarlo se estira y suelta cuatro gotas con las opciones para compartir. Al cerrarlo, las gotas regresan y se funden de nuevo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "efx",
+   "tags": [
+    "Redes sociales",
+    "Blog",
+    "Tienda en línea",
+    "Eventos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "goS"
+  },
+  {
+   "slug": "neon-sign-button",
+   "name": "NeonSignButton",
+   "title": "Letrero de neón",
+   "description": "Un tubo de neón sobre muro de ladrillo: al tocarlo zumba, parpadea letra por letra hasta encender y llena la pared de color. Ideal para bares y vida nocturna.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "efx",
+   "tags": [
+    "Bar",
+    "Restaurante",
+    "Club nocturno",
+    "Barbería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "neS"
+  },
+  {
+   "slug": "latex-balloon-button",
+   "name": "LatexBalloonButton",
+   "title": "Globo de látex",
+   "description": "Hule brillante con luz real: desinflado se ve arrugado; al pasar el cursor se infla y las arrugas se estiran. Al apretarlo se aplasta y rechina como globo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Fiestas",
+    "Juguetería",
+    "Apps",
+    "Marketing"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ltS"
+  },
+  {
+   "slug": "honey-drip-button",
+   "name": "HoneyDripButton",
+   "title": "Miel que escurre",
+   "description": "Un botón de miel espesa con brillo real: las gotas se alargan despacio, se estiran hacia tu cursor y caen formando un charco. Al dar clic, cae toda la miel.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Repostería",
+    "Cafetería",
+    "Productos naturales",
+    "Spa"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "hnS"
+  },
+  {
+   "slug": "mercury-button",
+   "name": "MercuryButton",
+   "title": "Botón de mercurio",
+   "description": "Metal líquido que refleja: el brillo sigue tu cursor como un espejo curvo y al tocarlo la superficie tiembla en ondas antes de quedarse quieta.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Automotriz",
+    "Joyería",
+    "Tecnología",
+    "Relojería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "hgS"
+  },
+  {
+   "slug": "mechanical-key",
+   "name": "MechanicalKey",
+   "title": "Tecla mecánica",
+   "description": "Teclas de teclado mecánico con recorrido real, doble clic de interruptor y luz por debajo que se enciende al teclear. Ctrl y S juntas también guardan.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Software",
+    "Gaming",
+    "Productividad",
+    "Tienda de tecnología"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "kyS"
+  },
+  {
+   "slug": "soap-bubble-button",
+   "name": "SoapBubbleButton",
+   "title": "Burbuja de jabón",
+   "description": "Una burbuja tornasol que tiembla y se deja llevar por tu cursor. Al tocarla revienta en gotitas con su \"plop\" y otra burbuja se infla en su lugar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Lavandería",
+    "Autolavado",
+    "Limpieza",
+    "Spa de mascotas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bbS"
+  },
+  {
+   "slug": "clay-button",
+   "name": "ClayButton",
+   "title": "Plastilina",
+   "description": "Plastilina mate con textura de dedos: donde presionas queda una huella que se va borrando sola. Se aplasta lento, sin rebote, como masa de verdad.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Escuela",
+    "Guardería",
+    "Taller de arte",
+    "Juguetería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "clS"
+  },
+  {
+   "slug": "puffer-button",
+   "name": "PufferButton",
+   "title": "Botón acolchado",
+   "description": "Como chamarra de plumas: segmentos inflados con costura, brillo de nailon y cierre. Al presionarlo, el aire recorre los segmentos uno por uno.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Ropa de invierno",
+    "Deportes",
+    "Montaña",
+    "Moda"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pfS"
+  },
+  {
+   "slug": "service-bell",
+   "name": "ServiceBell",
+   "title": "Timbre de recepción",
+   "description": "Un timbre de latón pulido sobre madera de nogal: el émbolo baja, la campana vibra con brillo real y suena un \"ding\" que se apaga despacio. Para llamar a alguien.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Hotel",
+    "Restaurante",
+    "Barbería",
+    "Soporte al cliente"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tbS"
+  },
+  {
+   "slug": "wrapped-candy-button",
+   "name": "WrappedCandyButton",
+   "title": "Caramelo envuelto",
+   "description": "Caramelo macizo de rayas con brillo de azúcar y envoltura de celofán que se tuerce al pasar el cursor. Al tocarlo, la envoltura sale volando y aparece tu cupón.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Dulcería",
+    "Tienda en línea",
+    "Programa de lealtad",
+    "Cafetería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cdS"
+  },
+  {
+   "slug": "ice-cube-button",
+   "name": "IceCubeButton",
+   "title": "Cubo de hielo",
+   "description": "Hielo con escarcha, grietas y brillo frío. Con el cursor encima gotea y se va encogiendo; al tocarlo truena en pedazos y vuelve a congelarse.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "mat",
+   "tags": [
+    "Bebidas",
+    "Heladería",
+    "Aire acondicionado",
+    "Bar"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "icS"
+  },
+  {
+   "slug": "safety-cover-button",
+   "name": "SafetyCoverButton",
+   "title": "Botón bajo tapa de seguridad",
+   "description": "Para acciones que no tienen marcha atrás: primero levantas la tapa transparente, el foco ámbar parpadea y luego presionas el botón rojo con cuenta regresiva.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Software",
+    "Industria",
+    "Fintech",
+    "Logística"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cvS"
+  },
+  {
+   "slug": "approval-stamp",
+   "name": "ApprovalStamp",
+   "title": "Sello de aprobado",
+   "description": "El sello de goma se levanta, viaja al documento y cae con fuerza: la hoja tiembla y queda la tinta con textura de sello real, verde de aprobado o roja de rechazo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "ilu",
+   "tags": [
+    "Notaría",
+    "Gobierno",
+    "Financiera",
+    "Recursos humanos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "smS"
+  },
+  {
+   "slug": "neubrutal-button",
+   "name": "NeubrutalButton",
+   "title": "Neubrutalismo",
+   "description": "Bordes gruesos, sombra sólida desplazada y stickers. Al presionar, el botón se hunde hasta tapar su sombra y los stickers brincan.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Startups",
+    "Creadores",
+    "Agencia",
+    "Gen Z"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "nbS"
+  },
+  {
+   "slug": "retro-window-button",
+   "name": "RetroWindowButton",
+   "title": "Ventana retro",
+   "description": "Nostalgia de computadora de los 90: biseles en relieve, barra de título degradada y barra de progreso por bloques. Cancelar no te deja ir tan fácil.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Software",
+    "Gaming",
+    "Portafolio",
+    "Eventos retro"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "osS"
+  },
+  {
+   "slug": "pixel-button",
+   "name": "PixelButton",
+   "title": "Pixel 8-bit",
+   "description": "Esquinas escalonadas, sombra por bloques y tipografía de maquinita. Cada clic suena como moneda, saltan monedas de píxel y suben los puntos.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Gaming",
+    "Arcade",
+    "Eventos",
+    "Programa de lealtad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pxS"
+  },
+  {
+   "slug": "doodle-button",
+   "name": "DoodleButton",
+   "title": "Garabato a mano",
+   "description": "Dibujado en libreta: el contorno tiembla como animación a mano, el marcatextos lo rellena al pasar el cursor y al dar clic se encierra en un círculo con palomita.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Escuela",
+    "Notas",
+    "Creativos",
+    "Papelería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "drS"
+  },
+  {
+   "slug": "y2k-player-button",
+   "name": "Y2kPlayerButton",
+   "title": "Reproductor Y2K",
+   "description": "Estética Frutiger Aero del 2001: carcasa de gel translúcido, botón de cromo brillante, burbujas y pantalla LCD verde con ecualizador que baila al presionar play.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Música",
+    "Radio",
+    "Podcast",
+    "Eventos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "y2S"
+  },
+  {
+   "slug": "glitch-button",
+   "name": "GlitchButton",
+   "title": "Botón glitch",
+   "description": "Estilo cyberpunk: separación de color RGB, cortes que saltan y líneas de escaneo. Al dar clic el texto se descifra letra por letra hasta \"ACCESO CONCEDIDO\".",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Ciberseguridad",
+    "Gaming",
+    "Tecnología",
+    "Música electrónica"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "glS"
+  },
+  {
+   "slug": "peel-sticker-button",
+   "name": "PeelStickerButton",
+   "title": "Sticker que se despega",
+   "description": "Estilo collage y scrapbook: un sticker troquelado con la esquina levantada. Al pasar el cursor se enrosca más y al dar clic se despega y se vuelve a pegar en otro lugar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Creadores",
+    "Eventos",
+    "Papelería",
+    "Comunidad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "skkS"
+  },
+  {
+   "slug": "pocket-synth",
+   "name": "PocketSynth",
+   "title": "Sintetizador de bolsillo",
+   "description": "Diseño industrial análogo: teclas cuadradas de colores, rejilla de bocina y pantalla OLED que dibuja la onda. Cada tecla toca una nota de verdad.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Música",
+    "Audio",
+    "Diseño industrial",
+    "Tecnología"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "syS"
+  },
+  {
+   "slug": "talavera-tile-button",
+   "name": "TalaveraTileButton",
+   "title": "Azulejo de talavera",
+   "description": "Talavera poblana con esmalte brillante: el azulejo se inclina hacia tu cursor con su reflejo y al tocarlo gira para mostrar la confirmación por detrás.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Artesanías",
+    "Restaurante mexicano",
+    "Decoración",
+    "Turismo"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tlS"
+  },
+  {
+   "slug": "papel-picado-button",
+   "name": "PapelPicadoButton",
+   "title": "Papel picado",
+   "description": "Banderitas de papel de china con sus calados que se mecen con el aire. Al dar clic, una ráfaga las sacude una por una y cae confeti de colores.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Fiestas",
+    "Restaurante mexicano",
+    "Eventos",
+    "Día de muertos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ppS"
+  },
+  {
+   "slug": "wax-seal-button",
+   "name": "WaxSealButton",
+   "title": "Sello de lacre",
+   "description": "Un sobre cerrado con sello de cera texturizada: al tocarlo el lacre se parte en dos, la solapa se abre y la invitación sube. Ideal para bodas y eventos.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Bodas",
+    "Eventos",
+    "Vinos",
+    "Lujo"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "wxS"
+  },
+  {
+   "slug": "bauhaus-button",
+   "name": "BauhausButton",
+   "title": "Composición Bauhaus",
+   "description": "Círculo, triángulo y cuarto de círculo en colores primarios: al pasar el cursor las figuras se reacomodan en otra composición; al dar clic intercambian sus colores.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "sty",
+   "tags": [
+    "Arquitectura",
+    "Museo",
+    "Diseño",
+    "Mueblería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bhS"
+  },
+  {
+   "slug": "save-button",
+   "name": "SaveButton",
+   "title": "Guardar con estados",
+   "description": "El botón completo de un formulario real: guarda con indicador de carga y se bloquea para no enviar dos veces. Confirma con palomita y \"Guardado\"; si falla, se pone en rojo, explica qué pasó y ofrece reintentar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "SaaS",
+    "Paneles de control",
+    "Tiendas en línea",
+    "Formularios"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "svS"
+  },
+  {
+   "slug": "split-button",
+   "name": "SplitButton",
+   "title": "Botón dividido para exportar",
+   "description": "La acción principal a la vista y las demás en un menú. El formato que eliges se vuelve el nuevo predeterminado, el botón se llena mientras prepara el archivo y el menú se maneja con flechas, Enter y Escape.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Reportes",
+    "Contabilidad",
+    "CRM",
+    "Analítica"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "exS"
+  },
+  {
+   "slug": "archive-undo",
+   "name": "ArchiveWithUndo",
+   "title": "Archivar con deshacer",
+   "description": "En lugar de preguntar \"¿estás seguro?\", archiva al instante y ofrece deshacer durante cinco segundos, con un anillo que marca el tiempo. Funciona con clic o con Ctrl+Z.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Correo",
+    "Gestión de tareas",
+    "CRM",
+    "Soporte"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "unS"
+  },
+  {
+   "slug": "approve-payment",
+   "name": "ApprovePayment",
+   "title": "Pagar con aprobación en el celular",
+   "description": "El botón dice exactamente cuánto vas a pagar. Al presionarlo sube un celular con la notificación del banco para aprobar o rechazar, como en la verificación de pagos con tarjeta, y el botón refleja el resultado con su folio.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Fintech",
+    "Suscripciones",
+    "Comercio",
+    "Banca"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "apS"
+  },
+  {
+   "slug": "generate-button",
+   "name": "GenerateButton",
+   "title": "Resumir con estado de generación",
+   "description": "El botón con destellos indica una función inteligente sin poner \"IA\" en la etiqueta. Mientras escribe, su borde gira y se convierte en \"Detener\" para cortar el texto cuando quieras; al terminar ofrece volver a resumir y copiar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Productividad",
+    "Notas",
+    "Soporte",
+    "Legal"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "gnS"
+  },
+  {
+   "slug": "command-search",
+   "name": "CommandSearch",
+   "title": "Buscar con atajo de teclado",
+   "description": "Un buscador que muestra su atajo, Ctrl K o ⌘ K según tu equipo, y abre una paleta de comandos. Las teclas dibujadas se hunden cuando presionas las reales, filtra mientras escribes y se maneja completa con el teclado.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "SaaS",
+    "Documentación",
+    "Herramientas internas",
+    "Paneles"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "kbS"
+  },
+  {
+   "slug": "beam-button",
+   "name": "BeamButton",
+   "title": "Borde con haz de luz",
+   "description": "El botón principal de una página de inicio: un haz de luz recorre su borde sin parar, un brillo lo cruza al pasar el cursor y la flecha avanza. A su lado, un botón secundario de vidrio que no compite con él.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Páginas de inicio",
+    "SaaS",
+    "Lanzamientos",
+    "Startups"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "bmS"
+  },
+  {
+   "slug": "pricing-toggle",
+   "name": "PricingToggle",
+   "title": "Selector mensual o anual",
+   "description": "El interruptor de las páginas de precios: la pastilla se desliza, la etiqueta de descuento salta y el precio cuenta hasta el nuevo monto con el precio anterior tachado y el total anual. Se maneja con flechas como grupo de opciones.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Páginas de precios",
+    "Suscripciones",
+    "SaaS",
+    "Membresías"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "prS"
+  },
+  {
+   "slug": "follow-card",
+   "name": "FollowCard",
+   "title": "Seguir con contador",
+   "description": "Al seguir, el contador sube, tu avatar entra a la fila de seguidores y el botón cambia a \"Siguiendo\". Al pasar el cursor encima ofrece dejar de seguir en rojo, y la campana se sacude al activar los avisos.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Comunidades",
+    "Portafolios",
+    "Redes profesionales",
+    "Marketplaces"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "fwS"
+  },
+  {
+   "slug": "download-button",
+   "name": "DownloadButton",
+   "title": "Descarga con progreso",
+   "description": "El botón se convierte en su propia barra de progreso, con porcentaje, megas y velocidad, más controles para pausar o cancelar. Al terminar ofrece abrir el archivo o descargarlo de nuevo.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Documentos",
+    "Software",
+    "Educación",
+    "Gobierno"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "dlS"
+  },
+  {
+   "slug": "connect-integration",
+   "name": "ConnectIntegration",
+   "title": "Conectar integración",
+   "description": "Antes de conectar, muestra qué permisos pedirá. Al autorizar, la línea entre las dos apps se anima mientras enlaza, el nudo se pone en verde y aparece el estado de sincronización con opción de desconectar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "SaaS",
+    "Integraciones",
+    "Agendas",
+    "Automatización"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "ciSt"
+  },
+  {
+   "slug": "deploy-button",
+   "name": "DeployButton",
+   "title": "Publicar con pasos",
+   "description": "Un botón de publicar que no te deja a ciegas: muestra cada paso con su tiempo, de instalar a poner en línea, y al terminar entrega la dirección del sitio lista para copiar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Hosting",
+    "Desarrolladores",
+    "Constructores de sitios",
+    "Herramientas internas"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "dpS"
+  },
+  {
+   "slug": "confirm-delete",
+   "name": "ConfirmDelete",
+   "title": "Eliminar con doble toque",
+   "description": "Sin ventana de confirmación: el primer toque arma el botón en rojo y una barra marca tres segundos para confirmar; si no vuelves a tocar, se desarma solo. Después de eliminar, ofrece restaurar.",
+   "section": "botones",
+   "sectionName": "Botones",
+   "kind": "prf",
+   "tags": [
+    "Ajustes de cuenta",
+    "SaaS",
+    "Gestión de proyectos",
+    "Almacenamiento"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "rmS"
+  },
+  {
+   "slug": "hourglass-progress",
+   "name": "HourglassProgress",
+   "title": "Reloj de arena",
+   "description": "La arena baja y forma un montículo al ritmo real del avance, con porcentaje y el paso en curso. Al terminar, el reloj gira sobre sí mismo para la siguiente espera. El avance siempre va hacia adelante, nunca se atora en 99%.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Pedidos",
+    "Reservaciones",
+    "Trámites",
+    "Reportes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "hgS"
+  },
+  {
+   "slug": "candle-progress",
+   "name": "CandleProgress",
+   "title": "Vela que se consume",
+   "description": "Para procesos largos: la vela se derrite con el avance, la llama parpadea e ilumina la pared, y la cera gotea. Al terminar, la llama se aviva; si cancelas, se apaga con una voluta de humo. La cera toma el color de tu marca.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Reportes",
+    "Exportaciones",
+    "Bienestar",
+    "Spa y aromas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cnS"
+  },
+  {
+   "slug": "astronaut-404",
+   "name": "Astronaut404",
+   "title": "Error 404 con astronauta",
+   "description": "Un astronauta flota a la deriva junto a un planeta con anillos que hace de cero. \"Volver a la Tierra\" lanza un gancho que lo atrapa y lo jala de regreso; \"Buscar\" abre un campo para no perder la visita. Las estrellas se mueven con el cursor.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Sitios web",
+    "Tiendas en línea",
+    "Agencias",
+    "Startups"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "asS"
+  },
+  {
+   "slug": "rocket-success",
+   "name": "RocketSuccess",
+   "title": "Cohete de éxito",
+   "description": "Un momento de éxito que se celebra: cuenta regresiva, el cohete tiembla entre nubes de humo y despega dejando una estela hasta el espacio. Al final aparece el resumen del lanzamiento. El cohete lleva el color de tu marca.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Lanzamientos",
+    "Constructores de sitios",
+    "Onboarding",
+    "Hosting"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rkS"
+  },
+  {
+   "slug": "unplugged-offline",
+   "name": "UnpluggedOffline",
+   "title": "Sin conexión con enchufe",
+   "description": "Un estado de sin conexión en 3D real: la clavija cuelga suelta del cable y suelta chispas; al reconectar se alinea, entra hasta el fondo del contacto con un clic y el foco del contacto pasa a verde. Avisa que los cambios están a salvo, avisa que los cambios están a salvo y reintenta solo con cuenta regresiva. También escucha tu conexión real: apaga el wifi y vuelve a prenderlo para verlo.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Apps de campo",
+    "Punto de venta",
+    "Editores",
+    "Apps móviles"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "plS"
+  },
+  {
+   "slug": "empty-mailbox",
+   "name": "EmptyMailbox",
+   "title": "Buzón vacío",
+   "description": "Un estado vacío que explica qué falta y da un siguiente paso claro. El buzón abierto solo tiene una araña columpiándose; al enviar el primer mensaje, la carta vuela adentro, sube la banderita y aparece el contador.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Bandejas de entrada",
+    "Soporte",
+    "CRM",
+    "Primeros pasos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "mbS"
+  },
+  {
+   "slug": "step-progress-ring",
+   "name": "StepProgressRing",
+   "title": "Anillo de progreso por pasos",
+   "description": "Cuando el avance se puede medir, se muestra: un anillo con porcentaje y tiempo restante, junto a la lista de pasos con el que va en curso. Se puede cancelar, y al terminar el número se convierte en palomita. Lo anuncia a lectores de pantalla.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "pre",
+   "tags": [
+    "Importaciones",
+    "CRM",
+    "Migraciones",
+    "Respaldo"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "rgS"
+  },
+  {
+   "slug": "skeleton-to-content",
+   "name": "SkeletonToContent",
+   "title": "Esqueleto que se vuelve contenido",
+   "description": "Mientras carga, la lista muestra su forma con un brillo que la recorre; luego cada producto aparece en su lugar, uno tras otro, sin saltos. Si la red está lenta, a los tres segundos avisa que sigue trabajando.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "pre",
+   "tags": [
+    "Tiendas en línea",
+    "Catálogos",
+    "Noticias",
+    "Paneles"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "skS"
+  },
+  {
+   "slug": "liquid-orb-loader",
+   "name": "LiquidOrbLoader",
+   "title": "Orbe de líquido",
+   "description": "Un orbe de vidrio se llena con dos olas que se cruzan y burbujas que suben. El porcentaje cambia de color justo donde lo toca el líquido. Al llegar a 100% el orbe late. El líquido toma el color de tu marca.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Almacenamiento",
+    "Sincronización",
+    "Salud",
+    "Bebidas"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "lqS"
+  },
+  {
+   "slug": "decode-text-steps",
+   "name": "DecodeTextSteps",
+   "title": "Texto que se decodifica",
+   "description": "Cada paso aparece como caracteres revueltos que se ordenan letra por letra hasta leerse, con una barra que avanza debajo. Da sensación de seguridad y de trabajo real en conexiones bancarias, cifrado o verificación de identidad.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Fintech",
+    "Ciberseguridad",
+    "Verificación de identidad",
+    "Desarrolladores"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "dcS"
+  },
+  {
+   "slug": "autosave-indicator",
+   "name": "AutosaveIndicator",
+   "title": "Guardado automático",
+   "description": "El indicador que responde \"¿ya se guardó?\". Mientras escribes dice \"Cambios sin guardar\", guarda al dejar de teclear un momento y luego marca \"Guardado\" con el tiempo que pasó. Sin conexión cuenta los cambios pendientes y los envía al volver.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "prf",
+   "tags": [
+    "Editores",
+    "Documentos",
+    "Formularios largos",
+    "Notas"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "agS"
+  },
+  {
+   "slug": "stacked-toasts",
+   "name": "StackedToasts",
+   "title": "Avisos apilados",
+   "description": "Notificaciones que se apilan en una esquina y se expanden al pasar el cursor. Cada una tiene su barra de tiempo, que se pausa mientras la lees; se descartan con la X o deslizándolas. El aviso \"con promesa\" pasa de \"Enviando…\" al resultado sin crear otro.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "prf",
+   "tags": [
+    "SaaS",
+    "Paneles",
+    "Tiendas en línea",
+    "Apps"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "toS"
+  },
+  {
+   "slug": "glass-cube-fill",
+   "name": "GlassCubeFill",
+   "title": "Cubo de vidrio que se llena",
+   "description": "Un cubo de vidrio en 3D real gira despacio mientras se llena de líquido del color de tu marca, con la superficie a la altura exacta del avance y un resplandor en el piso. Al terminar, gira rápido como celebración.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Constructores de sitios",
+    "SaaS",
+    "Despliegues",
+    "Onboarding"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cbS"
+  },
+  {
+   "slug": "gyroscope-loader",
+   "name": "GyroscopeLoader",
+   "title": "Giroscopio",
+   "description": "Tres anillos giran en ejes distintos alrededor de un núcleo de luz que late, en 3D real. Al terminar, los anillos se alinean en un solo plano y el núcleo muestra la palomita. Ideal para análisis, cálculos e inteligencia artificial.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "pre",
+   "tags": [
+    "Analítica",
+    "Inteligencia artificial",
+    "Fintech",
+    "Ciencia de datos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gyS"
+  },
+  {
+   "slug": "spinning-coin",
+   "name": "SpinningCoin",
+   "title": "Moneda que gira",
+   "description": "Mientras se procesa el pago, una moneda dorada con canto de verdad gira en 3D y su sombra respira debajo. Cuando se aprueba, frena con rebote y muestra su otra cara con la palomita, con un destello que la recorre.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "pre",
+   "tags": [
+    "Pagos",
+    "Fintech",
+    "Recompensas",
+    "Tiendas en línea"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "coS"
+  },
+  {
+   "slug": "box-assembly",
+   "name": "BoxAssembly",
+   "title": "Caja que se arma",
+   "description": "Una caja de cartón corrugado en 3D real. Los productos del pedido caen adentro uno por uno (una taza de cerámica, un perfume de vidrio y la caja de un teléfono), se rellena con relleno de espuma, las solapas se doblan, la cinta canela la sella y la guía de envío se pega con un rebote. Al final la caja da un saltito.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Envíos",
+    "Tiendas en línea",
+    "Logística",
+    "Marketplaces"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bxS"
+  },
+  {
+   "slug": "document-scanner",
+   "name": "DocumentScanner",
+   "title": "Escáner de documento",
+   "description": "Una identificación en perspectiva 3D recorrida por un láser que brilla. Conforme pasa, cada dato detectado se enmarca con el color de tu marca y aparece leído abajo. Para alta de clientes, verificación de identidad o lectura de facturas.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Verificación de identidad",
+    "Bancos",
+    "Seguros",
+    "Recursos humanos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "scS"
+  },
+  {
+   "slug": "test-tube-loader",
+   "name": "TestTubeLoader",
+   "title": "Tubo de ensayo",
+   "description": "Un tubo de vidrio en su gradilla de metal se llena de un líquido con volumen y menisco, mientras suben burbujas. Al terminar, el líquido brilla y proyecta su color en la mesa. Para laboratorios, salud o cualquier análisis.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Laboratorios",
+    "Salud",
+    "Ciencia",
+    "Cosmética"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tbS"
+  },
+  {
+   "slug": "system-status",
+   "name": "SystemStatus",
+   "title": "Estado del sistema",
+   "description": "La página de estado que da confianza: un aviso general con pulso, cada servicio con su disponibilidad y 45 barras diarias que muestran el detalle al pasar el cursor. Al simular un incidente, el aviso cambia a ámbar y el servicio afectado lo refleja.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "prf",
+   "tags": [
+    "SaaS",
+    "APIs",
+    "Hosting",
+    "Fintech"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ssS"
+  },
+  {
+   "slug": "fingerprint-scan",
+   "name": "FingerprintScan",
+   "title": "Huella que se escanea",
+   "description": "Un sensor con relieve: al mantenerlo presionado, una línea de luz lo recorre y las crestas de la huella se encienden de abajo hacia arriba. Si sueltas antes, se reinicia; al reconocerla se pone verde con un pulso. Funciona con mouse, dedo o teclado.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "efx",
+   "tags": [
+    "Bancos",
+    "Verificación de identidad",
+    "Apps móviles",
+    "Accesos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "fpS"
+  },
+  {
+   "slug": "runner-minigame",
+   "name": "RunnerMinigame",
+   "title": "Mini juego mientras carga",
+   "description": "Un chile corre por el desierto y salta nopales mientras la barra de carga avanza abajo. Se juega con un toque, clic o la barra espaciadora, cuenta puntos y te avisa cuando tu contenido ya está listo, sin cortar la partida.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Videojuegos",
+    "Sin conexión",
+    "Esperas largas",
+    "Marcas divertidas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rnS"
+  },
+  {
+   "slug": "minigolf-404",
+   "name": "Minigolf404",
+   "title": "Minigolf 404",
+   "description": "Una página de error que se juega: los números 404 son obstáculos de un minigolf con pasto de verdad. Arrastra para tirar, la pelota rebota en los bordes y cae al hoyo con bandera. También se juega con flechas y espacio.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Página 404",
+    "Marcas divertidas",
+    "Portafolios",
+    "Agencias"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gfS"
+  },
+  {
+   "slug": "newton-cradle",
+   "name": "NewtonCradle",
+   "title": "Péndulo de Newton",
+   "description": "Un péndulo en 3D real: cinco bolas de cromo que reflejan el cuarto, hilos tensos, base de piano negro y sombras suaves. Se mueve con física de péndulo, cada golpe suena y marca avance. Puedes jalar cualquiera de las bolas de las orillas y la cámara sigue un poco tu cursor.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Sincronizar",
+    "Fintech",
+    "Productividad",
+    "Oficinas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "nwS"
+  },
+  {
+   "slug": "lava-lamp",
+   "name": "LavaLamp",
+   "title": "Lámpara de lava",
+   "description": "Una lámpara retro con cristal, metal cepillado y cera que se funde de verdad: las gotas se unen y se separan con un filtro líquido. Mientras más se calienta, más rápido suben las burbujas y más avanza el proceso.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Generar con IA",
+    "Creatividad",
+    "Música",
+    "Marcas retro"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lvS"
+  },
+  {
+   "slug": "popcorn-loader",
+   "name": "PopcornLoader",
+   "title": "Palomitas que revientan",
+   "description": "Cada grano revienta con su pop, salta y cae al bote de rayas hasta formar un copete. El copete es la barra de carga: cuando está lleno, el bote da un saltito y la película empieza.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Streaming",
+    "Cines",
+    "Eventos",
+    "Videos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ppS"
+  },
+  {
+   "slug": "elevator-login",
+   "name": "ElevatorLogin",
+   "title": "Elevador a tu cuenta",
+   "description": "Un elevador en 3D real: puertas de acero cepillado que reflejan la luz, marcador LED naranja y botón que se ilumina. Al llegar suena el ding, las puertas se abren, la luz cálida de la cabina se derrama en el piso y flotan partículas de polvo en el haz.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Inicio de sesión",
+    "Onboarding",
+    "Inmobiliarias",
+    "Hoteles"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "elS"
+  },
+  {
+   "slug": "data-washer",
+   "name": "DataWasher",
+   "title": "Lavadora de datos",
+   "description": "Tus archivos dan vueltas detrás de la ventanilla con agua, espuma y un reloj LCD. Pasa por lavado, enjuague y centrifugado (la lavadora tiembla de verdad) y al final te dice cuántos duplicados y errores quitó.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Importar datos",
+    "CRM",
+    "Limpieza",
+    "Analítica"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lwS"
+  },
+  {
+   "slug": "block-tower-loader",
+   "name": "BlockTowerLoader",
+   "title": "Torre de bloques",
+   "description": "Bloques 3D de acrílico brillante caen con rebote sobre una base giratoria, uno por paso del despliegue, con sombras reales. Si un paso tarda, el bloque se tambalea. Al terminar estalla confeti en 3D que gira y cae al piso.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Despliegues",
+    "Builders",
+    "Onboarding",
+    "Juegos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bqS"
+  },
+  {
+   "slug": "digging-dog-empty",
+   "name": "DiggingDogEmpty",
+   "title": "Búsqueda sin resultados",
+   "description": "Cuando una búsqueda sale vacía, un perrito escarba con tierra que salta y mueve la cola hasta encontrar un hueso brillante. Con el hueso aparecen sugerencias parecidas para que el usuario no se vaya con las manos vacías.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Tiendas en línea",
+    "Buscadores",
+    "Mascotas",
+    "Estados vacíos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "dgS"
+  },
+  {
+   "slug": "ai-thinking-orb",
+   "name": "AiThinkingOrb",
+   "title": "Orbe de IA pensando",
+   "description": "Una esfera de metal líquido iridiscente que se deforma en tiempo real, rodeada por una nube de partículas que orbitan. Mientras la IA piensa, la superficie hierve y las partículas giran en espiral; al terminar se calma y suelta un pulso de luz. Reacciona cuando acercas el cursor.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Asistentes de IA",
+    "Chatbots",
+    "Voz",
+    "Productos IA"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "obS"
+  },
+  {
+   "slug": "lucky-dice",
+   "name": "LuckyDice",
+   "title": "Dados de la suerte",
+   "description": "Dos dados de acrílico con esquinas redondeadas que giran por el aire, rebotan en una mesa de fieltro con sombras reales y caen en un resultado. Ideal para sorteos, descuentos sorpresa o elegir algo al azar. Se lanzan con el botón o tocando la mesa.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Sorteos",
+    "Promociones",
+    "Juegos",
+    "Tiendas en línea"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ddS"
+  },
+  {
+   "slug": "data-galaxy",
+   "name": "DataGalaxy",
+   "title": "Galaxia de datos",
+   "description": "Miles de partículas forman una galaxia espiral en 3D con núcleo brillante. Mientras analiza, los brazos giran más rápido y las estrellas se agrupan por color; al terminar se separan en tres cúmulos que representan tus segmentos. Se inclina con el cursor.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Analítica",
+    "CRM",
+    "Segmentación",
+    "Data science"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gxS"
+  },
+  {
+   "slug": "particle-writer",
+   "name": "ParticleWriter",
+   "title": "Partículas que escriben",
+   "description": "Dos mil partículas giran como un anillo de carga que se va llenando; al terminar vuelan y forman la palabra que quieras, con resortes que las regresan a su lugar cuando las empujas con el cursor o el dedo. Ideal como pantalla de bienvenida de marca.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Pantalla de inicio",
+    "Marcas",
+    "Portafolios",
+    "Lanzamientos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ptS"
+  },
+  {
+   "slug": "particle-photo",
+   "name": "ParticlePhoto",
+   "title": "Foto que se arma",
+   "description": "Al subir una imagen, miles de partículas con el color de cada pixel viajan en una corriente curva y se acomodan en su lugar, columna por columna, hasta formar la foto. Al terminar la imagen queda nítida con un brillo que la recorre, y si pasas el cursor los pixeles se apartan.",
+   "section": "carga-estados",
+   "sectionName": "Carga y estados",
+   "kind": "ilu",
+   "tags": [
+    "Subir imágenes",
+    "Galerías",
+    "Redes sociales",
+    "Editores de foto"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ftS"
+  },
+  {
+   "slug": "loteria-metrics",
+   "name": "LoteriaMetrics",
+   "title": "Lotería de métricas",
+   "description": "Tus indicadores como cartas de lotería, con número, ilustración de trazo grueso y papel con textura. Al cantar una carta se voltea y muestra la cifra; cae un frijol encima y, cuando se llena la tabla, grita ¡Lotería! Cada carta también se voltea con un toque.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Tableros de ventas",
+    "Reportes",
+    "Restaurantes",
+    "Marcas mexicanas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ltS"
+  },
+  {
+   "slug": "clay-piggy-bank",
+   "name": "ClayPiggyBank",
+   "title": "Alcancía de barro",
+   "description": "Un cochinito de barro vidriado en 3D con flores pintadas a mano. Cada ahorro es una moneda dorada que gira, cae por la ranura y suena. La barra avanza, la cantidad se escribe también en letras y, al llegar a la meta, el cochinito brinca y suelta una fuente de monedas.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Ahorro",
+    "Fintech",
+    "Metas",
+    "Cajas populares"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "alS"
+  },
+  {
+   "slug": "receipt-printer",
+   "name": "ReceiptPrinter",
+   "title": "Ticket que se imprime",
+   "description": "Una impresora térmica que saca el ticket renglón por renglón, con el zumbido de la cabeza al imprimir. Trae productos, subtotal, IVA del 16 %, total, el importe en letras, un código QR y la orilla dentada. Al final lo cortas y sale volando.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Punto de venta",
+    "Tiendas",
+    "Restaurantes",
+    "Comprobantes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tkS"
+  },
+  {
+   "slug": "tianguis-price-sign",
+   "name": "TianguisPriceSign",
+   "title": "Cartulina de tianguis",
+   "description": "Un letrero de precios como los del mercado: cartulina fosforescente con textura, cinta en las esquinas y letra de plumón. Escribes producto y precio, eliges el color, y un plumón lo va rotulando letra por letra con todo y subrayado. Sirve para ofertas, menús y precios del día.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Ofertas",
+    "Mercados",
+    "Fruterías",
+    "Menús"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "ctS"
+  },
+  {
+   "slug": "clabe-transfer",
+   "name": "ClabeTransfer",
+   "title": "Transferencia con CLABE",
+   "description": "Un formulario de transferencia que valida la CLABE de verdad: separa banco, plaza, cuenta y dígito verificador, calcula el dígito con el algoritmo oficial de pesos 3-7-1 y reconoce el banco por su clave. Al enviar, el dinero viaja como partículas por la ruta y se muestran la clave de rastreo y el botón para copiarla.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Fintech",
+    "Pagos",
+    "Banca",
+    "Cobranza"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "spS"
+  },
+  {
+   "slug": "pinata-goals",
+   "name": "PinataGoals",
+   "title": "Piñata de metas",
+   "description": "Una piñata de estrella de siete picos en 3D, forrada de papel de china con flecos. Cada golpe la hace girar y columpiarse en su cuerda; al tercero se rompe, los picos salen volando y llueven dulces que rebotan en el piso. Perfecta para celebrar metas de ventas.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Metas",
+    "Gamificación",
+    "Equipos de ventas",
+    "Fiestas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pnS"
+  },
+  {
+   "slug": "papel-picado-pricing",
+   "name": "PapelPicadoPricing",
+   "title": "Precios con papel picado",
+   "description": "Una tabla de planes con una tira de papel picado que se mece arriba: cada bandera está calada con flores, rombos y picos distintos, en papel de colores translúcido. Cambia entre mensual y anual con las cifras que se recalculan, y el plan elegido se levanta. Planes con nombres de aquí: Changarro, Negocio y Empresa.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Precios",
+    "Suscripciones",
+    "Marcas mexicanas",
+    "Landing pages"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ppS2"
+  },
+  {
+   "slug": "invoice-stamp",
+   "name": "InvoiceStamp",
+   "title": "Factura que se timbra",
+   "description": "Una factura en hoja con renglones, que valida el RFC del cliente mientras escribes (persona física o moral). Al timbrar, el sello digital se genera carácter por carácter y un sello de goma con textura de tinta cae sobre la hoja con el folio fiscal (UUID), listo para copiar.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Facturación",
+    "Contabilidad",
+    "Despachos",
+    "ERP"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "fcS"
+  },
+  {
+   "slug": "neon-hours-sign",
+   "name": "NeonHoursSign",
+   "title": "Letrero de neón con horario",
+   "description": "Un letrero de neón sobre pared de ladrillo que se enciende con parpadeo y zumbido. Lee la hora real de quien visita la página y dice si el negocio está abierto, cuánto falta para cerrar o cuándo abre. Muestra el horario de la semana con el día de hoy marcado.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Horarios",
+    "Restaurantes",
+    "Bares",
+    "Tiendas físicas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "neS"
+  },
+  {
+   "slug": "trompo-order-status",
+   "name": "TrompoOrderStatus",
+   "title": "Trompo al pastor",
+   "description": "El estado de un pedido de taquería en 3D: el trompo gira frente al asador con resistencias que brillan, sale humo y vuelan chispas. El cuchillo rebana y cada taco aparece en el plato con su carne y su piña; el contador avanza hasta que la orden está lista.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Taquerías",
+    "Pedidos",
+    "Cocinas",
+    "Delivery"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "trS"
+  },
+  {
+   "slug": "bill-counter",
+   "name": "BillCounter",
+   "title": "Contador de billetes",
+   "description": "Una contadora con pantalla LED verde y tolva arriba: los billetes salen volando uno tras otro con su tic-tic, giran y se apilan en la bandeja mientras sube el total y las piezas. Al final desglosa por denominación y escribe el importe en letras, listo para el corte de caja.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Corte de caja",
+    "Tiendas",
+    "Cajeros",
+    "Tesorería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "blS"
+  },
+  {
+   "slug": "talavera-kpi-board",
+   "name": "TalaveraKpiBoard",
+   "title": "Tablero de talavera",
+   "description": "Una tarjeta de indicadores enmarcada en azulejos de talavera hechos con SVG: flor azul cobalto con centro amarillo sobre esmalte blanco. Por dentro, las ventas del día, la variación, la gráfica de la jornada y tres datos clave. Al actualizar, las cifras suben, la línea se dibuja y un brillo recorre el esmalte.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Tableros",
+    "Restaurantes",
+    "Hoteles boutique",
+    "Marcas mexicanas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tvS"
+  },
+  {
+   "slug": "payment-terminal-3d",
+   "name": "PaymentTerminal3d",
+   "title": "Terminal de pago",
+   "description": "Una terminal punto de venta en 3D con teclado, pantalla viva y ranura de papel. La tarjeta se acerca girando, salen ondas sin contacto, la pantalla pasa de \"Acerque su tarjeta\" a \"Procesando\" y \"Aprobado\", suena el bip y el comprobante sale por arriba.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Cobros",
+    "Restaurantes",
+    "Comercios",
+    "Pagos sin contacto"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tpS"
+  },
+  {
+   "slug": "appointment-booking",
+   "name": "AppointmentBooking",
+   "title": "Agenda de citas",
+   "description": "Una reserva en tres toques: servicio con precio, día de la semana (usa las fechas reales y respeta el domingo cerrado) y horario disponible, con los ocupados tachados. Al confirmar, la tarjeta gira y muestra la cita con su hoja de calendario y el aviso de recordatorio.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Barberías",
+    "Consultorios",
+    "Spas",
+    "Talleres"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "agS"
+  },
+  {
+   "slug": "coin-rain-chart",
+   "name": "CoinRainChart",
+   "title": "Lluvia de monedas",
+   "description": "Una gráfica de barras en 3D hecha de monedas de oro con canto estriado: cada venta cae girando, rebota y se apila en su hora con un destello. Las torres crecen en vivo sobre una base de cristal, el total sube y al final la hora pico se ilumina. Se gira con el cursor.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Reportes",
+    "Punto de venta",
+    "Tableros",
+    "Cierres del día"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "moS"
+  },
+  {
+   "slug": "vat-quote",
+   "name": "VatQuote",
+   "title": "Cotizador con IVA",
+   "description": "Una cotización editable: cambias cantidades, activas el descuento y el subtotal, el IVA del 16 %, el total y el importe en letras se recalculan al momento. Al enviarla, la hoja se dobla en un avión de papel que sale volando por la esquina.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Ventas B2B",
+    "Despachos",
+    "Freelancers",
+    "Talleres"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "coS"
+  },
+  {
+   "slug": "market-basket-cart",
+   "name": "MarketBasketCart",
+   "title": "Canasta del mercado",
+   "description": "El carrito de compras como canasta de palma tejida en 3D, con asa y borde trenzado. Cada producto que eliges cae girando y rebota dentro: aguacates rugosos, jitomates brillantes, limones, cebollas, chiles y un tambache de tortillas. El total y el número de piezas suben con cada uno.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Carrito de compras",
+    "Fruterías",
+    "Súper de barrio",
+    "Delivery"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cnS"
+  },
+  {
+   "slug": "inventory-jars",
+   "name": "InventoryJars",
+   "title": "Vitroleros de inventario",
+   "description": "El inventario como vitroleros de vidrio en 3D: el nivel del agua de jamaica, horchata y tamarindo es lo que queda en existencia. Cada venta mete el cucharón y baja el nivel con oleaje; el hielo flota; cuando queda poco el sabor se marca en rojo, y al rellenar el agua cae a chorro.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Inventario",
+    "Juguerías",
+    "Taquerías",
+    "Cafeterías"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "vtS"
+  },
+  {
+   "slug": "market-scale",
+   "name": "MarketScale",
+   "title": "Báscula de mercado",
+   "description": "La báscula roja de carátula de cualquier mercado, con aro cromado y aguja con física de resorte: se pasa, rebota y se asienta en el peso. Cada producto cae al platillo, el platillo baja un poco y el precio se calcula por kilo al momento.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Venta por peso",
+    "Fruterías",
+    "Carnicerías",
+    "Granel"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bsS"
+  },
+  {
+   "slug": "split-flap-payments",
+   "name": "SplitFlapPayments",
+   "title": "Tablero de próximos pagos",
+   "description": "Un tablero de paletas como los de las estaciones: cada letra gira con su paleta y su clac hasta formar el siguiente pago, con fecha, monto y los días que faltan calculados con la fecha real. Sirve para nómina, renta, proveedores e impuestos.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Tesorería",
+    "Nómina",
+    "Recordatorios",
+    "Tableros"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "sfS"
+  },
+  {
+   "slug": "loyalty-stamp-card",
+   "name": "LoyaltyStampCard",
+   "title": "Tarjeta de sellos",
+   "description": "La clásica tarjeta de cliente frecuente en cartón kraft: un sello de goma baja, golpea y deja un taco entintado y un poco chueco en cada casilla. Al completar diez, la tarjeta suelta un cupón de orden gratis con folio.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Lealtad",
+    "Taquerías",
+    "Cafeterías",
+    "Barberías"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "slS"
+  },
+  {
+   "slug": "concha-pie-chart",
+   "name": "ConchaPieChart",
+   "title": "Concha de ventas",
+   "description": "Una gráfica de pastel hecha concha: el pan dorado abajo y la costra de azúcar arriba, con sus surcos, dividida en sabores que son tus categorías (vainilla, chocolate, fresa, cajeta). Al cambiar de mes las rebanadas se transforman, y al tocar una se levanta.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Reportes",
+    "Panaderías",
+    "Cafeterías",
+    "Marcas mexicanas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ccS"
+  },
+  {
+   "slug": "cash-register",
+   "name": "CashRegister",
+   "title": "Caja registradora",
+   "description": "Una registradora antigua de latón en 3D: las teclas bajan una por una, suben las banderitas con el importe en la ventana, suena la campana y el cajón sale con billetes y monedas acomodados. Ideal para tiendas de abarrotes y marcas con estilo retro.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Punto de venta",
+    "Abarrotes",
+    "Marcas retro",
+    "Cafeterías"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rgS"
+  },
+  {
+   "slug": "star-rating",
+   "name": "StarRating",
+   "title": "Calificación con estrellas",
+   "description": "Una calificación que se siente bien: cada estrella rebota y suelta destellos al elegirla, la frase cambia según la nota y aparecen etiquetas para dar detalle sin escribir. Funciona con flechas del teclado. Al enviar, la tarjeta da las gracias.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Reseñas",
+    "Delivery",
+    "Restaurantes",
+    "Servicio al cliente"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "rtS"
+  },
+  {
+   "slug": "chalkboard-menu",
+   "name": "ChalkboardMenu",
+   "title": "Pizarra de comida corrida",
+   "description": "El menú del día en una pizarra verde con marco de madera, letra de gis con trazo irregular y polvo que cae mientras se escribe. Los guisados se pueden elegir y quedan encerrados en un círculo de gis rosa. Ideal para fondas, cocinas económicas y cafeterías.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Menús",
+    "Fondas",
+    "Cafeterías",
+    "Pedidos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pzS"
+  },
+  {
+   "slug": "kitchen-ticket-rail",
+   "name": "KitchenTicketRail",
+   "title": "Riel de comandas",
+   "description": "La pantalla de cocina como el riel de acero de siempre: las comandas entran deslizándose y quedan colgadas con su pinza, cada una con su cronómetro que pasa de verde a ámbar y a rojo parpadeante. Al marcarla lista, sale volando y las demás se recorren.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Cocinas",
+    "Restaurantes",
+    "Pantalla de cocina",
+    "Food trucks"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cmS"
+  },
+  {
+   "slug": "check-writer",
+   "name": "CheckWriter",
+   "title": "Cheque que se llena",
+   "description": "Un cheque de muestra con fondo de seguridad en guilloché generado con SVG y banda magnética. Escribes el importe y una pluma lo llena con letra manuscrita: fecha, beneficiario, la cantidad en letras con el formato de \"00/100 M.N.\" y al final la firma se traza sola.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Pagos a proveedores",
+    "Tesorería",
+    "Contabilidad",
+    "Despachos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "chS"
+  },
+  {
+   "slug": "holographic-badge",
+   "name": "HolographicBadge",
+   "title": "Gafete holográfico",
+   "description": "Un gafete de empleado en 3D que cuelga de su cordón con física de péndulo: lo jalas con el cursor y se columpia y gira. Tiene lámina holográfica que cambia de color según el ángulo. Al registrar la entrada se voltea y muestra el código QR con la hora real.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "d3",
+   "tags": [
+    "Recursos humanos",
+    "Control de asistencia",
+    "Eventos",
+    "Credenciales"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gfS2"
+  },
+  {
+   "slug": "delivery-tracker",
+   "name": "DeliveryTracker",
+   "title": "Repartidor en camino",
+   "description": "El seguimiento de un pedido sobre un mapa ilustrado de colonia, con calles de nombres conocidos, parque, glorieta y manzanas. La moto recorre la ruta girando en cada esquina, la línea recorrida se pinta, el tiempo baja y la casa del cliente late al llegar.",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "mx",
+   "tags": [
+    "Delivery",
+    "Restaurantes",
+    "Logística",
+    "Paquetería"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rpS"
+  },
+  {
+   "slug": "split-the-bill",
+   "name": "SplitTheBill",
+   "title": "Dividir la cuenta",
+   "description": "Para dividir la cuenta en la mesa: eliges a una persona y tocas lo que pidió; un platillo puede compartirse entre varios. Cada quien ve su parte con propina del 10 % ya incluida, o se cambia a partes iguales con un toque. Al cobrar, cada tarjeta marca \"pagado\".",
+   "section": "negocio",
+   "sectionName": "Negocio",
+   "kind": "neg",
+   "tags": [
+    "Restaurantes",
+    "Bares",
+    "Pagos",
+    "Apps de mesa"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "dcS"
+  },
+  {
+   "slug": "filing-cabinet-menu",
+   "name": "FilingCabinetMenu",
+   "title": "Archivero de secciones",
+   "description": "Un menú hecho archivero de metal en 3D: cada cajón es una sección con su etiqueta y jaladera. Al elegirlo, el cajón se desliza con rebote y asoman las carpetas de papel manila con sus pestañas, que son las subsecciones. Se maneja tocando el cajón o con los botones de abajo.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Menús",
+    "Paneles",
+    "Documentos",
+    "Intranets"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "arS"
+  },
+  {
+   "slug": "folder-tabs",
+   "name": "FolderTabs",
+   "title": "Carpetas con pestañas",
+   "description": "Unas pestañas que son carpetas de papel manila de colores: la elegida pasa al frente con rebote y muestra sus hojas, con clip y sello; las demás quedan atrás un poco más oscuras. Funciona como un tablist accesible con flechas del teclado.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Pestañas",
+    "Expedientes",
+    "Paneles",
+    "Despachos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cpS"
+  },
+  {
+   "slug": "polaroid-gallery",
+   "name": "PolaroidGallery",
+   "title": "Polaroids que se revelan",
+   "description": "Una galería como montón de fotos instantáneas sobre la mesa: arrastras la de arriba y la avientas con su inercia, y la siguiente se revela poco a poco, de oscura y verdosa a color, como una instantánea de verdad. Cada una tiene pie escrito a mano y cinta.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Galerías",
+    "Portafolios",
+    "Recuerdos",
+    "Eventos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "poS"
+  },
+  {
+   "slug": "luxury-showcase",
+   "name": "LuxuryShowcase",
+   "title": "Vitrina de lujo",
+   "description": "Un configurador de producto dentro de una vitrina de cristal: reloj con manecillas a la hora real, anillo con diamante, perfume tallado, audífonos y tibor de talavera. Cambias el acabado (acero, oro, oro rosa o negro) y el precio se actualiza; «Despiece» levanta el capelo y separa las piezas en capas. Un haz de luz con polvo dorado cae sobre la base, la placa de latón lleva el nombre grabado y el producto aparece entre destellos. Se gira arrastrando y se acerca con la rueda o con doble clic.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Tiendas en línea",
+    "Joyería",
+    "Configuradores",
+    "Lanzamientos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "viS"
+  },
+  {
+   "slug": "train-stepper",
+   "name": "TrainStepper",
+   "title": "Tren de pasos",
+   "description": "Un indicador de pasos como tren de juguete: la locomotora con sus vagones avanza por la vía hasta la siguiente estación, las ruedas giran, sale vapor y suena el silbato. Las estaciones son los pasos (datos, envío, pago, listo) y el cerro del fondo se mueve más lento que el tren.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Checkout",
+    "Onboarding",
+    "Formularios por pasos",
+    "Niños"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "tnS"
+  },
+  {
+   "slug": "swipe-deck",
+   "name": "SwipeDeck",
+   "title": "Mazo para deslizar",
+   "description": "Un mazo de tarjetas que se desliza a la derecha si te gusta y a la izquierda si no, con física de arrastre: la tarjeta gira según el empuje, aparecen los sellos de \"Me gusta\" o \"Paso\" y las de atrás suben a tomar su lugar. También con botones y flechas del teclado.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Descubrimiento",
+    "Viajes",
+    "Encuestas rápidas",
+    "Citas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "mzS"
+  },
+  {
+   "slug": "magnify-dock",
+   "name": "MagnifyDock",
+   "title": "Dock con lupa",
+   "description": "Una barra de accesos de vidrio esmerilado donde los íconos crecen al acercar el cursor, con una curva suave que levanta a los vecinos. Al abrir uno, rebota y queda marcado con su punto. Íconos propios con degradados y funciona con teclado y en pantallas táctiles.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Navegación",
+    "Escritorios web",
+    "Lanzadores",
+    "Paneles"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "dkS"
+  },
+  {
+   "slug": "radial-menu",
+   "name": "RadialMenu",
+   "title": "Menú radial",
+   "description": "Un botón flotante que se abre en una rueda de seis acciones con rebote escalonado. La rebanada se elige según el ángulo del cursor o del dedo, se ilumina con tu color y su nombre aparece en el centro. Las flechas del teclado recorren la rueda y Esc la cierra.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Acciones rápidas",
+    "Apps móviles",
+    "Editores",
+    "Juegos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rdS"
+  },
+  {
+   "slug": "ring-notebook-accordion",
+   "name": "RingNotebookAccordion",
+   "title": "Libreta de argollas",
+   "description": "Un acordeón con forma de libreta de espiral: cada sección es una hoja con renglones azules, letra a mano y perforaciones. Las argollas metálicas tienen brillo y sombra, y la hoja abierta se despliega con resorte mientras las demás se cierran. Botones reales con aria-expanded.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Preguntas frecuentes",
+    "Diarios",
+    "Documentación",
+    "Educación"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lbS"
+  },
+  {
+   "slug": "liquid-tabs",
+   "name": "LiquidTabs",
+   "title": "Pestañas líquidas",
+   "description": "El indicador es una gota que se estira de una pestaña a otra como mercurio: la punta llega primero y la cola la alcanza después, unidas por un filtro «gooey». El contenido entra deslizándose y desenfocándose según la dirección. Pestañas accesibles con flechas, Inicio y Fin.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Tabs",
+    "Dashboards",
+    "Ajustes",
+    "Apps móviles"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "lqS"
+  },
+  {
+   "slug": "metro-breadcrumbs",
+   "name": "MetroBreadcrumbs",
+   "title": "Línea de metro",
+   "description": "Migas de pan y barra de progreso dibujadas como un mapa de metro: dos líneas de color que se cruzan en una estación de transbordo. Al elegir una estación, el vagón recorre las vías hasta ahí, la línea recorrida se ilumina y la ruta de texto se actualiza abajo.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Migas de pan",
+    "Pasos",
+    "Onboarding",
+    "Mapas de sitio"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "mtS"
+  },
+  {
+   "slug": "odometer-pagination",
+   "name": "OdometerPagination",
+   "title": "Paginación odómetro",
+   "description": "El número de página vive en rodillos de odómetro en 3D: cada dígito es un cilindro real que gira y rebota al cambiar, dentro de un marco de latón. Los saltos largos ruedan varios dígitos a la vez y el clic mecánico suena por cada rodillo que se mueve.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Paginación",
+    "Blogs",
+    "Tablas",
+    "Catálogos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "odS"
+  },
+  {
+   "slug": "page-flip-book",
+   "name": "PageFlipBook",
+   "title": "Libro que pasa páginas",
+   "description": "Navegación por capítulos dentro de un libro abierto en 3D: las hojas giran sobre el lomo con sombra que corre por el papel, y el índice lleva directo a cada capítulo pasando varias hojas seguidas. Pastas de piel, ilustraciones vectoriales y número de página.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Catálogos",
+    "Portafolios",
+    "Revistas",
+    "Manuales"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bkS"
+  },
+  {
+   "slug": "sticky-stack-cards",
+   "name": "StickyStackCards",
+   "title": "Tarjetas apiladas con scroll",
+   "description": "Al desplazarte, cada tarjeta se queda pegada arriba y la siguiente sube a cubrirla; las de atrás se encogen y oscurecen como un mazo que se forma. Funciona con rueda, dedo y teclado, y el botón inferior salta al siguiente paso con indicador de progreso.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Procesos",
+    "Landing pages",
+    "Servicios",
+    "Historias"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "apS"
+  },
+  {
+   "slug": "spotlight-bento",
+   "name": "SpotlightBento",
+   "title": "Bento con reflector",
+   "description": "Una cuadrícula tipo bento donde un reflector sigue al cursor: ilumina el borde de cada mosaico con tu color y deja un halo suave adentro, incluso cruzando de un mosaico a otro. Cuando no hay cursor, la luz pasea sola. Cada mosaico es un enlace con su propia mini gráfica animada.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Landing pages",
+    "Funciones",
+    "SaaS",
+    "Portafolios"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "btS"
+  },
+  {
+   "slug": "cylinder-carousel",
+   "name": "CylinderCarousel",
+   "title": "Carrusel cilíndrico 3D",
+   "description": "Ocho tarjetas curvas montadas en un cilindro real que gira con inercia al arrastrarlo y se acomoda solo en la tarjeta más cercana. El piso refleja las tarjetas, flota polvo luminoso alrededor y la tarjeta del frente avanza un poco hacia ti. Con flechas, teclado y clic en cualquier tarjeta.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Galerías",
+    "Colecciones",
+    "Portafolios",
+    "Tiendas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ccS"
+  },
+  {
+   "slug": "rolodex-3d",
+   "name": "Rolodex3d",
+   "title": "Rolodex 3D",
+   "description": "Un tarjetero de escritorio de los de antes, en 3D: las tarjetas de contacto cuelgan de un eje metálico y caen una tras otra al girar la perilla. Se arrastra hacia arriba o abajo, responde a la rueda del ratón y el índice de letras salta directo al contacto. Cada tarjeta suena al caer.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Contactos",
+    "Directorios",
+    "CRM",
+    "Agendas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rxS"
+  },
+  {
+   "slug": "constellation-menu",
+   "name": "ConstellationMenu",
+   "title": "Constelación de secciones",
+   "description": "Menú principal hecho de 2,400 partículas: al elegir una sección, las estrellas viajan en enjambre y forman su ícono (casa, cohete, personas o sobre). Cada partícula llega con su propio retraso, respira y se dispersa al pasar el cursor. Usa un solo shader en la GPU, así que se mantiene ligera.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Menús",
+    "Héroes",
+    "Landing pages",
+    "Partículas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cnS"
+  },
+  {
+   "slug": "holographic-card",
+   "name": "HolographicCard",
+   "title": "Tarjeta holográfica",
+   "description": "Una credencial con foil holográfico de verdad: el arcoíris, los destellos y el brillo siguen el ángulo de la tarjeta mientras se inclina hacia el cursor, igual que una carta coleccionable. Al hacer clic se voltea con rebote y muestra el reverso. Sin cursor, se balancea sola.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Membresías",
+    "Premios",
+    "Coleccionables",
+    "Perfiles"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "hoS"
+  },
+  {
+   "slug": "hanging-badge",
+   "name": "HangingBadge",
+   "title": "Tarjeta colgante",
+   "description": "Un gafete que cuelga de un listón con física real: se arrastra, se estira, se balancea y gira sobre su clip al soltarlo. El listón es una cuerda simulada con tensión y lleva la marca impresa; un brillo recorre el plástico según la velocidad. Con teclado recibe un empujón.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Eventos",
+    "Perfiles",
+    "Equipos",
+    "Portafolios"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cgS"
+  },
+  {
+   "slug": "scratch-card",
+   "name": "ScratchCard",
+   "title": "Raspa y gana",
+   "description": "Una tarjeta de rasca y gana con foil plateado de verdad: brillo metálico, letras en relieve y virutas que caen mientras raspas con el dedo o el cursor. Al descubrir más de la mitad, el foil se desvanece solo, salta confeti y aparece el cupón. Con botón para raspar todo de un jalón.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Cupones",
+    "Promociones",
+    "Gamificación",
+    "Lealtad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rsS"
+  },
+  {
+   "slug": "tear-off-ticket",
+   "name": "TearOffTicket",
+   "title": "Boleto desprendible",
+   "description": "Un boleto de concierto con talón perforado que se arranca de verdad: al jalarlo se dobla sobre la línea de puntos, cruje y, pasado el punto de quiebre, se suelta y cae girando con gravedad mientras el boleto se sella como «Validado». Funciona con dedo, cursor y teclado.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Eventos",
+    "Check-in",
+    "Confirmaciones",
+    "Boletos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "boS"
+  },
+  {
+   "slug": "liquid-glass-bar",
+   "name": "LiquidGlassBar",
+   "title": "Barra de vidrio líquido",
+   "description": "La estética de vidrio líquido de iOS 26 hecha para la web: la barra refracta y dobla el contenido que pasa por detrás, con brillo en los bordes y una gota de vidrio más gruesa que marca la pestaña activa. La gota se arrastra con el dedo, se estira según la velocidad y se acomoda sola. En navegadores sin refracción cae a un desenfoque elegante.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Tab bars",
+    "Apps móviles",
+    "Tendencia 2025",
+    "Reproductores"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "lgS"
+  },
+  {
+   "slug": "curtain-menu",
+   "name": "CurtainMenu",
+   "title": "Menú cortina editorial",
+   "description": "Un menú a pantalla completa de estudio de diseño: la cortina se abre en círculo desde el botón, las opciones suben escalonadas en tipografía serif gigante y cada letra rueda hacia arriba al pasar el cursor. Una vista previa de cada sección flota y sigue al cursor con inercia. Se cierra con Esc.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Portafolios",
+    "Estudios",
+    "Agencias",
+    "Editorial"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ctS"
+  },
+  {
+   "slug": "axolotl-tab-bar",
+   "name": "AxolotlTabBar",
+   "title": "Ajolote guía",
+   "description": "Una barra de pestañas con mascota: un ajolote rosa camina hasta la pestaña que elijas, mueve las patitas, la cola y las branquias, voltea hacia donde va y corre si la pestaña está lejos. Al llegar da un saltito y suelta un corazón; si nadie lo toca, parpadea y bosteza. Pestañas accesibles con flechas.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Apps infantiles",
+    "Marcas divertidas",
+    "Onboarding",
+    "Mascotas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ajS"
+  },
+  {
+   "slug": "disintegrate-cards",
+   "name": "DisintegrateCards",
+   "title": "Tarjetas que se desintegran",
+   "description": "Al descartar una notificación, la tarjeta se deshace en miles de partículas de su propio color que se van como polvo con el viento, de izquierda a derecha, y la lista se cierra suavemente. «Deshacer» rebobina el efecto: el polvo regresa y la tarjeta se arma de nuevo en su lugar.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Notificaciones",
+    "Bandejas",
+    "Listas",
+    "Microinteracciones"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "dzS"
+  },
+  {
+   "slug": "section-cube",
+   "name": "SectionCube",
+   "title": "Cubo de secciones",
+   "description": "Cada sección es una cara de un cubo en 3D. Al cambiar, el cubo se aleja, gira con un pequeño rebote y vuelve a acercarse, como una cámara que da la vuelta. También se gira arrastrando de lado y con las flechas del teclado; la sombra se encoge mientras flota.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Tabs",
+    "Presentaciones",
+    "Planes",
+    "Héroes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cbS"
+  },
+  {
+   "slug": "card-fan",
+   "name": "CardFan",
+   "title": "Abanico de cartas",
+   "description": "Cinco cartas abiertas en abanico sobre un paño verde, como una mano de juego. Al pasar el cursor la carta se levanta y las vecinas se apartan; al elegirla, viaja al centro y se voltea para revelar su ilustración y su mensaje. Las demás se recogen y vuelven al abanico al soltarla.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Selección",
+    "Planes",
+    "Gamificación",
+    "Descubrimiento"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "abS"
+  },
+  {
+   "slug": "invitation-envelope",
+   "name": "InvitationEnvelope",
+   "title": "Sobre de invitación",
+   "description": "Una invitación que se abre como un sobre de papel: el sello de lacre se parte en dos y cae, la solapa gira sobre su doblez y la tarjeta sube del bolsillo y se acerca a ti. Trae botones de confirmación y, al decir «Asistiré», lanza confeti. Se vuelve a cerrar con un botón.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Eventos",
+    "Bodas",
+    "Lanzamientos",
+    "Confirmaciones"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "sbS"
+  },
+  {
+   "slug": "toy-pile-menu",
+   "name": "ToyPileMenu",
+   "title": "Pila de juguetes 3D",
+   "description": "Un menú de portafolio que se juega: cada categoría deja caer sus figuras de plastilina (cubos, donas, cápsulas, gemas y conos) que rebotan, ruedan y se apilan con física real. El cursor las empuja, un toque las hace saltar y «Sacudir» las revuelve. Inspirado en los estudios que convierten su menú en una pila de objetos.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Portafolios",
+    "Estudios",
+    "Héroes",
+    "Marcas divertidas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "jgS"
+  },
+  {
+   "slug": "portal-card",
+   "name": "PortalCard",
+   "title": "Tarjeta portal",
+   "description": "Una tarjeta con marco dorado que en realidad es una ventana: detrás hay un paisaje en 3D con capas a distintas profundidades, luna o sol y luciérnagas. Al inclinarla con el cursor te asomas y las capas se mueven con paralaje real. Tres escenas (bosque, desierto y mar) que suben desde el fondo al cambiar.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Héroes",
+    "Turismo",
+    "Coleccionables",
+    "Portadas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ptS"
+  },
+  {
+   "slug": "scramble-menu",
+   "name": "ScrambleMenu",
+   "title": "Menú que baraja letras",
+   "description": "Un menú editorial en tipografía monoespaciada: al pasar el cursor, cada palabra baraja sus letras con símbolos aleatorios hasta acomodarse, y a la derecha una pila de miniaturas trae al frente la imagen de esa sección con un giro. Inspirado en los menús con letras que se barajan y pilas de miniaturas de Codrops.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Portafolios",
+    "Estudios",
+    "Editorial",
+    "Menús"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "bjS"
+  },
+  {
+   "slug": "expanding-pill-nav",
+   "name": "ExpandingPillNav",
+   "title": "Menú expansivo redondeado",
+   "description": "Una barra en forma de píldora que, al elegir una sección, se expande en un panel redondeado con sus subsecciones apareciendo escalonadas, mientras la portada de fondo se descubre como una cortina que sube y deja ver la siguiente. Inspirado en el menú expansivo con portada que se desvela de Codrops.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Revistas",
+    "Marcas",
+    "Mega menús",
+    "Editorial"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rnS"
+  },
+  {
+   "slug": "infinite-vertical-menu",
+   "name": "InfiniteVerticalMenu",
+   "title": "Menú vertical infinito",
+   "description": "Una lista de secciones en tipografía serif enorme que gira sin fin: se arrastra, responde a la rueda con inercia y se acomoda sola en la opción central. Las líneas se curvan como un tambor al alejarse del centro y una tarjeta de color en medio cambia según la sección. Inspirado en el menú vertical infinito de Codrops.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Portafolios",
+    "Catálogos",
+    "Selector",
+    "Editorial"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "ifS"
+  },
+  {
+   "slug": "pin-relief-wall",
+   "name": "PinReliefWall",
+   "title": "Muro de relieve",
+   "description": "Un muro de más de mil pines de yeso en 3D, como un juguete de pines: se levantan bajo el cursor dejando una huella que se borra despacio, y al elegir una sección esculpen su ícono en relieve con luz rasante y sombras reales. Inspirado en el muro que se esculpe con el cursor de Immersive Garden.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "d3",
+   "tags": [
+    "Héroes",
+    "Portafolios",
+    "Menús",
+    "Arte interactivo"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "rlS"
+  },
+  {
+   "slug": "dot-sand-titles",
+   "name": "DotSandTitles",
+   "title": "Arena de puntos",
+   "description": "El título de cada sección está hecho de miles de granos en matriz de puntos. El cursor los esparce como si soplaras arena y regresan con resorte a su lugar; al cambiar de sección, los granos viajan y forman la nueva palabra. Inspirado en la tipografía de puntos que el cursor revuelve de Newmix.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Héroes",
+    "Marcas",
+    "Cafeterías",
+    "Partículas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "aeS"
+  },
+  {
+   "slug": "glitch-cut-cards",
+   "name": "GlitchCutCards",
+   "title": "Tarjetas con corte glitch",
+   "description": "Tarjetas de perfil o producto donde, al pasar el cursor o enfocar, la imagen se rebana en franjas que entran desfasadas con aberración de color y revelan una segunda versión (el uniforme alterno, la otra cara del producto). Con cinta de texto en movimiento abajo. Inspirado en el casco que cambia en rebanadas glitch del sitio de Lando Norris.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "tar",
+   "tags": [
+    "Equipos",
+    "Deportes",
+    "Moda",
+    "Lanzamientos"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "gcS"
+  },
+  {
+   "slug": "preview-reel",
+   "name": "PreviewReel",
+   "title": "Carrete con vista previa",
+   "description": "Un carrete horizontal de colecciones que se arrastra con inercia y se repite sin fin; las tarjetas cercanas al centro crecen y se enderezan. Al tocar una, su cuadrícula de imágenes sale volando desde la tarjeta y se acomoda en un mosaico. Inspirado en el menú arrastrable con vistas previas en cuadrícula de Codrops.",
+   "section": "navegacion-tarjetas",
+   "sectionName": "Navegación y tarjetas",
+   "kind": "nav",
+   "tags": [
+    "Galerías",
+    "Tiendas",
+    "Portafolios",
+    "Colecciones"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "crS"
+  },
+  {
+   "slug": "finance-dashboard",
+   "name": "FinanceDashboard",
+   "title": "Panel de finanzas",
+   "description": "Un dashboard bancario con saldo que cuenta hacia arriba, gráfica de flujo que se transforma al cambiar el rango (7 días, 1 mes, 1 año) con cursor de precisión y tooltip, tarjeta de débito de vidrio que se inclina, dona de gastos por categoría y últimos movimientos. Se reacomoda solo en pantallas angostas.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "Fintech",
+    "Banca",
+    "Wallets",
+    "Dashboards"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "fiS"
+  },
+  {
+   "slug": "saas-analytics",
+   "name": "SaasAnalytics",
+   "title": "Analítica SaaS",
+   "description": "Una app de analítica completa: barra lateral que se contrae con la pestaña activa deslizándose, indicadores con conteo animado y mini gráficas, barras apiladas por canal que se reacomodan al ocultar una serie, tooltip con el desglose, visitantes en vivo y embudo de conversión. Cambiar de periodo o de sección recalcula todo con transición; en celular el menú se vuelve un cajón.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "SaaS",
+    "Analítica",
+    "Admin",
+    "Plantillas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "anS"
+  },
+  {
+   "slug": "operations-globe",
+   "name": "OperationsGlobe",
+   "title": "Globo de operaciones",
+   "description": "Un centro de mando con un globo terráqueo de puntos (continentes reales) y atmósfera brillante. Cada operación dispara un arco de luz desde tu ciudad hacia su destino, con un anillo de impacto al llegar, mientras el total del día cuenta hacia arriba y la lista de movimientos entra deslizándose. Se gira arrastrando con inercia y se elige la ciudad de origen.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "d3",
+   "tags": [
+    "Fintech",
+    "Logística",
+    "Centros de mando",
+    "Héroes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "glS"
+  },
+  {
+   "slug": "live-trading",
+   "name": "LiveTrading",
+   "title": "Trading en vivo",
+   "description": "Una terminal de trading con velas japonesas que se mueven en tiempo real: la última vela late con cada tick, nacen velas nuevas, la media móvil se recalcula y la etiqueta del precio parpadea en verde o rojo. Cursor de precisión con apertura, máximo, mínimo y cierre, libro de órdenes con barras de profundidad y formulario de compra o venta.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "d3",
+   "tags": [
+    "Trading",
+    "Cripto",
+    "Bolsa",
+    "Tiempo real"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "trS"
+  },
+  {
+   "slug": "health-activity",
+   "name": "HealthActivity",
+   "title": "Salud y actividad",
+   "description": "La pantalla de una app de salud dentro de un teléfono, con su panel de escritorio al lado: anillos de actividad con degradado y brillo que se cierran al entrar, ritmo cardiaco con electro en vivo y corazón que late, fases de sueño, pasos de la semana contra la meta, vaso de agua que se llena con ola y racha de días.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Salud",
+    "Fitness",
+    "Apps móviles",
+    "Wearables"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "saS"
+  },
+  {
+   "slug": "smart-home-3d",
+   "name": "SmartHome3d",
+   "title": "Casa inteligente 3D",
+   "description": "El plano de un departamento en 3D isométrico con muebles: cada cuarto se ilumina de verdad al encender su luz (desde el panel o tocándolo en el plano) y el consumo de energía se actualiza. La perilla de clima se arrastra en círculo y tiñe la casa de frío a cálido. Al llegar la noche, las ventanas y lámparas brillan más.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "d3",
+   "tags": [
+    "Domótica",
+    "IoT",
+    "Apps de control",
+    "Inmobiliarias"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "caS"
+  },
+  {
+   "slug": "aurora-login",
+   "name": "AuroraLogin",
+   "title": "Inicio de sesión con aurora",
+   "description": "Pantalla de acceso a dos columnas: una aurora animada con grano de película y testimonio en tipografía serif, y un formulario con etiquetas flotantes, validación del correo, barra de seguridad de la contraseña, botón para mostrarla y un botón que se vuelve cargador y luego palomita antes de la bienvenida. Opciones de llave de acceso y enlace por correo.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Autenticación",
+    "SaaS",
+    "Registro",
+    "Formularios"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "loS"
+  },
+  {
+   "slug": "pricing-page",
+   "name": "PricingPage",
+   "title": "Página de precios",
+   "description": "Tres planes con interruptor mensual o anual: la pastilla se desliza, los precios ruedan al nuevo monto y aparece cuánto ahorras al año. El plan recomendado lleva un borde de degradado que gira sin parar. En celular los planes se vuelven un carrusel deslizable con anclaje.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Precios",
+    "SaaS",
+    "Suscripciones",
+    "Landing pages"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "prS"
+  },
+  {
+   "slug": "kanban-board",
+   "name": "KanbanBoard",
+   "title": "Tablero kanban",
+   "description": "Un tablero de tareas donde las tarjetas se arrastran entre columnas: se levantan con sombra y una leve inclinación, dejan un hueco punteado donde van a caer y la columna destino se ilumina. Con teclado: espacio para tomar, flechas para mover y espacio para soltar. Al completar una tarea salta confeti y sube la barra de avance del sprint.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Gestión de proyectos",
+    "Arrastrar y soltar",
+    "Equipos",
+    "Productividad"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "kbS"
+  },
+  {
+   "slug": "weekly-calendar",
+   "name": "WeeklyCalendar",
+   "title": "Calendario semanal",
+   "description": "Agenda de la semana con línea roja de la hora actual: arrastra en un espacio vacío para crear un evento, mueve los existentes entre días y horas con ajuste a cada 15 minutos, y tócalos para ver el detalle o borrarlos. Colores por tipo de evento y versión de tres días en celular.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Calendarios",
+    "Reservas",
+    "Productividad",
+    "Agendas"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "clS"
+  },
+  {
+   "slug": "ai-chat",
+   "name": "AiChat",
+   "title": "Chat con IA",
+   "description": "La pantalla de un asistente de IA: historial de conversaciones, puntos de «pensando», respuesta que se escribe palabra por palabra con cursor parpadeante y formato (negritas, código y tablas), sugerencias rápidas y caja de texto que crece. El botón de enviar se vuelve «Detener» mientras responde.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "IA",
+    "Chat",
+    "Soporte",
+    "Asistentes"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "aiS"
+  },
+  {
+   "slug": "music-player",
+   "name": "MusicPlayer",
+   "title": "Reproductor de música",
+   "description": "Un reproductor que suena de verdad: cada canción es una pieza corta sintetizada en el navegador. La portada crece al reproducir, el fondo toma los colores de la portada y cambia con transición suave, y la onda se llena al avanzar (clic o flechas para adelantar). Botón de me gusta y lista de reproducción con ecualizador animado en la pista actual.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Música",
+    "Podcasts",
+    "Apps móviles",
+    "Multimedia"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "muS"
+  },
+  {
+   "slug": "orders-table",
+   "name": "OrdersTable",
+   "title": "Tabla de pedidos",
+   "description": "La vista de pedidos de una tienda en línea: búsqueda en vivo, filtros por estado con contador, columnas ordenables, selección múltiple con barra de acciones que sube rebotando y panel lateral con el detalle y la línea de tiempo del envío. Encabezado fijo, paginación y mini tendencia por cliente.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "E-commerce",
+    "Admin",
+    "Tablas",
+    "Back office"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pdS"
+  },
+  {
+   "slug": "settings-screen",
+   "name": "SettingsScreen",
+   "title": "Pantalla de ajustes",
+   "description": "Ajustes de cuenta con navegación lateral que sigue al desplazamiento, selector de tema con miniaturas que cambian toda la tarjeta a claro, oscuro o según el sistema, colores de acento que repintan la interfaz al instante, interruptores con rebote, botón de guardar que aparece solo cuando hay cambios y un borrado de cuenta que exige mantener presionado.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Ajustes",
+    "Cuentas",
+    "Preferencias",
+    "SaaS"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "sjS"
+  },
+  {
+   "slug": "command-palette-tasks",
+   "name": "CommandPaletteTasks",
+   "title": "Paleta de comandos",
+   "description": "Un gestor de tareas denso y oscuro, al estilo de las herramientas de 2026 con poco adorno y mucha información, con paleta de comandos que se abre con ⌘K o Ctrl+K. La búsqueda es tolerante a errores y resalta las letras que coinciden; se navega con flechas y Enter. Los comandos sí hacen cosas: crear tarea, cambiar estado, asignar o cambiar de tema.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Productividad",
+    "Atajos",
+    "Herramientas internas",
+    "Teclado"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "cmS"
+  },
+  {
+   "slug": "ai-forecast",
+   "name": "AiForecast",
+   "title": "Pronóstico con IA explicada",
+   "description": "Un pronóstico de ventas que no es caja negra: muestra la banda de confianza, los factores que empujan el número hacia arriba o abajo, la fuente de datos, la ventana de tiempo y el nivel de confianza. Una persona puede corregirlo con un control deslizante que dibuja su ajuste encima, y aprobarlo. Sigue la tendencia de 2026 de IA que se puede revisar y anular.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "IA",
+    "Pronósticos",
+    "Finanzas",
+    "Planeación"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "pnS"
+  },
+  {
+   "slug": "modular-dashboard",
+   "name": "ModularDashboard",
+   "title": "Panel modular editable",
+   "description": "Un dashboard que cada persona acomoda a su gusto: en modo edición los widgets tiemblan como íconos de teléfono, se arrastran para cambiar de lugar con animación y se agrandan o achican con un botón. Además cambia la densidad según el rol: dirección ve pocos números grandes y análisis ve más gráficas. Es la idea de interfaz modular por rol que marca 2026.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "Dashboards",
+    "Personalización",
+    "Arrastrar y soltar",
+    "SaaS"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "mdS"
+  },
+  {
+   "slug": "warehouse-3d",
+   "name": "Warehouse3d",
+   "title": "Almacén 3D",
+   "description": "Un tablero de inventario sobre un almacén en 3D: cada caja de los racks se pinta según su nivel de existencias, los filtros por categoría apagan lo demás, el cursor muestra el detalle de cada ubicación y un robot recorre el pasillo recogiendo pedidos mientras el contador de la cola baja. Inspirado en los dashboards de almacén con tonos suaves y jerarquía clara.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "d3",
+   "tags": [
+    "Logística",
+    "Inventarios",
+    "E-commerce",
+    "Operaciones"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "alS"
+  },
+  {
+   "slug": "mobile-banking",
+   "name": "MobileBanking",
+   "title": "Banca móvil",
+   "description": "La app de un banco ficticio con acabado editorial: saldo en tipografía serif que se difumina al ocultarlo, tarjetas apiladas que se deslizan, accesos rápidos y un flujo de envío completo con teclado numérico, control deslizante para confirmar y una pantalla de éxito que se expande en círculo con palomita dibujada. Todo con datos de ejemplo.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "pan",
+   "tags": [
+    "Fintech",
+    "Banca",
+    "Pagos",
+    "Apps móviles"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "bmS"
+  },
+  {
+   "slug": "cohort-retention",
+   "name": "CohortRetention",
+   "title": "Cohortes y retención",
+   "description": "La tabla triangular de cohortes que usan los equipos de producto: cada celda se pinta según qué tanto regresó esa generación de usuarios, con tooltip y resaltado de fila y columna al pasar el cursor. Cambia entre retención e ingresos con transición, y abajo trae un calendario de actividad estilo mapa de calor con las últimas 26 semanas.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "Producto",
+    "Analítica",
+    "Retención",
+    "Mapas de calor"
+   ],
+   "tier": "gratis",
+   "react": false,
+   "prototypeId": "coS"
+  },
+  {
+   "slug": "data-story",
+   "name": "DataStory",
+   "title": "Historia de datos",
+   "description": "Un reporte que se cuenta solo: al desplazarte por los párrafos, la gráfica de al lado reacciona a cada paso: dibuja la línea, resalta el pico del lanzamiento, marca la caída con su explicación, compara contra la meta y termina con el número que importa. Es el estilo de «data storytelling» que en 2026 está reemplazando a los tableros llenos de gráficas.",
+   "section": "dashboards-pantallas",
+   "sectionName": "Dashboards y pantallas",
+   "kind": "dash",
+   "tags": [
+    "Reportes",
+    "Storytelling",
+    "Editorial",
+    "Presentaciones"
+   ],
+   "tier": "pro",
+   "react": false,
+   "prototypeId": "hsS"
+  }
+ ]
+}

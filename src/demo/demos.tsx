@@ -1,0 +1,96 @@
+/** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
+import { useState, type ReactNode } from "react";
+import {
+  BalloonUpload,
+  IridescentUpload,
+  LedOtp,
+  ParticleCode,
+  ArchiveWithUndo,
+  SaveButton,
+  TerminalVerify,
+  TrashBin,
+  type Skin,
+} from "../index";
+
+export type Family = "ilu" | "pre" | "efx" | "prf";
+
+export interface Entry {
+  id: string;
+  title: string;
+  desc: string;
+  tags: string[];
+  family: Family;
+  accent: string;
+  skin: Skin;
+  render: (p: { accent: string; skin: Skin }) => ReactNode;
+}
+
+
+/** Tarjeta de ajustes para mostrar SaveButton con una falla simulada. */
+function SaveDemo({ accent, skin }: { accent: string; skin: Skin }) {
+  const [fail, setFail] = useState(false);
+  const night = skin === "noche";
+  return (
+    <div className={`grid h-[440px] place-items-center p-[18px] ${night ? "bg-[#090b10] text-zinc-100" : "bg-[#f4f5f7] text-slate-900"}`}>
+      <div className={`grid w-full max-w-[380px] gap-3.5 rounded-[18px] border p-[18px] ${night ? "border-[#222836] bg-[#11141b]" : "border-[#e3e7ee] bg-white"}`}>
+        <div className="flex items-center justify-between"><b className="text-[15px] font-semibold">Configuración de la tienda</b><small className="text-[13px] text-slate-500">Cambios sin guardar</small></div>
+        <label className="grid gap-1.5 text-[13px] font-semibold text-slate-500">Nombre de la tienda
+          <input defaultValue="Café La Chispa" className={`h-[42px] rounded-[10px] border px-3 text-sm font-medium outline-none ${night ? "border-[#222836] bg-[#0c0f15] text-zinc-100" : "border-[#e3e7ee] bg-[#f6f7f9] text-slate-900"}`} />
+        </label>
+        <label className="flex cursor-pointer items-center gap-2 text-[13px] text-slate-500"><input type="checkbox" checked={fail} onChange={(e) => setFail(e.target.checked)} style={{ accentColor: accent }} />Simular falla de red</label>
+        <SaveButton accent={accent} skin={skin} onSave={() => new Promise((ok, no) => setTimeout(fail ? no : ok, 1300))} />
+      </div>
+    </div>
+  );
+}
+
+export const ENTRIES: Entry[] = [
+  {
+    id: "trash-bin", title: "Bote que traga", family: "ilu", accent: "#ff4d2e", skin: "dia",
+    desc: "La tapa se abre al acercar un archivo, el papel arrugado llena el bote y al tercero se vacía, se esfuma y cae limpio levantando polvo.",
+    tags: ["Apps", "Software", "Despachos", "Tiendas en línea"],
+    render: (p) => <TrashBin {...p} className="h-[440px]" />,
+  },
+  {
+    id: "balloon-upload", title: "Globo de carga", family: "ilu", accent: "#ff5a3c", skin: "dia",
+    desc: "El globo arrugado se infla con el progreso, se mece más rápido al llenarse y revienta en confeti al 100%. El progreso del demo es simulado.",
+    tags: ["Inmobiliaria", "Recursos humanos", "Escuela", "Seguros"],
+    render: (p) => <BalloonUpload {...p} className="h-[440px]" />,
+  },
+  {
+    id: "led-otp", title: "Código en matriz de puntos", family: "pre", accent: "#ffb02e", skin: "noche",
+    desc: "Cada dígito se enciende punto por punto, como un marcador LED. Al verificar, todo el tablero cambia a verde; si falla, parpadea en rojo.",
+    tags: ["Fintech", "Banco", "Telecomunicaciones", "SaaS"],
+    render: (p) => <LedOtp {...p} className="h-[440px]" />,
+  },
+  {
+    id: "terminal-verify", title: "Verificación en terminal", family: "pre", accent: "#d33682", skin: "dia",
+    desc: "Para productos de desarrolladores: el código se pide en una consola que escribe sola, con barra de progreso en texto y respuestas de éxito o error.",
+    tags: ["Software", "Hosting", "Ciberseguridad", "SaaS"],
+    render: (p) => <TerminalVerify {...p} className="h-[440px]" />,
+  },
+  {
+    id: "iridescent-upload", title: "Carga en vidrio iridiscente", family: "efx", accent: "#8b5cf6", skin: "dia",
+    desc: "Vidrio líquido sobre un fondo tornasol que se mueve, anillos de cristal y burbujas. La barra de progreso brilla como nácar.",
+    tags: ["Fintech", "SaaS", "Inteligencia artificial", "Seguros"],
+    render: (p) => <IridescentUpload {...p} className="h-[440px]" />,
+  },
+  {
+    id: "particle-code", title: "Código en partículas", family: "efx", accent: "#a78bfa", skin: "noche",
+    desc: "Cada dígito que escribes se arma con partículas que salen de la esfera. Si el código es correcto se transforman en palomita; si no, estallan.",
+    tags: ["Ciberseguridad", "Fintech", "Gaming", "SaaS"],
+    render: (p) => <ParticleCode {...p} className="h-[440px]" />,
+  },
+  {
+    id: "save-button", title: "Guardar con estados", family: "prf", accent: "#2563eb", skin: "dia",
+    desc: "Guarda con indicador de carga y se bloquea para no enviar dos veces. Confirma con palomita y \"Guardado\"; si falla, se pone en rojo, explica qué pasó y ofrece reintentar.",
+    tags: ["SaaS", "Paneles de control", "Tiendas en línea", "Formularios"],
+    render: (p) => <SaveDemo {...p} />,
+  },
+  {
+    id: "archive-undo", title: "Archivar con deshacer", family: "prf", accent: "#4f46e5", skin: "dia",
+    desc: "En lugar de preguntar \"¿estás seguro?\", archiva al instante y ofrece deshacer durante cinco segundos, con un anillo que marca el tiempo. Funciona con clic o con Ctrl+Z.",
+    tags: ["Correo", "Gestión de tareas", "CRM", "Soporte"],
+    render: (p) => <ArchiveWithUndo {...p} className="h-[440px]" />,
+  },
+];

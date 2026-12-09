@@ -1,0 +1,636 @@
+{
+ "trash-bin": {
+  "summary": "",
+  "props": [
+   {
+    "name": "files",
+    "type": "TrashFile[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEMO"
+   },
+   {
+    "name": "onDelete",
+    "type": "(file: TrashFile, index: number) => void",
+    "optional": true,
+    "doc": "Se llama cuando un archivo entra al bote."
+   },
+   {
+    "name": "onRestore",
+    "type": "(file: TrashFile, index: number) => void",
+    "optional": true,
+    "doc": "Se llama al pulsar Deshacer."
+   },
+   {
+    "name": "onEmpty",
+    "type": "(files: TrashFile[]) => void",
+    "optional": true,
+    "doc": "Se llama cuando el bote se vacía (todos los archivos dentro)."
+   },
+   {
+    "name": "loop",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Tras vaciarse, los archivos regresan. Útil para demos; apágalo en producción.",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ hint?: string; undo?: string; deleted?: (name: string) => string; emptied?: string; deleteAria?: (name: string) => string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#ff4d2e\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "balloon-upload": {
+  "summary": "",
+  "props": [
+   {
+    "name": "upload",
+    "type": "(file: File, onProgress: (percent: number) => void) => Promise<void>",
+    "optional": true,
+    "doc": "Sube el archivo de verdad. Llama a `onProgress(0..100)` mientras avanza y resuelve al terminar.\nSi no lo pasas, el progreso es simulado y el archivo no sale del navegador."
+   },
+   {
+    "name": "onComplete",
+    "type": "(file: { name: string; size: number }) => void",
+    "optional": true,
+    "doc": "Se llama cuando el globo revienta (subida terminada)."
+   },
+   {
+    "name": "maxSize",
+    "type": "number",
+    "optional": true,
+    "doc": "Tamaño máximo en bytes. Por defecto 20 MB.",
+    "default": "20 * 1048576"
+   },
+   {
+    "name": "accept",
+    "type": "string",
+    "optional": true,
+    "doc": "Tipos aceptados por el selector, como en `<input accept>`."
+   },
+   {
+    "name": "showDemo",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Muestra el botón \"Probar con un ejemplo\".",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ hint?: string; drop?: string; dropSub?: (max: string) => string; uploading?: (name: string) => string; tooBig?: (max: string) => string; done?: string; again?: string; demo?: string; inputAria?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#ff5a3c\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "led-otp": {
+  "summary": "",
+  "props": [
+   {
+    "name": "length",
+    "type": "number",
+    "optional": true,
+    "doc": "Número de dígitos. Por defecto 6.",
+    "default": "6"
+   },
+   {
+    "name": "onVerify",
+    "type": "(code: string) => boolean | Promise<boolean>",
+    "optional": true,
+    "doc": "Valida el código. Devuelve `true` si es correcto. Si no lo pasas, se compara con `demoCode`."
+   },
+   {
+    "name": "demoCode",
+    "type": "string",
+    "optional": true,
+    "doc": "Código del demo cuando no hay `onVerify`.",
+    "default": "\"481205\""
+   },
+   {
+    "name": "onResend",
+    "type": "() => void",
+    "optional": true,
+    "doc": "Se llama al pulsar Reenviar."
+   },
+   {
+    "name": "resendSeconds",
+    "type": "number",
+    "optional": true,
+    "doc": "Segundos de espera para reenviar.",
+    "default": "30"
+   },
+   {
+    "name": "destination",
+    "type": "string",
+    "optional": true,
+    "doc": "A dónde se envió el código, se muestra en el texto.",
+    "default": "\"+52 55 •••• 0172\""
+   },
+   {
+    "name": "labels",
+    "type": "{ title?: string; subtitle?: (dest: string) => string; noCode?: string; verified?: string; resend?: string; resendIn?: (t: string) => string; demoHint?: (code: string) => string; inputAria?: (n: number) => string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#ffb02e\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "terminal-verify": {
+  "summary": "",
+  "props": [
+   {
+    "name": "length",
+    "type": "number",
+    "optional": true,
+    "doc": "Número de dígitos. Por defecto 6.",
+    "default": "6"
+   },
+   {
+    "name": "onVerify",
+    "type": "(code: string) => boolean | Promise<boolean>",
+    "optional": true,
+    "doc": "Valida el código. Si no lo pasas, se compara con `demoCode`."
+   },
+   {
+    "name": "demoCode",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"314159\""
+   },
+   {
+    "name": "maxTries",
+    "type": "number",
+    "optional": true,
+    "doc": "Intentos antes de bloquear.",
+    "default": "3"
+   },
+   {
+    "name": "command",
+    "type": "string",
+    "optional": true,
+    "doc": "Comando que aparece al inicio.",
+    "default": "\"$ chispa auth login\""
+   },
+   {
+    "name": "destination",
+    "type": "string",
+    "optional": true,
+    "doc": "A dónde se envió el código.",
+    "default": "\"ana@empresa.com\""
+   },
+   {
+    "name": "welcome",
+    "type": "string",
+    "optional": true,
+    "doc": "Mensaje de bienvenida tras verificar.",
+    "default": "\"Bienvenida, Ana. Tu sesión expira en 12 horas.\""
+   },
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "Título de la ventana.",
+    "default": "\"chispa — verificar\""
+   },
+   {
+    "name": "onSuccess",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ restart?: string; prompt?: (n: number) => string; sent?: (dest: string) => string; demoHint?: (code: string) => string; incomplete?: (n: number) => string; verified?: string; invalid?: (left: number) => string; locked?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#d33682\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "iridescent-upload": {
+  "summary": "",
+  "props": [
+   {
+    "name": "upload",
+    "type": "(file: File, onProgress: (percent: number) => void) => Promise<void>",
+    "optional": true,
+    "doc": "Sube el archivo de verdad; llama a `onProgress(0..100)`. Sin él, el progreso es simulado."
+   },
+   {
+    "name": "onComplete",
+    "type": "(file: { name: string; size: number }) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "maxRows",
+    "type": "number",
+    "optional": true,
+    "doc": "Filas visibles a la vez.",
+    "default": "2"
+   },
+   {
+    "name": "accept",
+    "type": "string",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "multiple",
+    "type": "boolean",
+    "optional": true,
+    "doc": "",
+    "default": "true"
+   },
+   {
+    "name": "showDemo",
+    "type": "boolean",
+    "optional": true,
+    "doc": "",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ title?: string; drop?: string; dropSub?: string; none?: string; summary?: (done: number, total: number) => string; ready?: string; demo?: string; inputAria?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#8b5cf6\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "particle-code": {
+  "summary": "",
+  "props": [
+   {
+    "name": "length",
+    "type": "number",
+    "optional": true,
+    "doc": "Número de dígitos. Por defecto 4.",
+    "default": "4"
+   },
+   {
+    "name": "onVerify",
+    "type": "(code: string) => boolean | Promise<boolean>",
+    "optional": true,
+    "doc": "Valida el código. Si no lo pasas, se compara con `demoCode`."
+   },
+   {
+    "name": "demoCode",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"7204\""
+   },
+   {
+    "name": "onSuccess",
+    "type": "(code: string) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "successColor",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de las partículas al verificar.",
+    "default": "\"#22c55e\""
+   },
+   {
+    "name": "labels",
+    "type": "{ demoHint?: (code: string) => string; ok?: string; bad?: string; digitAria?: (i: number) => string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#a78bfa\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "save-button": {
+  "summary": "Botón de guardar con estados de carga, éxito, error y reintento. Se bloquea mientras guarda para evitar envíos dobles.",
+  "props": [
+   {
+    "name": "onSave",
+    "type": "() => unknown | Promise<unknown>",
+    "optional": true,
+    "doc": "Guarda de verdad. Si la promesa se rechaza (o la función lanza un error), el botón pasa a \"No se guardó\".\nSi no la pasas, simula un guardado exitoso de 1.3 s."
+   },
+   {
+    "name": "labels",
+    "type": "Partial<Record<SaveState, string>>",
+    "optional": true,
+    "doc": "Textos del botón en cada estado.",
+    "default": "{}"
+   },
+   {
+    "name": "messages",
+    "type": "Partial<Record<SaveState, string>> | false",
+    "optional": true,
+    "doc": "Mensajes bajo el botón (se anuncian a lectores de pantalla). Pasa `false` para ocultarlos.",
+    "default": "{}"
+   },
+   {
+    "name": "savedFor",
+    "type": "number",
+    "optional": true,
+    "doc": "Cuánto se queda visible \"Guardado\", en ms.",
+    "default": "2200"
+   },
+   {
+    "name": "failedFor",
+    "type": "number",
+    "optional": true,
+    "doc": "Cuánto se queda visible el error antes de ofrecer reintentar, en ms.",
+    "default": "1600"
+   },
+   {
+    "name": "onStateChange",
+    "type": "(state: SaveState) => void",
+    "optional": true,
+    "doc": "Se llama en cada cambio de estado."
+   },
+   {
+    "name": "disabled",
+    "type": "boolean",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "block",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Ancho completo."
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#2563eb\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "archive-undo": {
+  "summary": "Lista que archiva al instante y ofrece deshacer durante unos segundos, en lugar de pedir confirmación.",
+  "props": [
+   {
+    "name": "items",
+    "type": "UndoItem[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEMO"
+   },
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Bandeja de entrada\""
+   },
+   {
+    "name": "undoSeconds",
+    "type": "number",
+    "optional": true,
+    "doc": "Segundos para deshacer.",
+    "default": "5"
+   },
+   {
+    "name": "onCommit",
+    "type": "(ids: string[]) => void",
+    "optional": true,
+    "doc": "Se llama cuando termina el tiempo para deshacer: aquí archivas de verdad."
+   },
+   {
+    "name": "onUndo",
+    "type": "(ids: string[]) => void",
+    "optional": true,
+    "doc": "Se llama si la persona deshace."
+   },
+   {
+    "name": "keyboard",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Escuchar Ctrl+Z / ⌘+Z mientras se puede deshacer.",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ action?: (n: number) => string; done?: (n: number) => string; undo?: string; empty?: string; emptyHint?: string; restore?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#4f46e5\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ }
+}
