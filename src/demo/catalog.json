@@ -169,7 +169,7 @@
     "Ciberseguridad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lockSt"
   },
   {
@@ -187,7 +187,7 @@
     "Fotografía"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "polSt"
   },
   {
@@ -205,7 +205,7 @@
     "Asociación civil"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "mailSt"
   },
   {
@@ -223,7 +223,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cakeSt"
   },
   {
@@ -241,7 +241,7 @@
     "Gobierno municipal"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "thSt"
   },
   {
@@ -259,7 +259,7 @@
     "Escuela"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "puzSt"
   },
   {
