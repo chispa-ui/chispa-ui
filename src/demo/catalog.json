@@ -277,7 +277,7 @@
     "Coworking"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "doorSt"
   },
   {
@@ -295,7 +295,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "slotSt"
   },
   {
