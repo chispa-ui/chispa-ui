@@ -1,0 +1,43 @@
+/* Chispa UI · Verificación suave con cuenta regresiva */
+.ch-aur {
+  --ab: #f7f6fc; --acd: #ffffff; --ak: #1e1b3a; --as: #6b6888; --abd: #e6e4f2;
+  background: var(--ab); display: grid; place-items: center; min-height: 420px;
+}
+.ch-aur[data-skin="noche"] { --ab: #0f0e1c; --acd: #18172a; --ak: #efeefa; --as: #a2a0bd; --abd: #2b2a44; }
+.ch-aur-b1, .ch-aur-b2, .ch-aur-b3 { position: absolute; border-radius: 50%; width: 70%; aspect-ratio: 1; opacity: 0.75; pointer-events: none; }
+.ch-aur-b1 { background: radial-gradient(circle, color-mix(in srgb, var(--ac) 45%, transparent), transparent 65%); top: -30%; left: -20%; animation: ch-aur-d1 12s ease-in-out infinite alternate; }
+.ch-aur-b2 { background: radial-gradient(circle, #ffc7de88, transparent 65%); bottom: -35%; right: -15%; animation: ch-aur-d2 14s ease-in-out infinite alternate; }
+.ch-aur-b3 { background: radial-gradient(circle, #b9e6ff88, transparent 65%); top: 20%; right: 20%; width: 40%; animation: ch-aur-d1 16s ease-in-out infinite alternate-reverse; }
+.ch-aur[data-skin="noche"] .ch-aur-b2, .ch-aur[data-skin="noche"] .ch-aur-b3 { opacity: 0.3; }
+@keyframes ch-aur-d1 { to { transform: translate(30%, 20%); } }
+@keyframes ch-aur-d2 { to { transform: translate(-25%, -15%); } }
+.ch-aur-w { position: relative; z-index: 2; display: grid; justify-items: center; width: 100%; }
+.ch-aur-c {
+  width: min(340px, 88%); background: var(--acd); border: 1px solid var(--abd); border-radius: 22px; padding: 24px 22px;
+  display: grid; justify-items: center; gap: 10px; text-align: center; color: var(--ak); box-shadow: 0 20px 50px #1e1b3a14;
+}
+.ch-aur-ic {
+  width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--ac) 12%, transparent); color: var(--ac); animation: ch-flt 2.6s ease-in-out infinite alternate;
+}
+.ch-aur-c h4 { font-size: 21px; }
+.ch-aur-c p { margin: 0; font-size: 14px; color: var(--as); }
+.ch-aur-bx { display: flex; gap: 10px; }
+.ch-aur-bx input {
+  width: 50px; height: 56px; border-radius: 14px; border: 1.5px solid var(--abd); background: transparent; color: var(--ak);
+  text-align: center; font: 600 24px Inter, sans-serif; animation: ch-aur-pin 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+}
+.ch-aur-bx input:focus { outline: none; border-color: var(--ac); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ac) 18%, transparent); }
+.ch-aur-c.is-bad .ch-aur-bx { animation: ch-shk 0.4s; }
+@keyframes ch-aur-pin { from { transform: translateY(14px) scale(0.8); opacity: 0; } }
+.ch-aur-btn { width: 100%; border: 0; border-radius: 12px; background: var(--ac); color: #fff; font-weight: 700; padding: 11px; cursor: pointer; min-height: 44px; transition: background 0.3s; }
+.ch-aur-btn:disabled { background: var(--abd); color: var(--as); cursor: not-allowed; }
+.ch-aur-btn.is-ok, .ch-aur-btn.is-ok:disabled { background: #16a34a; color: #fff; }
+.ch-aur-re { display: flex; align-items: center; gap: 8px; min-height: 24px; font-size: 13px; color: var(--as); }
+.ch-aur-re svg { width: 20px; height: 20px; transform: rotate(-90deg); }
+.ch-aur-re circle { fill: none; stroke-width: 3; }
+.ch-aur-tr { stroke: var(--abd); }
+.ch-aur-rg { stroke: var(--ac); stroke-dasharray: 50.3; transition: stroke-dashoffset 1s linear; }
+.ch-aur-re button { border: 0; background: none; color: var(--ac); font-weight: 700; cursor: pointer; padding: 2px; }
+.ch-aur-hint { position: relative; margin: 10px 0 0; font-size: 13px; color: var(--as); }
+@media (prefers-reduced-motion: reduce) { .ch-aur-b1, .ch-aur-b2, .ch-aur-b3, .ch-aur-ic { animation: none; } }

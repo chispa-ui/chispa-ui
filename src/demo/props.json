@@ -320,6 +320,92 @@
   ],
   "passesHtml": null
  },
+ "aurora-countdown-verify": {
+  "summary": "Verificación minimalista sobre una aurora: casillas que entran escalonadas y un anillo que cuenta el tiempo para reenviar.",
+  "props": [
+   {
+    "name": "length",
+    "type": "number",
+    "optional": true,
+    "doc": "Número de dígitos.",
+    "default": "4"
+   },
+   {
+    "name": "onVerify",
+    "type": "(code: string) => boolean | Promise<boolean>",
+    "optional": true,
+    "doc": "Valida el código. Devuelve `true` si es correcto. Sin esta prop se compara con `demoCode`."
+   },
+   {
+    "name": "demoCode",
+    "type": "string",
+    "optional": true,
+    "doc": "Código del demo cuando no hay `onVerify`.",
+    "default": "\"9064\""
+   },
+   {
+    "name": "onResend",
+    "type": "() => void",
+    "optional": true,
+    "doc": "Se llama al pedir otro código."
+   },
+   {
+    "name": "resendSeconds",
+    "type": "number",
+    "optional": true,
+    "doc": "Segundos de espera antes de poder reenviar.",
+    "default": "30"
+   },
+   {
+    "name": "destination",
+    "type": "string",
+    "optional": true,
+    "doc": "A dónde se envió el código.",
+    "default": "\"a•••@empresa.com\""
+   },
+   {
+    "name": "showDemoHint",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Muestra el código de prueba debajo de la tarjeta.",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ title?: string; subtitle?: (dest: string) => string; verify?: string; verifying?: string; verified?: string; wrong?: string; resendIn?: (t: string) => string; noCode?: string; resend?: string; demoHint?: (code: string) => string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#7c3aed\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
  "iridescent-upload": {
   "summary": "",
   "props": [
@@ -447,6 +533,65 @@
     "optional": true,
     "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
     "default": "\"#a78bfa\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "live-border-subscribe": {
+  "summary": "Suscripción a boletín: un borde de luz recorre la píldora y, al suscribirte, se encoge en una palomita verde con confeti.",
+  "props": [
+   {
+    "name": "onSubscribe",
+    "type": "(email: string) => unknown | Promise<unknown>",
+    "optional": true,
+    "doc": "Guarda el correo. Si lanza un error, se muestra `labels.error`."
+   },
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "Título. Lo que va entre asteriscos se pinta con degradado: `Ideas que *sí* se leen`.",
+    "default": "\"Ideas que *sí* se leen, cada martes\""
+   },
+   {
+    "name": "subtitle",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Únete a 12,400 lectores. Cero spam.\""
+   },
+   {
+    "name": "labels",
+    "type": "{ placeholder?: string; button?: string; invalid?: string; done?: string; error?: string; doneAria?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#8b5cf6\""
    },
    {
     "name": "skin",

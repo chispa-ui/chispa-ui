@@ -9,6 +9,8 @@ export { ParticleCode, type ParticleCodeProps } from "./components/particle-code
 export { SaveButton, type SaveButtonProps, type SaveState } from "./components/save-button/SaveButton";
 export { ArchiveWithUndo, type ArchiveWithUndoProps, type UndoItem } from "./components/archive-undo/ArchiveWithUndo";
 
+export { LiveBorderSubscribe, type LiveBorderSubscribeProps } from "./components/live-border-subscribe/LiveBorderSubscribe";
+export { AuroraCountdownVerify, type AuroraCountdownVerifyProps } from "./components/aurora-countdown-verify/AuroraCountdownVerify";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

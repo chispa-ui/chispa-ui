@@ -457,7 +457,7 @@
     "Clínica"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "aurSt"
   },
   {
@@ -727,7 +727,7 @@
     "Creador de contenido"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "liveSt"
   },
   {

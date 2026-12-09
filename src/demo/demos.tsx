@@ -1,6 +1,8 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  AuroraCountdownVerify,
+  LiveBorderSubscribe,
   BalloonUpload,
   IridescentUpload,
   LedOtp,
@@ -12,7 +14,7 @@ import {
   type Skin,
 } from "../index";
 
-export type Family = "ilu" | "pre" | "efx" | "prf";
+export type Family = string;
 
 export interface Entry {
   id: string;
@@ -92,5 +94,17 @@ export const ENTRIES: Entry[] = [
     desc: "En lugar de preguntar \"¿estás seguro?\", archiva al instante y ofrece deshacer durante cinco segundos, con un anillo que marca el tiempo. Funciona con clic o con Ctrl+Z.",
     tags: ["Correo", "Gestión de tareas", "CRM", "Soporte"],
     render: (p) => <ArchiveWithUndo {...p} className="h-[440px]" />,
+  },
+  {
+    id: "live-border-subscribe", title: "Suscripción con borde vivo", family: "efx", accent: "#8b5cf6", skin: "noche",
+    desc: "Un borde de luz recorre la píldora sin parar y deja un brillo debajo. Al suscribirte, la píldora se encoge en una palomita verde.",
+    tags: ["Blog", "Revista", "Podcast", "Creador de contenido"],
+    render: (p) => <LiveBorderSubscribe {...p} className="h-[440px]" />,
+  },
+  {
+    id: "aurora-countdown-verify", title: "Verificación suave con cuenta regresiva", family: "pre", accent: "#7c3aed", skin: "dia",
+    desc: "Minimalista sobre una aurora que se mueve despacio. Las casillas entran escalonadas, acepta pegar el código y un anillo cuenta el tiempo para reenviar.",
+    tags: ["Apps", "SaaS", "Tienda en línea", "Clínica"],
+    render: (p) => <AuroraCountdownVerify {...p} className="h-[440px]" />,
   },
 ];
