@@ -583,7 +583,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "fpSt"
   },
   {
@@ -601,7 +601,7 @@
     "Escuela"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cmpSt"
   },
   {
