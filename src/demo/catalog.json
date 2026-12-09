@@ -79,7 +79,7 @@
     "Escuela"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "plane"
   },
   {
@@ -97,7 +97,7 @@
     "Ciberseguridad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "safeSt"
   },
   {
@@ -133,7 +133,7 @@
     "Tours"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "star"
   },
   {
@@ -151,7 +151,7 @@
     "Asociación civil"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "dog"
   },
   {
