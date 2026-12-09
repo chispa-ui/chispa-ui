@@ -547,7 +547,7 @@
     "Hotel"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tabSt"
   },
   {
@@ -565,7 +565,7 @@
     "Notaría"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "scanSt"
   },
   {
