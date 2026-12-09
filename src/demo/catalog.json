@@ -475,7 +475,7 @@
     "Tours"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "trainSt"
   },
   {
@@ -493,7 +493,7 @@
     "Dulcería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "scaleSt"
   },
   {
