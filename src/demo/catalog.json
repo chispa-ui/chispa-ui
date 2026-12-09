@@ -619,7 +619,7 @@
     "Mueblería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "hist"
   },
   {
@@ -637,7 +637,7 @@
     "Florería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cpIn"
   },
   {
