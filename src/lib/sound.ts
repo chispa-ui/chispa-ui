@@ -130,3 +130,17 @@ export function tone(type: OscillatorType, f1: number, f2: number, dur: number, 
     o.start(t); o.stop(t + dur + 0.05);
   } catch { /* sin audio */ }
 }
+
+/** Ráfaga de ruido filtrado (vapor, aplausos, chispazos). Respeta el interruptor de sonido. */
+export function noise(dur: number, vol = 0.2, freq = 1200, q = 0.7, delay = 0) {
+  if (!state.on) return;
+  try {
+    const c = audio();
+    if (!c) return;
+    const t = c.currentTime + delay, b = c.createBuffer(1, Math.ceil(c.sampleRate * dur), c.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+    const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+    s.buffer = b; f.type = "bandpass"; f.frequency.value = freq; f.Q.value = q; g.gain.value = vol;
+    s.connect(f); f.connect(g); g.connect(c.destination); s.start(t);
+  } catch { /* sin audio */ }
+}

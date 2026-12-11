@@ -853,7 +853,7 @@
     "Seguro de hogar"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "casaSt"
   },
   {
@@ -871,7 +871,7 @@
     "Programa de lealtad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cafeSt"
   },
   {
