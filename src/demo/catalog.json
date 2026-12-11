@@ -817,7 +817,7 @@
     "Banca"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "faroSt"
   },
   {
@@ -835,7 +835,7 @@
     "Videojuegos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "axoSt"
   },
   {

@@ -109,3 +109,24 @@ export function sfx(name: SfxName, p = 1) {
     /* el audio nunca debe romper la interfaz */
   }
 }
+
+/**
+ * Tono sintetizado simple para efectos propios (respeta el interruptor de sonido).
+ * `f2` hace un barrido de frecuencia; `delay` está en segundos.
+ */
+export function tone(type: OscillatorType, f1: number, f2: number, dur: number, vol = 0.14, delay = 0) {
+  if (!state.on) return;
+  try {
+    const c = audio();
+    if (!c) return;
+    const t = c.currentTime + delay, g = c.createGain(), o = c.createOscillator();
+    o.type = type;
+    o.frequency.setValueAtTime(f1, t);
+    if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + Math.min(0.04, dur / 4));
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(c.destination);
+    o.start(t); o.stop(t + dur + 0.05);
+  } catch { /* sin audio */ }
+}
