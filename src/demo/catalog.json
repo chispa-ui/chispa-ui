@@ -889,7 +889,7 @@
     "Startups"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "consSt"
   },
   {
@@ -907,7 +907,7 @@
     "Teatro"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "teaSt"
   },
   {
