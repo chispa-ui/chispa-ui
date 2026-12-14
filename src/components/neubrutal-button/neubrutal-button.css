@@ -1,0 +1,18 @@
+/* Chispa UI · neubrutal-button */
+.ch-neubrutal-button{--nb:#fff3c4;--nk:#111111;--nc:#ffffff;--nd:#111111;background:radial-gradient(#11111122 1.2px,transparent 1.4px) 0 0/18px 18px,var(--nb);display:grid;place-items:center;padding:20px}
+.ch-neubrutal-button[data-skin="noche"]{--nb:#141414;--nk:#f5f5f5;--nc:#1f1f1f;--nd:var(--ac);background:radial-gradient(#ffffff1c 1.2px,transparent 1.4px) 0 0/18px 18px,var(--nb)}
+.ch-neubrutal-button .nbC{position:relative;width:min(330px,94%);background:var(--nc);border:3px solid var(--nk);border-radius:16px;box-shadow:8px 8px 0 var(--nd);padding:20px 18px 22px;display:grid;gap:12px}
+.ch-neubrutal-button .nbC h4{font:800 26px/1.05 "Space Grotesk",sans-serif;color:var(--nk);letter-spacing:-.03em}
+.ch-neubrutal-button .nbC h4 mark{background:var(--ac);color:var(--nk);padding:0 6px;border-radius:4px}
+.ch-neubrutal-button[data-skin="noche"] .nbC h4 mark{color:#111}
+.ch-neubrutal-button .nbC p{margin:0;font-weight:600;color:var(--nk);opacity:.75;font-size:14px}
+.ch-neubrutal-button .nbB{justify-self:start;border:3px solid var(--nk);background:var(--ac);color:#111;font:800 17px "Space Grotesk",sans-serif;border-radius:12px;padding:0 22px;min-height:54px;cursor:pointer;box-shadow:5px 5px 0 var(--nk);transition:transform .08s,box-shadow .08s;display:flex;align-items:center;gap:10px}
+.ch-neubrutal-button .nbB:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--nk)}
+.ch-neubrutal-button .nbB:active, .ch-neubrutal-button .nbB.dn{transform:translate(5px,5px);box-shadow:0 0 0 var(--nk)}
+.ch-neubrutal-button .nbB svg{transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.ch-neubrutal-button .nbB:hover svg{transform:translateX(4px) rotate(-12deg)}
+.ch-neubrutal-button .nbSt{position:absolute;display:grid;place-items:center;text-align:center;font:800 12px/1 "Space Grotesk",sans-serif;color:#111;border:3px solid #111;pointer-events:none}
+.ch-neubrutal-button .nbSt.a{top:-40px;right:-32px;width:80px;height:80px;font-size:10px;background:#ff90e8;clip-path:polygon(50% 0,61% 32%,96% 22%,72% 50%,96% 78%,61% 68%,50% 100%,39% 68%,4% 78%,28% 50%,4% 22%,39% 32%);border:0;transform:rotate(12deg)}
+.ch-neubrutal-button .nbSt.b{bottom:-18px;right:24px;border-radius:50%;width:62px;height:62px;background:#7cf2b4;transform:rotate(-14deg);font-size:10px}
+.ch-neubrutal-button .nbN{font:800 14px "Space Grotesk",sans-serif;color:var(--nk);min-height:18px}
+

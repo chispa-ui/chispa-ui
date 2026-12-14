@@ -14,6 +14,8 @@ export { AuroraCountdownVerify, type AuroraCountdownVerifyProps } from "./compon
 export { HoldToDelete, type HoldToDeleteProps } from "./components/hold-to-delete/HoldToDelete";
 export { MagneticLettersButton, type MagneticAction, type MagneticLettersButtonProps } from "./components/magnetic-letters-button/MagneticLettersButton";
 export { CopyMorphButton, type CopyField, type CopyMorphButtonProps } from "./components/copy-morph-button/CopyMorphButton";
+export { SparklerBorderButton, type SparklerBorderButtonProps } from "./components/sparkler-border-button/SparklerBorderButton";
+export { NeubrutalButton, type NeubrutalButtonProps } from "./components/neubrutal-button/NeubrutalButton";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

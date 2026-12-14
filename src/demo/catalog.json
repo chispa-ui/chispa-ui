@@ -1177,7 +1177,7 @@
     "Pirotecnia"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "skS"
   },
   {
@@ -1465,7 +1465,7 @@
     "Gen Z"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "nbS"
   },
   {

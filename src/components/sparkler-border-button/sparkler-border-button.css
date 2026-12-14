@@ -1,0 +1,17 @@
+/* Chispa UI · sparkler-border-button */
+.ch-sparkler-border-button{--k1:#fff7ed;--k2:#ffe9d1;--kk:#3b1d08;--ks:#9a6a44;background:radial-gradient(70% 60% at 50% 50%,#fffdf8,var(--k2));display:grid;place-items:center;padding:20px}
+.ch-sparkler-border-button[data-skin="noche"]{--k1:#07060a;--k2:#120c16;--kk:#fff4e6;--ks:#c7a98f;background:radial-gradient(70% 60% at 50% 50%,#1a1220,var(--k1))}
+.ch-sparkler-border-button canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.ch-sparkler-border-button .skW{position:relative;z-index:2;display:grid;gap:14px;justify-items:center;text-align:center}
+.ch-sparkler-border-button .skW h4{font-size:24px;color:var(--kk)}
+.ch-sparkler-border-button .skW p{margin:-6px 0 0;color:var(--ks);font-size:14px}
+.ch-sparkler-border-button .skB{position:relative;border:0;border-radius:999px;padding:0 30px;min-height:58px;font:700 18px "Space Grotesk",sans-serif;color:#fff;cursor:pointer;background:linear-gradient(135deg,var(--ac),var(--ac-d));isolation:isolate;transition:transform .15s}
+.ch-sparkler-border-button .skB:active{transform:scale(.96)}
+.ch-sparkler-border-button .skB::before{content:"";position:absolute;inset:-3px;border-radius:inherit;padding:3px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,#fff8d6 78%,#ffd27a 82%,transparent 90%);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ch-spk-skA 2.6s linear infinite;z-index:-1}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes ch-spk-skA{to{--a:360deg}}
+.ch-sparkler-border-button .skB::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(60% 120% at 50% 0,#ffffff55,transparent 60%);z-index:-1}
+.ch-sparkler-border-button .skB.flash{animation:ch-spk-skF .5s ease-out}
+@keyframes ch-spk-skF{0%{box-shadow:0 0 0 0 #fff8d6,0 0 60px 20px var(--ac)}100%{box-shadow:0 0 0 18px transparent,0 0 0 0 transparent}}
+.ch-sparkler-border-button .skN{font-size:13px;color:var(--ks);min-height:18px}
+

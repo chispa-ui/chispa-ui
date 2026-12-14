@@ -1,6 +1,8 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  NeubrutalButton,
+  SparklerBorderButton,
   CopyMorphButton,
   MagneticLettersButton,
   HoldToDelete,
@@ -127,5 +129,17 @@ export const ENTRIES: Entry[] = [
     desc: "El ícono de portapapeles se transforma en palomita, un brillo recorre el texto copiado y aparece la confirmación. Incluye mostrar y ocultar llaves.",
     tags: ["Software", "Fintech", "Documentación", "Hosting"],
     render: (p) => <CopyMorphButton {...p} className="h-[440px]" />,
+  },
+  {
+    id: "sparkler-border-button", title: "Bengala de chispas", family: "efx", accent: "#f97316", skin: "noche",
+    desc: "Una chispa recorre el borde sin parar; al pasar el cursor saltan chispas como de bengala y al dar clic estalla una lluvia de chispas con estela y gravedad.",
+    tags: ["Lanzamientos", "Eventos", "Gaming", "Pirotecnia"],
+    render: (p) => <SparklerBorderButton {...p} className="h-[440px]" />,
+  },
+  {
+    id: "neubrutal-button", title: "Neubrutalismo", family: "sty", accent: "#ffd43b", skin: "dia",
+    desc: "Bordes gruesos, sombra sólida desplazada y stickers. Al presionar, el botón se hunde hasta tapar su sombra y los stickers brincan.",
+    tags: ["Startups", "Creadores", "Agencia", "Gen Z"],
+    render: (p) => <NeubrutalButton {...p} className="h-[440px]" />,
   },
 ];
