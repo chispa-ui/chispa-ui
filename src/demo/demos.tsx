@@ -1,6 +1,9 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  CopyMorphButton,
+  MagneticLettersButton,
+  HoldToDelete,
   AuroraCountdownVerify,
   LiveBorderSubscribe,
   BalloonUpload,
@@ -106,5 +109,23 @@ export const ENTRIES: Entry[] = [
     desc: "Minimalista sobre una aurora que se mueve despacio. Las casillas entran escalonadas, acepta pegar el código y un anillo cuenta el tiempo para reenviar.",
     tags: ["Apps", "SaaS", "Tienda en línea", "Clínica"],
     render: (p) => <AuroraCountdownVerify {...p} className="h-[440px]" />,
+  },
+  {
+    id: "hold-to-delete", title: "Mantener para eliminar", family: "pre", accent: "#e5484d", skin: "dia",
+    desc: "Para acciones peligrosas: hay que mantenerlo presionado. El color avanza e invierte el texto, el botón tiembla al final y queda un aviso con deshacer y cuenta regresiva.",
+    tags: ["SaaS", "Banco", "Almacenamiento en la nube", "Apps"],
+    render: (p) => <HoldToDelete {...p} className="h-[440px]" />,
+  },
+  {
+    id: "magnetic-letters-button", title: "Botones magnéticos con letras", family: "pre", accent: "#7c3aed", skin: "noche",
+    desc: "Los botones se acercan al cursor como imanes, las letras ruedan una por una al pasar encima y al dar clic sale una onda desde donde tocaste.",
+    tags: ["SaaS", "Agencia", "Portafolio", "Startups"],
+    render: (p) => <MagneticLettersButton {...p} className="h-[440px]" />,
+  },
+  {
+    id: "copy-morph-button", title: "Copiar con morph", family: "pre", accent: "#16a34a", skin: "dia",
+    desc: "El ícono de portapapeles se transforma en palomita, un brillo recorre el texto copiado y aparece la confirmación. Incluye mostrar y ocultar llaves.",
+    tags: ["Software", "Fintech", "Documentación", "Hosting"],
+    render: (p) => <CopyMorphButton {...p} className="h-[440px]" />,
   },
 ];

@@ -1,0 +1,26 @@
+/* Chispa UI · magnetic-letters-button */
+.ch-magnetic-letters-button{--m1:#f7f7f8;--mk:#111113;--ms:#6b6b76;--ml:#dcdce2;background:radial-gradient(70% 60% at 50% 40%,#ffffff,var(--m1));display:grid;place-items:center;padding:20px}
+.ch-magnetic-letters-button[data-skin="noche"]{--m1:#0a0a0c;--mk:#f5f5f7;--ms:#9a9aa6;--ml:#2c2c33;background:radial-gradient(70% 60% at 50% 40%,#17171c,var(--m1))}
+.ch-magnetic-letters-button::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--ml) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--ml) 1px,transparent 1px) 0 0/40px 40px;opacity:.35;-webkit-mask:radial-gradient(60% 60% at 50% 50%,#000,transparent);mask:radial-gradient(60% 60% at 50% 50%,#000,transparent);pointer-events:none}
+.ch-magnetic-letters-button .mgW{position:relative;display:grid;gap:16px;justify-items:center;text-align:center}
+.ch-magnetic-letters-button .mgW h4{font-size:24px;color:var(--mk)}
+.ch-magnetic-letters-button .mgW p{margin:-8px 0 4px;color:var(--ms);font-size:14px}
+.ch-magnetic-letters-button .mgB{position:relative;display:inline-flex;align-items:center;gap:10px;border-radius:999px;min-height:52px;padding:0 26px;font-weight:600;font-size:16px;cursor:pointer;transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .3s,background .3s;overflow:hidden;will-change:transform}
+.ch-magnetic-letters-button .mgB .in{display:inline-flex;align-items:center;gap:10px;transition:transform .35s cubic-bezier(.3,1.4,.5,1);position:relative;z-index:1}
+.ch-magnetic-letters-button .mgB.a{border:0;background:var(--ac);color:#fff;box-shadow:0 10px 26px color-mix(in srgb,var(--ac) 40%,transparent)}
+.ch-magnetic-letters-button .mgB.b{border:1.5px solid var(--ml);background:transparent;color:var(--mk)}
+.ch-magnetic-letters-button .mgB.c{border:0;background:none;color:var(--mk);padding:0 10px;min-height:44px}
+.ch-magnetic-letters-button .mgB.c .ln{position:absolute;left:10px;right:34px;bottom:8px;height:1.5px;background:currentColor;transform:scaleX(.25);transform-origin:0 50%;transition:transform .4s cubic-bezier(.3,1.2,.5,1)}
+.ch-magnetic-letters-button .mgB.c:hover .ln, .ch-magnetic-letters-button .mgB.c:focus-visible .ln{transform:scaleX(1)}
+.ch-magnetic-letters-button .mgB.b:hover{border-color:var(--mk)}
+.ch-magnetic-letters-button .lr{display:inline-flex;overflow:hidden;height:1.25em;line-height:1.25em}
+.ch-magnetic-letters-button .lr > span{display:inline-flex;flex-direction:column;transition:transform .45s cubic-bezier(.6,0,.2,1)}
+.ch-magnetic-letters-button .lr > span i{font-style:normal;white-space:pre;height:1.25em}
+.ch-magnetic-letters-button .mgB:hover .lr > span, .ch-magnetic-letters-button .mgB:focus-visible .lr > span{transform:translateY(-1.25em)}
+.ch-magnetic-letters-button .mgB .ar{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#ffffff2e;transition:transform .4s cubic-bezier(.3,1.4,.5,1)}
+.ch-magnetic-letters-button .mgB:hover .ar{transform:translateX(3px) rotate(-45deg)}
+.ch-magnetic-letters-button .mgB.b .ar, .ch-magnetic-letters-button .mgB.c .ar{background:color-mix(in srgb,var(--mk) 8%,transparent)}
+.ch-magnetic-letters-button .mgRip{position:absolute;border-radius:50%;pointer-events:none;background:#ffffff50;transform:scale(0)}
+.ch-magnetic-letters-button .mgB.b .mgRip, .ch-magnetic-letters-button .mgB.c .mgRip{background:color-mix(in srgb,var(--ac) 30%,transparent)}
+.ch-magnetic-letters-button .mgRow{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+

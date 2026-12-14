@@ -1069,7 +1069,7 @@
     "Apps"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "hdS"
   },
   {
@@ -1105,7 +1105,7 @@
     "Startups"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "mgS"
   },
   {
@@ -1123,7 +1123,7 @@
     "Hosting"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "cpS"
   },
   {

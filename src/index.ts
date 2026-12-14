@@ -11,6 +11,9 @@ export { ArchiveWithUndo, type ArchiveWithUndoProps, type UndoItem } from "./com
 
 export { LiveBorderSubscribe, type LiveBorderSubscribeProps } from "./components/live-border-subscribe/LiveBorderSubscribe";
 export { AuroraCountdownVerify, type AuroraCountdownVerifyProps } from "./components/aurora-countdown-verify/AuroraCountdownVerify";
+export { HoldToDelete, type HoldToDeleteProps } from "./components/hold-to-delete/HoldToDelete";
+export { MagneticLettersButton, type MagneticAction, type MagneticLettersButtonProps } from "./components/magnetic-letters-button/MagneticLettersButton";
+export { CopyMorphButton, type CopyField, type CopyMorphButtonProps } from "./components/copy-morph-button/CopyMorphButton";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

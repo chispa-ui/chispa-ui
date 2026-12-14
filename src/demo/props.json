@@ -615,6 +615,210 @@
   ],
   "passesHtml": null
  },
+ "hold-to-delete": {
+  "summary": "Para acciones peligrosas: se mantiene presionado, el color avanza invirtiendo el texto, tiembla al final y deja un aviso con deshacer y cuenta regresiva.",
+  "props": [
+   {
+    "name": "itemName",
+    "type": "string",
+    "optional": true,
+    "doc": "Nombre de lo que se elimina.",
+    "default": "\"Proyecto Aurora\""
+   },
+   {
+    "name": "itemMeta",
+    "type": "string",
+    "optional": true,
+    "doc": "Detalle debajo del nombre.",
+    "default": "\"24 archivos · 1.2 GB · editado hace 2 h\""
+   },
+   {
+    "name": "holdMs",
+    "type": "number",
+    "optional": true,
+    "doc": "Milisegundos que hay que mantener presionado.",
+    "default": "1300"
+   },
+   {
+    "name": "undoSeconds",
+    "type": "number",
+    "optional": true,
+    "doc": "Segundos para deshacer antes de que sea definitivo.",
+    "default": "5"
+   },
+   {
+    "name": "onDelete",
+    "type": "() => void",
+    "optional": true,
+    "doc": "Se llama cuando pasa el tiempo de deshacer: aquí se borra de verdad."
+   },
+   {
+    "name": "onHoldComplete",
+    "type": "() => void",
+    "optional": true,
+    "doc": "Se llama al terminar de mantener presionado (antes de que pase el tiempo de deshacer)."
+   },
+   {
+    "name": "onUndo",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ hold?: string; holding?: string; done?: string; note?: string; deleted?: string; forever?: string; undo?: string; aria?: (name: string) => string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#e5484d\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "magnetic-letters-button": {
+  "summary": "Botones magnéticos: se acercan al cursor y, al pasar encima, sus letras ruedan una por una. Al dar clic dejan una onda.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Lanza tu tienda hoy\""
+   },
+   {
+    "name": "subtitle",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Pasa el cursor cerca: los botones te siguen\""
+   },
+   {
+    "name": "actions",
+    "type": "MagneticAction[]",
+    "optional": true,
+    "doc": "Botones que se acercan al cursor. Los de tipo \"c\" van en su propia fila.",
+    "default": "[{ label: \"Empezar gratis\", variant: \"a\" }, { label: \"Ver demo\", variant: \"b\" }, { label: \"Hablar con ventas\", variant: \"c\" }]"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#7c3aed\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "copy-morph-button": {
+  "summary": "Copiar al portapapeles con morph: el ícono se vuelve palomita, un brillo recorre el campo y sale la etiqueta «¡Copiado!». Las llaves se pueden mostrar u ocultar.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Conecta tu tienda\""
+   },
+   {
+    "name": "fields",
+    "type": "CopyField[]",
+    "optional": true,
+    "doc": "",
+    "default": "[{ label: \"Instalación\", value: \"git clone https://github.com/chispa-ui/chispa-ui\" }, { label: \"Llave de prueba\", value: \"pk_test_7Hc2Qm9LxR4f2a\", secret: true }]"
+   },
+   {
+    "name": "note",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"La llave es de ejemplo, no funciona en ningún servicio.\""
+   },
+   {
+    "name": "onCopy",
+    "type": "(field: CopyField) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ copied?: string; copiedTip?: string; fallback?: string; copy?: (label: string) => string; show?: string; hide?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#16a34a\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
  "save-button": {
   "summary": "Botón de guardar con estados de carga, éxito, error y reintento. Se bloquea mientras guarda para evitar envíos dobles.",
   "props": [

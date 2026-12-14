@@ -1,0 +1,23 @@
+/* Chispa UI · copy-morph-button */
+.ch-copy-morph-button{--c1:#f6f7f9;--cc:#ffffff;--ck:#0f172a;--cs:#64748b;--cl:#e2e8f0;--cm:#f1f5f9;background:var(--c1);display:grid;place-items:center;padding:18px}
+.ch-copy-morph-button[data-skin="noche"]{--c1:#0b1020;--cc:#111831;--ck:#e2e8f0;--cs:#94a3b8;--cl:#1e2a47;--cm:#0b1226}
+.ch-copy-morph-button .cpC{width:min(400px,100%);background:var(--cc);border:1px solid var(--cl);border-radius:18px;padding:16px;display:grid;gap:14px}
+.ch-copy-morph-button .cpC h4{font-size:18px;color:var(--ck)}
+.ch-copy-morph-button .cpF{display:grid;gap:6px}
+.ch-copy-morph-button .cpF .lbl{font-size:13px;font-weight:600;color:var(--cs)}
+.ch-copy-morph-button .cpBox{position:relative;display:flex;align-items:center;gap:4px;background:var(--cm);border:1px solid var(--cl);border-radius:12px;padding:4px 4px 4px 12px}
+.ch-copy-morph-button .cpBox code{flex:1;font:500 13px "JetBrains Mono",monospace;color:var(--ck);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:1}
+.ch-copy-morph-button .cpBox .swc{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+.ch-copy-morph-button .cpBox .sw{position:absolute;inset:0;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--ac) 22%,transparent),transparent);transform:translateX(-100%);pointer-events:none}
+.ch-copy-morph-button .cpBtn, .ch-copy-morph-button .cpEye{position:relative;flex:none;width:40px;height:40px;border:0;border-radius:9px;background:transparent;color:var(--cs);cursor:pointer;display:grid;place-items:center;z-index:1}
+.ch-copy-morph-button .cpBtn:hover, .ch-copy-morph-button .cpEye:hover{background:color-mix(in srgb,var(--ck) 7%,transparent);color:var(--ck)}
+.ch-copy-morph-button .cpBtn svg{width:20px;height:20px;overflow:visible}
+.ch-copy-morph-button .cpBtn .clip{transition:opacity .2s,transform .3s}
+.ch-copy-morph-button .cpBtn .tick{stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .35s .1s}
+.ch-copy-morph-button .cpBtn.ok{color:var(--ac)}
+.ch-copy-morph-button .cpBtn.ok .clip{opacity:0;transform:scale(.6);transform-origin:center;transform-box:fill-box}
+.ch-copy-morph-button .cpBtn.ok .tick{stroke-dashoffset:0}
+.ch-copy-morph-button .cpTip{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translate(-50%,6px);background:var(--ck);color:var(--cc);font-size:12px;font-weight:600;border-radius:7px;padding:4px 8px;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s cubic-bezier(.3,1.5,.5,1)}
+.ch-copy-morph-button .cpBtn.ok .cpTip{opacity:1;transform:translate(-50%,0)}
+.ch-copy-morph-button .cpNote{font-size:12px;color:var(--cs);margin:0}
+
