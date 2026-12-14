@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://chispa-ui.github.io/chispa-ui/"><b>Documentación y catálogo completo →</b></a>
+</p>
+
+<p align="center">
   <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6">
   <img alt="Tailwind 4" src="https://img.shields.io/badge/Tailwind-4-38bdf8">
