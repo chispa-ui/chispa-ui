@@ -1473,6 +1473,480 @@
   ],
   "passesHtml": null
  },
+ "tianguis-price-sign": {
+  "summary": "Cartulina fosforescente de tianguis: el plumón escribe la oferta, el producto y el precio con su rayón, y la cartulina se sacude al terminar.",
+  "props": [
+   {
+    "name": "kicker",
+    "type": "string",
+    "optional": true,
+    "doc": "Letrero de arriba.",
+    "default": "\"¡OFERTA!\""
+   },
+   {
+    "name": "defaultProduct",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Aguacate Hass\""
+   },
+   {
+    "name": "defaultPrice",
+    "type": "number",
+    "optional": true,
+    "doc": "",
+    "default": "45"
+   },
+   {
+    "name": "unit",
+    "type": "string",
+    "optional": true,
+    "doc": "Unidad junto al precio.",
+    "default": "\"el kilo\""
+   },
+   {
+    "name": "colors",
+    "type": "SignColor[]",
+    "optional": true,
+    "doc": "Colores de cartulina.",
+    "default": "DEFAULT_COLORS"
+   },
+   {
+    "name": "editable",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Muestra los campos para editar producto, precio y color.",
+    "default": "true"
+   },
+   {
+    "name": "onWrite",
+    "type": "(product: string, price: number, color: string) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ product?: string; price?: string; color?: string; write?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#c1121f\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "appointment-booking": {
+  "summary": "Agenda de citas en tres toques: servicio, día (con fechas reales y días cerrados) y horario libre. Al confirmar, la tarjeta gira y muestra la cita con su hoja de calendario.",
+  "props": [
+   {
+    "name": "services",
+    "type": "BookingService[]",
+    "optional": true,
+    "doc": "",
+    "default": "SERVICES"
+   },
+   {
+    "name": "days",
+    "type": "number",
+    "optional": true,
+    "doc": "Cuántos días mostrar a partir de hoy.",
+    "default": "7"
+   },
+   {
+    "name": "closedWeekdays",
+    "type": "number[]",
+    "optional": true,
+    "doc": "Días de la semana cerrados (0 = domingo).",
+    "default": "[0]"
+   },
+   {
+    "name": "open",
+    "type": "number",
+    "optional": true,
+    "doc": "Hora de apertura y de cierre (24 h) y minutos entre citas.",
+    "default": "10"
+   },
+   {
+    "name": "close",
+    "type": "number",
+    "optional": true,
+    "doc": "",
+    "default": "19"
+   },
+   {
+    "name": "step",
+    "type": "number",
+    "optional": true,
+    "doc": "",
+    "default": "30"
+   },
+   {
+    "name": "maxSlots",
+    "type": "number",
+    "optional": true,
+    "doc": "Máximo de horarios por día.",
+    "default": "16"
+   },
+   {
+    "name": "isTaken",
+    "type": "(date: Date, slot: string, service: BookingService) => boolean",
+    "optional": true,
+    "doc": "Dice si un horario ya está ocupado. Por defecto se simula una ocupación estable.",
+    "default": "seeded"
+   },
+   {
+    "name": "onBook",
+    "type": "(booking: Booking) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "format",
+    "type": "(n: number) => string",
+    "optional": true,
+    "doc": "Formato del precio.",
+    "default": "(n) => `$${n.toLocaleString(\"es-MX\")}`"
+   },
+   {
+    "name": "labels",
+    "type": "{ service?: string; day?: string; time?: string; pickDay?: string; pick?: string; book?: (service: string, slot: string) => string; change?: string; reminder?: string; closed?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#7c2d12\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "vat-quote": {
+  "summary": "Cotización editable con IVA: cambias cantidades o activas el descuento y todo se recalcula al momento, con el total en letras. Al enviarla, la hoja se dobla en un avión de papel que sale volando.",
+  "props": [
+   {
+    "name": "lines",
+    "type": "QuoteLine[]",
+    "optional": true,
+    "doc": "Conceptos iniciales.",
+    "default": "LINES"
+   },
+   {
+    "name": "folio",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"COT-0219\""
+   },
+   {
+    "name": "validity",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"vence en 15 días\""
+   },
+   {
+    "name": "taxRate",
+    "type": "number",
+    "optional": true,
+    "doc": "Tasa de IVA (0.16 = 16 %).",
+    "default": "0.16"
+   },
+   {
+    "name": "discountRate",
+    "type": "number",
+    "optional": true,
+    "doc": "Descuento opcional (0.1 = 10 %). Usa 0 para ocultarlo.",
+    "default": "0.1"
+   },
+   {
+    "name": "maxQty",
+    "type": "number",
+    "optional": true,
+    "doc": "",
+    "default": "20"
+   },
+   {
+    "name": "recipient",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"compras@cliente.mx\""
+   },
+   {
+    "name": "send",
+    "type": "(totals: QuoteTotals) => void | Promise<void>",
+    "optional": true,
+    "doc": "Envía la cotización. Puede ser asíncrona."
+   },
+   {
+    "name": "onChange",
+    "type": "(totals: QuoteTotals) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "inWords",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Muestra el total en letras.",
+    "default": "true"
+   },
+   {
+    "name": "format",
+    "type": "(n: number) => string",
+    "optional": true,
+    "doc": "",
+    "default": "mxn"
+   },
+   {
+    "name": "labels",
+    "type": "{ title?: string; discount?: (pct: number) => string; subtotal?: string; discountRow?: (pct: number) => string; tax?: (pct: number) => string; total?: string; to?: (r: string) => string; folding?: string; sent?: (r: string) => string; send?: string; again?: string; less?: string; more?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#0369a1\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "loyalty-stamp-card": {
+  "summary": "Tarjeta de cliente frecuente: un sello de goma baja a la casilla con su golpe seco; al completar la tarjeta aparece el cupón de premio con confeti.",
+  "props": [
+   {
+    "name": "business",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"TAQUERÍA LA ESQUINA\""
+   },
+   {
+    "name": "stamps",
+    "type": "number",
+    "optional": true,
+    "doc": "Sellos para completar la tarjeta (4 a 12).",
+    "default": "10"
+   },
+   {
+    "name": "defaultCount",
+    "type": "number",
+    "optional": true,
+    "doc": "Sellos que ya tiene el cliente.",
+    "default": "0"
+   },
+   {
+    "name": "folio",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"0912\""
+   },
+   {
+    "name": "coupon",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"TACO-11-0912\""
+   },
+   {
+    "name": "onStamp",
+    "type": "(count: number) => void | Promise<void>",
+    "optional": true,
+    "doc": "Se llama con cada sello (número de sello). Puede ser asíncrona."
+   },
+   {
+    "name": "onComplete",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ kind?: string; rule?: string; folio?: (f: string) => string; prize?: string; prizeShort?: string; claim?: string; progress?: (n: number, total: number) => string; nextFree?: string; complete?: string; stamp?: string; again?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#c1121f\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "star-rating": {
+  "summary": "Calificación con estrellas que rebotan y sueltan destellos, frase según la nota y etiquetas rápidas para dar detalle sin escribir. Funciona con las flechas del teclado.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"¿Qué tal tu pedido?\""
+   },
+   {
+    "name": "subtitle",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Pedido #4821 · Tacos de canasta para 6\""
+   },
+   {
+    "name": "phrases",
+    "type": "[string, string, string, string, string]",
+    "optional": true,
+    "doc": "Frase para cada nota, de 1 a 5.",
+    "default": "PHRASES"
+   },
+   {
+    "name": "tags",
+    "type": "[string[], string[], string[], string[], string[]]",
+    "optional": true,
+    "doc": "Etiquetas rápidas para cada nota, de 1 a 5.",
+    "default": "TAGS"
+   },
+   {
+    "name": "onSubmit",
+    "type": "(result: StarRatingResult) => void | Promise<void>",
+    "optional": true,
+    "doc": "Envía la calificación. Puede ser asíncrona."
+   },
+   {
+    "name": "onChange",
+    "type": "(value: number) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ group?: string; star?: (n: number) => string; submit?: string; again?: string; thanks?: string; thanksText?: (r: StarRatingResult) => string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#f59e0b\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
  "magnify-dock": {
   "summary": "Dock con lupa: los íconos crecen al acercar el cursor, rebotan al abrirse y muestran su nombre. Se recorre con flechas.",
   "props": [

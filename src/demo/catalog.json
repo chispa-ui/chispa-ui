@@ -2527,7 +2527,7 @@
     "Marcas mexicanas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ltS"
   },
   {
@@ -2545,7 +2545,7 @@
     "Cajas populares"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "alS"
   },
   {
@@ -2563,7 +2563,7 @@
     "Comprobantes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tkS"
   },
   {
@@ -2581,7 +2581,7 @@
     "Menús"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "ctS"
   },
   {
@@ -2599,7 +2599,7 @@
     "Cobranza"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "spS"
   },
   {
@@ -2617,7 +2617,7 @@
     "Fiestas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pnS"
   },
   {
@@ -2635,7 +2635,7 @@
     "Landing pages"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ppS2"
   },
   {
@@ -2653,7 +2653,7 @@
     "ERP"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "fcS"
   },
   {
@@ -2671,7 +2671,7 @@
     "Tiendas físicas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "neS"
   },
   {
@@ -2689,7 +2689,7 @@
     "Delivery"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "trS"
   },
   {
@@ -2707,7 +2707,7 @@
     "Tesorería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "blS"
   },
   {
@@ -2725,7 +2725,7 @@
     "Marcas mexicanas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tvS"
   },
   {
@@ -2743,7 +2743,7 @@
     "Pagos sin contacto"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tpS"
   },
   {
@@ -2761,7 +2761,7 @@
     "Talleres"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "agS"
   },
   {
@@ -2779,7 +2779,7 @@
     "Cierres del día"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "moS"
   },
   {
@@ -2797,7 +2797,7 @@
     "Talleres"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "coS"
   },
   {
@@ -2815,7 +2815,7 @@
     "Delivery"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cnS"
   },
   {
@@ -2833,7 +2833,7 @@
     "Cafeterías"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "vtS"
   },
   {
@@ -2851,7 +2851,7 @@
     "Granel"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bsS"
   },
   {
@@ -2869,7 +2869,7 @@
     "Tableros"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "sfS"
   },
   {
@@ -2887,7 +2887,7 @@
     "Barberías"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "slS"
   },
   {
@@ -2905,7 +2905,7 @@
     "Marcas mexicanas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ccS"
   },
   {
@@ -2923,7 +2923,7 @@
     "Cafeterías"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rgS"
   },
   {
@@ -2941,7 +2941,7 @@
     "Servicio al cliente"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "rtS"
   },
   {
@@ -2959,7 +2959,7 @@
     "Pedidos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pzS"
   },
   {
@@ -2977,7 +2977,7 @@
     "Food trucks"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cmS"
   },
   {
@@ -2995,7 +2995,7 @@
     "Despachos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "chS"
   },
   {
@@ -3013,7 +3013,7 @@
     "Credenciales"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gfS2"
   },
   {
@@ -3031,7 +3031,7 @@
     "Paquetería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rpS"
   },
   {
@@ -3049,7 +3049,7 @@
     "Apps de mesa"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "dcS"
   },
   {

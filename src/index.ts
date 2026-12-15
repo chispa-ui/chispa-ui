@@ -26,6 +26,11 @@ export { LiquidTabs, type LiquidTab, type LiquidTabsProps } from "./components/l
 export { SpotlightBento, type BentoTile, type SpotlightBentoProps } from "./components/spotlight-bento/SpotlightBento";
 export { HolographicCard, type HolographicCardProps } from "./components/holographic-card/HolographicCard";
 export { ScrambleMenu, type ScrambleItem, type ScrambleMenuProps } from "./components/scramble-menu/ScrambleMenu";
+export { TianguisPriceSign, type SignColor, type TianguisPriceSignProps } from "./components/tianguis-price-sign/TianguisPriceSign";
+export { AppointmentBooking, type BookingService, type Booking, type AppointmentBookingProps } from "./components/appointment-booking/AppointmentBooking";
+export { VatQuote, type QuoteLine, type QuoteTotals, type VatQuoteProps } from "./components/vat-quote/VatQuote";
+export { LoyaltyStampCard, type LoyaltyStampCardProps } from "./components/loyalty-stamp-card/LoyaltyStampCard";
+export { StarRating, type StarRatingResult, type StarRatingProps } from "./components/star-rating/StarRating";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

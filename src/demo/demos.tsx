@@ -1,6 +1,11 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  StarRating,
+  LoyaltyStampCard,
+  VatQuote,
+  AppointmentBooking,
+  TianguisPriceSign,
   ScrambleMenu,
   HolographicCard,
   SpotlightBento,
@@ -211,5 +216,35 @@ export const ENTRIES: Entry[] = [
     desc: "Un menú editorial en tipografía monoespaciada: al pasar el cursor, cada palabra baraja sus letras con símbolos aleatorios hasta acomodarse, y a la derecha una pila de miniaturas trae al frente la imagen de esa sección con un giro. Inspirado en los menús con letras que se barajan y pilas de miniaturas de Codrops.",
     tags: ["Portafolios", "Estudios", "Editorial", "Menús"],
     render: (p) => <ScrambleMenu {...p} className="h-[440px]" />,
+  },
+  {
+    id: "tianguis-price-sign", title: "Cartulina de tianguis", family: "mx", accent: "#c1121f", skin: "dia",
+    desc: "Un letrero de precios como los del mercado: cartulina fosforescente con textura, cinta en las esquinas y letra de plumón. Escribes producto y precio, eliges el color, y un plumón lo va rotulando letra por letra con todo y subrayado. Sirve para ofertas, menús y precios del día.",
+    tags: ["Ofertas", "Mercados", "Fruterías", "Menús"],
+    render: (p) => <TianguisPriceSign {...p} className="h-[440px]" />,
+  },
+  {
+    id: "appointment-booking", title: "Agenda de citas", family: "neg", accent: "#7c2d12", skin: "dia",
+    desc: "Una reserva en tres toques: servicio con precio, día de la semana (usa las fechas reales y respeta el domingo cerrado) y horario disponible, con los ocupados tachados. Al confirmar, la tarjeta gira y muestra la cita con su hoja de calendario y el aviso de recordatorio.",
+    tags: ["Barberías", "Consultorios", "Spas", "Talleres"],
+    render: (p) => <AppointmentBooking {...p} className="h-[440px]" />,
+  },
+  {
+    id: "vat-quote", title: "Cotizador con IVA", family: "neg", accent: "#0369a1", skin: "dia",
+    desc: "Una cotización editable: cambias cantidades, activas el descuento y el subtotal, el IVA del 16 %, el total y el importe en letras se recalculan al momento. Al enviarla, la hoja se dobla en un avión de papel que sale volando por la esquina.",
+    tags: ["Ventas B2B", "Despachos", "Freelancers", "Talleres"],
+    render: (p) => <VatQuote {...p} className="h-[440px]" />,
+  },
+  {
+    id: "loyalty-stamp-card", title: "Tarjeta de sellos", family: "mx", accent: "#c1121f", skin: "dia",
+    desc: "La clásica tarjeta de cliente frecuente en cartón kraft: un sello de goma baja, golpea y deja un taco entintado y un poco chueco en cada casilla. Al completar diez, la tarjeta suelta un cupón de orden gratis con folio.",
+    tags: ["Lealtad", "Taquerías", "Cafeterías", "Barberías"],
+    render: (p) => <LoyaltyStampCard {...p} className="h-[440px]" />,
+  },
+  {
+    id: "star-rating", title: "Calificación con estrellas", family: "neg", accent: "#f59e0b", skin: "dia",
+    desc: "Una calificación que se siente bien: cada estrella rebota y suelta destellos al elegirla, la frase cambia según la nota y aparecen etiquetas para dar detalle sin escribir. Funciona con flechas del teclado. Al enviar, la tarjeta da las gracias.",
+    tags: ["Reseñas", "Delivery", "Restaurantes", "Servicio al cliente"],
+    render: (p) => <StarRating {...p} className="h-[440px]" />,
   },
 ];

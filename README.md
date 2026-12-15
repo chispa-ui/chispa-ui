@@ -24,7 +24,7 @@
 
 ## Componentes gratis
 
-25 componentes: ocho de **Archivos y formularios**, siete de **Botones**, cinco de **Carga y estados** y cinco de **Navegación y tarjetas** (dock con lupa, pestañas líquidas, bento con reflector, tarjeta holográfica y menú que baraja letras). Todos se prueban en la [documentación](https://chispa-ui.github.io/chispa-ui/). Abajo hay algunos en movimiento.
+30 componentes: ocho de **Archivos y formularios**, siete de **Botones**, cinco de **Carga y estados**, cinco de **Navegación y tarjetas** (dock con lupa, pestañas líquidas, bento con reflector, tarjeta holográfica y menú que baraja letras) y cinco de **Negocio** (cartulina de precios de tianguis, agenda de citas, cotizador con IVA, tarjeta de sellos y calificación con estrellas). Todos se prueban en la [documentación](https://chispa-ui.github.io/chispa-ui/). Abajo hay algunos en movimiento.
 
 | | |
 |:---:|:---:|
@@ -118,6 +118,11 @@ import { SaveButton } from "./chispa/components/save-button/SaveButton";
 | `ParticleCode` | `length`, `onVerify`, `onSuccess`, `successColor` |
 | `SaveButton` | `onSave` (si la promesa falla, muestra el error), `labels`, `messages`, `savedFor`, `onStateChange`, `block` |
 | `ArchiveWithUndo` | `items`, `undoSeconds`, `onCommit` (aquí archivas de verdad), `onUndo`, `keyboard` |
+| `AppointmentBooking` | `services`, `days`, `closedWeekdays`, `open`, `close`, `step`, `isTaken`, `onBook` |
+| `VatQuote` | `lines`, `taxRate`, `discountRate`, `send` (puede ser promesa), `onChange`, `inWords` |
+| `LoyaltyStampCard` | `stamps`, `defaultCount`, `coupon`, `onStamp`, `onComplete` |
+| `StarRating` | `phrases`, `tags`, `onSubmit` (recibe nota y etiquetas), `onChange` |
+| `TianguisPriceSign` | `defaultProduct`, `defaultPrice`, `unit`, `colors`, `editable`, `onWrite` |
 
 `onVerify` recibe el código y devuelve `true` o `false` (también puede ser una promesa). Si no lo pasas, el componente funciona en modo demo con un código de prueba visible.
 
@@ -141,7 +146,7 @@ import { setSoundEnabled } from "./chispa/lib/sound";
 
 ## Chispa UI Pro
 
-La versión Pro ya tiene 176 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34) y **Navegación y tarjetas** (38). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados y un gafete colgante con física de cuerda. Vienen más colecciones: negocio, dashboards y pantallas completas, fondos animados, tablas de datos, notificaciones y landing pages.
+La versión Pro ya tiene 206 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34), **Navegación y tarjetas** (38) y **Negocio** (30). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados un gafete colgante con física de cuerda, una caja registradora antigua y un trompo al pastor en 3D. Vienen más colecciones: dashboards y pantallas completas, fondos animados, tablas de datos, notificaciones y landing pages.
 
 La versión Pro abre muy pronto.
 

@@ -1,0 +1,25 @@
+/* Chispa UI · star-rating */
+.ch-star-rating{--ink:#1c1a2b;--mute:#69657e;--card:#fff;--line:#e7e5f0;background:linear-gradient(180deg,#f7f6fb,#ebe8f4);padding:12px 14px 16px}
+.ch-star-rating[data-skin="noche"]{--ink:#efedf8;--mute:#a19db8;--card:#1a1826;--line:#2b2840;background:linear-gradient(180deg,#151320,#09080e)}
+.ch-star-rating .rtBox{position:relative;width:100%;max-width:360px;justify-self:center;align-self:center;background:var(--card);border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line),0 24px 40px -26px #1c1a2b99;display:grid;gap:10px;justify-items:center;text-align:center;color:var(--ink)}
+.ch-star-rating .rtBox h4{margin:0;font:700 16px "Space Grotesk",sans-serif}
+.ch-star-rating .rtBox p{margin:0;font-size:12px;color:var(--mute)}
+.ch-star-rating .rtSt{display:flex;gap:6px}
+.ch-star-rating .rtSt button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+.ch-star-rating .rtSt button:focus-visible{outline:2px solid var(--ac);border-radius:10px}
+.ch-star-rating .rtSt svg{width:100%;height:100%;overflow:visible}
+.ch-star-rating .rtSt path{fill:color-mix(in oklab,var(--ink) 10%,transparent);transition:fill .2s}
+.ch-star-rating .rtSt button.on path{fill:var(--rt-g)}
+.ch-star-rating .rtSt button.on{transform:scale(1.08)}
+.ch-star-rating .rtSt button.pop{animation:ch-cal-rtPop .45s cubic-bezier(.3,1.8,.5,1)}
+@keyframes ch-cal-rtPop{40%{transform:scale(1.35) rotate(12deg)}}
+.ch-star-rating .rtW{font:700 13px Inter,sans-serif;color:var(--ac);min-height:18px}
+.ch-star-rating .rtCh{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:30px}
+.ch-star-rating .rtCh button{font:600 11.5px Inter,sans-serif;border:0;border-radius:99px;padding:6px 11px;cursor:pointer;background:color-mix(in oklab,var(--ink) 6%,transparent);color:var(--ink);opacity:0;transform:translateY(6px);transition:.3s}
+.ch-star-rating .rtCh button.in{opacity:1;transform:none}
+.ch-star-rating .rtCh button[aria-pressed=true]{background:var(--ac);color:#fff}
+.ch-star-rating .rtFx{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}
+.ch-star-rating .rtDone{position:absolute;inset:0;border-radius:18px;background:var(--card);display:grid;place-content:center;gap:6px;justify-items:center;opacity:0;transform:scale(.96);transition:.35s;pointer-events:none}
+.ch-star-rating .rtBox.ok .rtDone{opacity:1;transform:none;pointer-events:auto}
+.ch-star-rating .rtDone b{font:700 17px "Space Grotesk",sans-serif}
+

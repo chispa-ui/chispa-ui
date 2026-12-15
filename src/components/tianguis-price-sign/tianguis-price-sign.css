@@ -1,0 +1,23 @@
+/* Chispa UI · tianguis-price-sign */
+.ch-tianguis-price-sign{--ink:#2a1d12;--mute:#7a6248;background:repeating-linear-gradient(90deg,#c98d52 0 46px,#b97c43 46px 48px,#d39a5e 48px 94px,#a96d38 94px 96px);padding:12px 16px 16px}
+.ch-tianguis-price-sign[data-skin="noche"]{--ink:#f6ead8;--mute:#cdb79c;background:repeating-linear-gradient(90deg,#5b3a1f 0 46px,#4a2f19 46px 48px,#634025 48px 94px,#3f2814 94px 96px)}
+.ch-tianguis-price-sign::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 40%,transparent,#0005);pointer-events:none}
+.ch-tianguis-price-sign .ctCard{--paper:#ff7a1a;position:relative;width:min(300px,92%);aspect-ratio:1.45;align-self:center;justify-self:center;background:var(--paper);border-radius:3px;transform:rotate(-2.5deg);box-shadow:0 18px 30px -14px #000c,inset 0 0 40px #ffffff35;display:grid;align-content:center;justify-items:center;padding:14px 16px;transition:background .4s}
+.ch-tianguis-price-sign .ctCard::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.75' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");mix-blend-mode:multiply;border-radius:3px;pointer-events:none}
+.ch-tianguis-price-sign .ctTape{position:absolute;width:62px;height:20px;background:#fff8e5b8;box-shadow:0 1px 2px #0002;top:-8px}
+.ch-tianguis-price-sign .ctTape.l{left:-14px;rotate:-38deg}
+.ch-tianguis-price-sign .ctTape.r{right:-14px;rotate:34deg}
+.ch-tianguis-price-sign .ctL{position:relative;font-family:"Permanent Marker",cursive;color:#1b1b1b;line-height:1;white-space:nowrap;clip-path:inset(0 100% 0 0)}
+.ch-tianguis-price-sign .ctL.w{transition:clip-path var(--d,.6s) linear;clip-path:inset(0 0 0 0)}
+.ch-tianguis-price-sign .ctOf{font-size:17px;color:#c1121f;rotate:-4deg;margin-bottom:2px}
+.ch-tianguis-price-sign .ctPr{font-size:clamp(20px,5.4vw,28px)}
+.ch-tianguis-price-sign .ctBig{font-size:clamp(48px,13vw,70px);color:#c1121f;text-shadow:2px 2px 0 #0002;letter-spacing:-.02em}
+.ch-tianguis-price-sign .ctBig small{font-size:.32em;color:#1b1b1b}
+.ch-tianguis-price-sign .ctUl{position:absolute;left:12%;right:12%;bottom:13%;height:10px}
+.ch-tianguis-price-sign .ctMk{position:absolute;width:56px;height:16px;left:0;top:0;pointer-events:none;opacity:0;z-index:3;filter:drop-shadow(0 4px 3px #0005)}
+.ch-tianguis-price-sign .ctRow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+.ch-tianguis-price-sign .ctRow input{height:34px;border-radius:9px;border:1px solid #0002;background:#fffdf8;color:#2a1d12;padding:0 10px;font:500 14px Inter,sans-serif;min-width:0}
+.ch-tianguis-price-sign .ctRow input:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.ch-tianguis-price-sign .ctSw{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px #0005;cursor:pointer;padding:0}
+.ch-tianguis-price-sign .ctSw[aria-pressed=true]{outline:2px solid #1b1b1b;outline-offset:2px}
+

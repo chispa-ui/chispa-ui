@@ -1,0 +1,28 @@
+/* Chispa UI · appointment-booking */
+.ch-appointment-booking{--ink:#1b1f2a;--mute:#646b7a;--card:#fff;--line:#e6e8ee;background:linear-gradient(180deg,#f6f5f2,#e9e6df);padding:12px 14px 16px}
+.ch-appointment-booking[data-skin="noche"]{--ink:#eceef3;--mute:#9aa1ae;--card:#181b22;--line:#2a2f39;background:linear-gradient(180deg,#14161b,#0a0b0e)}
+.ch-appointment-booking .agBox{width:100%;max-width:400px;justify-self:center;align-self:center;background:var(--card);border-radius:16px;padding:12px;box-shadow:0 0 0 1px var(--line),0 20px 36px -24px #0008;display:grid;gap:9px;color:var(--ink);perspective:900px}
+.ch-appointment-booking .agSv{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.ch-appointment-booking .agSv button, .ch-appointment-booking .agDy button, .ch-appointment-booking .agSl button{border:0;cursor:pointer;font-family:Inter,sans-serif}
+.ch-appointment-booking .agSv button{flex:none;font:600 11.5px Inter,sans-serif;padding:6px 10px;border-radius:99px;background:color-mix(in oklab,var(--ink) 6%,transparent);color:var(--ink)}
+.ch-appointment-booking .agSv button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.ch-appointment-booking .agDy{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.ch-appointment-booking .agDy button{display:grid;gap:1px;justify-items:center;padding:6px 0;border-radius:10px;background:none;color:var(--ink)}
+.ch-appointment-booking .agDy button small{font-size:9.5px;color:var(--mute);text-transform:capitalize}
+.ch-appointment-booking .agDy button b{font:700 15px "Space Grotesk",sans-serif}
+.ch-appointment-booking .agDy button[aria-pressed=true]{background:var(--ac);color:#fff;color:oklch(from var(--ac) clamp(0,(.72 - l)*999,1) 0 0)}
+.ch-appointment-booking .agDy button[aria-pressed=true] small{color:inherit;opacity:.8}
+.ch-appointment-booking .agDy button:disabled{opacity:.3;cursor:not-allowed}
+.ch-appointment-booking .agSl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.ch-appointment-booking .agSl button{height:30px;border-radius:8px;background:none;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font:600 11.5px "JetBrains Mono",monospace}
+.ch-appointment-booking .agSl button:disabled{text-decoration:line-through;color:var(--mute);opacity:.5;cursor:not-allowed}
+.ch-appointment-booking .agSl button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ac);background:color-mix(in oklab,var(--ac) 12%,transparent)}
+.ch-appointment-booking .agDy button:focus-visible, .ch-appointment-booking .agSl button:focus-visible, .ch-appointment-booking .agSv button:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.ch-appointment-booking .agOk{position:absolute;inset:0;border-radius:16px;background:var(--card);display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;padding:16px;transform:rotateY(90deg);opacity:0;transition:transform .5s cubic-bezier(.3,1.3,.5,1),opacity .2s;box-shadow:0 0 0 1px var(--line)}
+.ch-appointment-booking .agBox.done .agOk{transform:none;opacity:1}
+.ch-appointment-booking .agOk .cal{width:64px;border-radius:10px;overflow:hidden;box-shadow:0 8px 16px -8px #0006;text-align:center}
+.ch-appointment-booking .agOk .cal i{display:block;font:700 10px Inter,sans-serif;font-style:normal;background:var(--ac);color:#fff;padding:3px 0;text-transform:uppercase}
+.ch-appointment-booking .agOk .cal b{display:block;font:700 26px "Space Grotesk",sans-serif;padding:4px 0;background:color-mix(in oklab,var(--ink) 4%,var(--card))}
+.ch-appointment-booking .agOk strong{font:700 15px "Space Grotesk",sans-serif}
+.ch-appointment-booking .agOk span{font-size:12px;color:var(--mute)}
+
