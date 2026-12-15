@@ -2329,7 +2329,7 @@
     "Marcas retro"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lvS"
   },
   {
@@ -2347,7 +2347,7 @@
     "Videos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ppS"
   },
   {
@@ -2365,7 +2365,7 @@
     "Hoteles"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "elS"
   },
   {
@@ -2383,7 +2383,7 @@
     "Analítica"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lwS"
   },
   {
@@ -2401,7 +2401,7 @@
     "Juegos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bqS"
   },
   {
@@ -2419,7 +2419,7 @@
     "Estados vacíos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "dgS"
   },
   {
@@ -2437,7 +2437,7 @@
     "Productos IA"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "obS"
   },
   {
@@ -2455,7 +2455,7 @@
     "Tiendas en línea"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ddS"
   },
   {
@@ -2473,7 +2473,7 @@
     "Data science"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gxS"
   },
   {
@@ -2491,7 +2491,7 @@
     "Lanzamientos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ptS"
   },
   {
@@ -2509,7 +2509,7 @@
     "Editores de foto"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ftS"
   },
   {
