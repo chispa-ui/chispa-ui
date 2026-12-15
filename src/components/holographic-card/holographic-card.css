@@ -1,0 +1,27 @@
+/* Chispa UI · holographic-card */
+.ch-holographic-card{--ink:#eef0f7;--mute:#9aa0b6;background:radial-gradient(80% 70% at 50% 40%,#232742,#06070c)}
+.ch-holographic-card[data-skin="dia"]{--ink:#161a28;--mute:#5d6377;background:radial-gradient(80% 70% at 50% 40%,#ffffff,#dde0ea)}
+.ch-holographic-card .hoW{align-self:center;justify-self:center;perspective:900px;width:min(220px,62%)}
+.ch-holographic-card .hoC{--rx:0deg;--ry:0deg;--px:50%;--py:50%;--o:.0;position:relative;aspect-ratio:.7;border-radius:16px;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .08s linear;cursor:pointer;outline:none}
+.ch-holographic-card .hoC.flip{transform:rotateX(var(--rx)) rotateY(calc(var(--ry) + 180deg));transition:transform .8s cubic-bezier(.3,1.3,.5,1)}
+.ch-holographic-card .hoC:focus-visible{box-shadow:0 0 0 3px var(--ac)}
+.ch-holographic-card .hoF, .ch-holographic-card .hoB{position:absolute;inset:0;border-radius:inherit;backface-visibility:hidden;overflow:hidden;box-shadow:0 30px 50px -24px #000c,0 0 0 1px #ffffff26 inset}
+.ch-holographic-card .hoF{background:linear-gradient(160deg,#1b1340,#3a1a5e 45%,#0e2a52);display:grid;grid-template-rows:auto 1fr auto;padding:14px;color:#fff}
+.ch-holographic-card .hoF header{display:flex;justify-content:space-between;font:700 10px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.ch-holographic-card .hoF .em{display:grid;place-items:center}
+.ch-holographic-card .hoF .em svg{width:72%;filter:drop-shadow(0 6px 14px #0008)}
+.ch-holographic-card .hoF footer b{display:block;font:700 17px "Space Grotesk",sans-serif}
+.ch-holographic-card .hoF footer span{font:500 10px "Space Grotesk",monospace;letter-spacing:.14em;opacity:.75}
+.ch-holographic-card .hoHolo{position:absolute;inset:0;border-radius:inherit;pointer-events:none;mix-blend-mode:color-dodge;opacity:calc(.25 + var(--o)*.6);
+  background:repeating-linear-gradient(115deg,#ff3d77 0%,#ffcf3d 6%,#3dffb4 12%,#3db8ff 18%,#b43dff 24%,#ff3d77 30%) var(--px) var(--py)/300% 300%,
+  radial-gradient(circle at var(--px) var(--py),#ffffff55,transparent 55%);
+  -webkit-mask:repeating-linear-gradient(0deg,#000 0 2px,#0008 2px 4px);mask:repeating-linear-gradient(0deg,#000 0 2px,#0008 2px 4px)}
+.ch-holographic-card .hoGl{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--px) var(--py),#fff9,transparent 42%);mix-blend-mode:overlay;opacity:calc(.3 + var(--o)*.7)}
+.ch-holographic-card .hoSp{position:absolute;inset:0;border-radius:inherit;pointer-events:none;mix-blend-mode:color-dodge;opacity:calc(var(--o)*.9);background:radial-gradient(1.2px 1.2px at 20% 30%,#fff,transparent),radial-gradient(1.4px 1.4px at 70% 20%,#fff,transparent),radial-gradient(1px 1px at 40% 70%,#fff,transparent),radial-gradient(1.6px 1.6px at 85% 65%,#fff,transparent),radial-gradient(1px 1px at 12% 85%,#fff,transparent);background-size:60px 70px;background-position:var(--px) var(--py)}
+.ch-holographic-card .hoB{transform:rotateY(180deg);background:linear-gradient(160deg,#101426,#1d2442);color:#e8ebf7;padding:16px;display:grid;align-content:start;gap:8px;font:500 11px Inter,sans-serif}
+.ch-holographic-card .hoB b{font:700 14px "Space Grotesk",sans-serif}
+.ch-holographic-card .hoB li{margin:2px 0}
+.ch-holographic-card .hoB ul{margin:0;padding-left:16px}
+.ch-holographic-card .hoB .qr{width:64px;height:64px;justify-self:end;margin-top:auto;background:#fff;border-radius:6px;padding:4px}
+.ch-holographic-card .hoTip{font:500 11px Inter,sans-serif;color:var(--mute);text-align:center}
+

@@ -1662,5 +1662,104 @@
    }
   ],
   "passesHtml": null
+ },
+ "holographic-card": {
+  "summary": "Tarjeta holográfica de socio: el brillo arcoíris y los destellos siguen al cursor, la tarjeta se inclina en 3D y se voltea para mostrar el reverso.",
+  "props": [
+   {
+    "name": "brand",
+    "type": "string",
+    "optional": true,
+    "doc": "Marca arriba a la izquierda.",
+    "default": "\"Chispa Club\""
+   },
+   {
+    "name": "number",
+    "type": "string",
+    "optional": true,
+    "doc": "Folio arriba a la derecha.",
+    "default": "\"Nº 0042\""
+   },
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "Título grande del frente.",
+    "default": "\"Socio fundador\""
+   },
+   {
+    "name": "holder",
+    "type": "string",
+    "optional": true,
+    "doc": "Línea chica bajo el título (nombre, año…).",
+    "default": "\"JUAN · 2026 · ∞\""
+   },
+   {
+    "name": "emblem",
+    "type": "ReactNode",
+    "optional": true,
+    "doc": "Emblema del centro; por defecto una estrella holográfica."
+   },
+   {
+    "name": "backTitle",
+    "type": "string",
+    "optional": true,
+    "doc": "Título del reverso.",
+    "default": "\"Beneficios\""
+   },
+   {
+    "name": "benefits",
+    "type": "string[]",
+    "optional": true,
+    "doc": "Lista del reverso.",
+    "default": "[\"Acceso a todos los componentes Pro\", \"Actualizaciones de por vida\", \"Canal privado con el equipo\"]"
+   },
+   {
+    "name": "backExtra",
+    "type": "ReactNode",
+    "optional": true,
+    "doc": "Contenido extra del reverso (por ejemplo un QR real)."
+   },
+   {
+    "name": "onFlip",
+    "type": "(back: boolean) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ hint?: string; front?: string; back?: string; aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#a855f7\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }

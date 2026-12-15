@@ -22,3 +22,4 @@
 
 .ch-spotlight-bento .btT:not(.big){grid-template-rows:auto minmax(0,1fr) auto}
 .ch-spotlight-bento .btT:not(.big) svg{height:min(64px,100%);width:auto;max-width:100%;align-self:center;justify-self:start}
+.ch-spotlight-bento .btT b{overflow-wrap:anywhere;hyphens:auto}

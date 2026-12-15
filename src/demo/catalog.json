@@ -3391,7 +3391,7 @@
     "Perfiles"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "hoS"
   },
   {
@@ -3409,7 +3409,7 @@
     "Portafolios"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cgS"
   },
   {
@@ -3427,7 +3427,7 @@
     "Lealtad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rsS"
   },
   {
@@ -3445,7 +3445,7 @@
     "Boletos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "boS"
   },
   {

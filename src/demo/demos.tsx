@@ -1,6 +1,7 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  HolographicCard,
   SpotlightBento,
   LiquidTabs,
   MagnifyDock,
@@ -197,5 +198,11 @@ export const ENTRIES: Entry[] = [
     desc: "Una cuadrícula tipo bento donde un reflector sigue al cursor: ilumina el borde de cada mosaico con tu color y deja un halo suave adentro, incluso cruzando de un mosaico a otro. Cuando no hay cursor, la luz pasea sola. Cada mosaico es un enlace con su propia mini gráfica animada.",
     tags: ["Landing pages", "Funciones", "SaaS", "Portafolios"],
     render: (p) => <SpotlightBento {...p} className="h-[440px]" />,
+  },
+  {
+    id: "holographic-card", title: "Tarjeta holográfica", family: "tar", accent: "#a855f7", skin: "noche",
+    desc: "Una credencial con foil holográfico de verdad: el arcoíris, los destellos y el brillo siguen el ángulo de la tarjeta mientras se inclina hacia el cursor, igual que una carta coleccionable. Al hacer clic se voltea con rebote y muestra el reverso. Sin cursor, se balancea sola.",
+    tags: ["Membresías", "Premios", "Coleccionables", "Perfiles"],
+    render: (p) => <HolographicCard {...p} className="h-[440px]" />,
   },
 ];
