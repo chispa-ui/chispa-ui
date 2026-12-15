@@ -1,6 +1,7 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  SpotlightBento,
   LiquidTabs,
   MagnifyDock,
   AutosaveIndicator,
@@ -190,5 +191,11 @@ export const ENTRIES: Entry[] = [
     desc: "El indicador es una gota que se estira de una pestaña a otra como mercurio: la punta llega primero y la cola la alcanza después, unidas por un filtro «gooey». El contenido entra deslizándose y desenfocándose según la dirección. Pestañas accesibles con flechas, Inicio y Fin.",
     tags: ["Tabs", "Dashboards", "Ajustes", "Apps móviles"],
     render: (p) => <LiquidTabs {...p} className="h-[440px]" />,
+  },
+  {
+    id: "spotlight-bento", title: "Bento con reflector", family: "tar", accent: "#22d3ee", skin: "noche",
+    desc: "Una cuadrícula tipo bento donde un reflector sigue al cursor: ilumina el borde de cada mosaico con tu color y deja un halo suave adentro, incluso cruzando de un mosaico a otro. Cuando no hay cursor, la luz pasea sola. Cada mosaico es un enlace con su propia mini gráfica animada.",
+    tags: ["Landing pages", "Funciones", "SaaS", "Portafolios"],
+    render: (p) => <SpotlightBento {...p} className="h-[440px]" />,
   },
 ];

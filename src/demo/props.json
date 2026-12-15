@@ -1609,5 +1609,58 @@
    }
   ],
   "passesHtml": null
+ },
+ "spotlight-bento": {
+  "summary": "Cuadrícula bento con reflector: una luz del color de marca recorre los bordes y sigue al cursor; las tarjetas traen números que cuentan, medidores y gráficas vivas.",
+  "props": [
+   {
+    "name": "tiles",
+    "type": "BentoTile[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEFAULT_TILES"
+   },
+   {
+    "name": "formatCount",
+    "type": "(n: number) => string",
+    "optional": true,
+    "doc": "Formato de los números de data-count.",
+    "default": "(n) => \"$\" + Math.round(n).toLocaleString(\"es-MX\")"
+   },
+   {
+    "name": "labels",
+    "type": "{ aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#22d3ee\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }

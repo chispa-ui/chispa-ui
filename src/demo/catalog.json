@@ -3247,7 +3247,7 @@
     "Mapas de sitio"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "mtS"
   },
   {
@@ -3265,7 +3265,7 @@
     "Catálogos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "odS"
   },
   {
@@ -3283,7 +3283,7 @@
     "Manuales"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bkS"
   },
   {
@@ -3301,7 +3301,7 @@
     "Historias"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "apS"
   },
   {
@@ -3319,7 +3319,7 @@
     "Portafolios"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "btS"
   },
   {
@@ -3337,7 +3337,7 @@
     "Tiendas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ccS"
   },
   {
@@ -3355,7 +3355,7 @@
     "Agendas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rxS"
   },
   {
@@ -3373,7 +3373,7 @@
     "Partículas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cnS"
   },
   {

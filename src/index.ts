@@ -23,6 +23,7 @@ export { DecodeTextSteps, type DecodeTextStepsProps } from "./components/decode-
 export { AutosaveIndicator, type AutosaveDoc, type AutosaveIndicatorProps } from "./components/autosave-indicator/AutosaveIndicator";
 export { MagnifyDock, type DockItem, type MagnifyDockProps } from "./components/magnify-dock/MagnifyDock";
 export { LiquidTabs, type LiquidTab, type LiquidTabsProps } from "./components/liquid-tabs/LiquidTabs";
+export { SpotlightBento, type BentoTile, type SpotlightBentoProps } from "./components/spotlight-bento/SpotlightBento";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";
