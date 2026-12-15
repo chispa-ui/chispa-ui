@@ -1,6 +1,8 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  LiquidTabs,
+  MagnifyDock,
   AutosaveIndicator,
   DecodeTextSteps,
   LiquidOrbLoader,
@@ -176,5 +178,17 @@ export const ENTRIES: Entry[] = [
     desc: "El indicador que responde \"¿ya se guardó?\". Mientras escribes dice \"Cambios sin guardar\", guarda al dejar de teclear un momento y luego marca \"Guardado\" con el tiempo que pasó. Sin conexión cuenta los cambios pendientes y los envía al volver.",
     tags: ["Editores", "Documentos", "Formularios largos", "Notas"],
     render: (p) => <AutosaveIndicator {...p} className="h-[440px]" />,
+  },
+  {
+    id: "magnify-dock", title: "Dock con lupa", family: "nav", accent: "#2563eb", skin: "dia",
+    desc: "Una barra de accesos de vidrio esmerilado donde los íconos crecen al acercar el cursor, con una curva suave que levanta a los vecinos. Al abrir uno, rebota y queda marcado con su punto. Íconos propios con degradados y funciona con teclado y en pantallas táctiles.",
+    tags: ["Navegación", "Escritorios web", "Lanzadores", "Paneles"],
+    render: (p) => <MagnifyDock {...p} className="h-[440px]" />,
+  },
+  {
+    id: "liquid-tabs", title: "Pestañas líquidas", family: "nav", accent: "#6d28d9", skin: "dia",
+    desc: "El indicador es una gota que se estira de una pestaña a otra como mercurio: la punta llega primero y la cola la alcanza después, unidas por un filtro «gooey». El contenido entra deslizándose y desenfocándose según la dirección. Pestañas accesibles con flechas, Inicio y Fin.",
+    tags: ["Tabs", "Dashboards", "Ajustes", "Apps móviles"],
+    render: (p) => <LiquidTabs {...p} className="h-[440px]" />,
   },
 ];

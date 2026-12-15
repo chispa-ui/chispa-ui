@@ -1472,5 +1472,142 @@
    }
   ],
   "passesHtml": null
+ },
+ "magnify-dock": {
+  "summary": "Dock con lupa: los íconos crecen al acercar el cursor, rebotan al abrirse y muestran su nombre. Se recorre con flechas.",
+  "props": [
+   {
+    "name": "items",
+    "type": "DockItem[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEFAULT_ITEMS"
+   },
+   {
+    "name": "defaultValue",
+    "type": "number",
+    "optional": true,
+    "doc": "App abierta al inicio.",
+    "default": "0"
+   },
+   {
+    "name": "onSelect",
+    "type": "(index: number, item: DockItem) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "children",
+    "type": "ReactNode",
+    "optional": true,
+    "doc": "Contenido de la ventana de arriba; sin él se muestra la app abierta."
+   },
+   {
+    "name": "hideWindow",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Oculta la ventana de ejemplo y deja solo el dock.",
+    "default": "false"
+   },
+   {
+    "name": "labels",
+    "type": "{ hint?: string; opened?: (label: string) => string; aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#2563eb\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "liquid-tabs": {
+  "summary": "Pestañas con un indicador líquido: dos gotas viajan a distinta velocidad y se estiran como mercurio al cambiar de pestaña.",
+  "props": [
+   {
+    "name": "tabs",
+    "type": "LiquidTab[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEFAULT_TABS"
+   },
+   {
+    "name": "value",
+    "type": "number",
+    "optional": true,
+    "doc": "Pestaña elegida (modo controlado)."
+   },
+   {
+    "name": "defaultValue",
+    "type": "number",
+    "optional": true,
+    "doc": "Pestaña inicial (modo no controlado).",
+    "default": "0"
+   },
+   {
+    "name": "onChange",
+    "type": "(index: number, tab: LiquidTab) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#6d28d9\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }

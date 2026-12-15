@@ -1,4 +1,4 @@
-/* Chispa UI · piezas compartidas de Carga y estados (fondos pf/grain/cgS, botones pb/pb2, escenas 3D) */
+/* Chispa UI · piezas compartidas (fondos pf/grain/cgS, botones pb/pb2, escenas 3D, brillo glr y sombra lift) */
 .ch.pf{--p1:#f4f5f7;--pc:#ffffff;--pk:#0f172a;--ps:#64748b;--pl:#e3e7ee;--pm:#f6f7f9;--pg:#0f172a0a;--okc:#16a34a;--erc:#dc2626;
   background:radial-gradient(var(--pg) 1px,transparent 1.4px) 0 0/18px 18px,var(--p1);display:grid;place-items:center;padding:18px;font-family:"Inter",system-ui,sans-serif;color:var(--pk)}
 .ch[data-skin="noche"].pf{--p1:#090b10;--pc:#11141b;--pk:#e7eaf0;--ps:#8b95a7;--pl:#222836;--pm:#0c0f15;--pg:#ffffff0d;--okc:#22c55e;--erc:#f87171}
@@ -63,3 +63,8 @@
 .ch .c3::after{content:'';position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;border:2.5px solid color-mix(in oklab,var(--ac) 30%,transparent);border-top-color:var(--ac);animation:ch-c3s .8s linear infinite;pointer-events:none;transition:opacity .4s}
 .ch .c3:has(.cg3d.on)::after{opacity:0;animation:none}
 @keyframes ch-c3s{to{transform:rotate(1turn)}}
+.ch .glr{position:relative}
+.ch .glr::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),#ffffff45,transparent 48%);opacity:0;transition:opacity .3s;mix-blend-mode:soft-light;z-index:9}
+.ch .tlt-on.glr::after{opacity:1}
+.ch .lift{box-shadow:0 1px 0 #ffffff90 inset,0 1px 2px #0f172a14,0 14px 24px -14px #0f172a40,0 46px 70px -44px #0f172a70!important}
+.ch[data-skin="noche"] .lift{box-shadow:0 1px 0 #ffffff14 inset,0 1px 2px #0007,0 14px 24px -14px #000c,0 46px 70px -40px #000!important}

@@ -3121,7 +3121,7 @@
     "Lanzamientos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "viS"
   },
   {
@@ -3139,7 +3139,7 @@
     "Niños"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tnS"
   },
   {
@@ -3157,7 +3157,7 @@
     "Citas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "mzS"
   },
   {
@@ -3175,7 +3175,7 @@
     "Paneles"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "dkS"
   },
   {
@@ -3193,7 +3193,7 @@
     "Juegos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rdS"
   },
   {
@@ -3211,7 +3211,7 @@
     "Educación"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lbS"
   },
   {
@@ -3229,7 +3229,7 @@
     "Apps móviles"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "lqS"
   },
   {
