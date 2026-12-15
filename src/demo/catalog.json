@@ -925,7 +925,7 @@
     "Diseño de interiores"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lpS"
   },
   {
@@ -943,7 +943,7 @@
     "Artesanías"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bgS"
   },
   {
@@ -961,7 +961,7 @@
     "Abarrotes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tkS"
   },
   {
@@ -979,7 +979,7 @@
     "Blog"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "jlS"
   },
   {
@@ -997,7 +997,7 @@
     "Apps de comida"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tsS"
   },
   {
@@ -1015,7 +1015,7 @@
     "Productos orgánicos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "sdS"
   },
   {
@@ -1033,7 +1033,7 @@
     "Programa de lealtad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gmS"
   },
   {
@@ -1051,7 +1051,7 @@
     "Paquetería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "blS"
   },
   {
@@ -1087,7 +1087,7 @@
     "Farmacia"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "odS"
   },
   {
@@ -1141,7 +1141,7 @@
     "Apps de pago"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "slS"
   },
   {
@@ -1159,7 +1159,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "duS"
   },
   {
@@ -1195,7 +1195,7 @@
     "Inteligencia artificial"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lgS"
   },
   {
@@ -1213,7 +1213,7 @@
     "Eventos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "goS"
   },
   {
@@ -1231,7 +1231,7 @@
     "Barbería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "neS"
   },
   {
@@ -1249,7 +1249,7 @@
     "Marketing"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ltS"
   },
   {
@@ -1267,7 +1267,7 @@
     "Spa"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "hnS"
   },
   {
@@ -1285,7 +1285,7 @@
     "Relojería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "hgS"
   },
   {
@@ -1303,7 +1303,7 @@
     "Tienda de tecnología"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "kyS"
   },
   {
@@ -1321,7 +1321,7 @@
     "Spa de mascotas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bbS"
   },
   {
@@ -1339,7 +1339,7 @@
     "Juguetería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "clS"
   },
   {
@@ -1357,7 +1357,7 @@
     "Moda"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pfS"
   },
   {
@@ -1375,7 +1375,7 @@
     "Soporte al cliente"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tbS"
   },
   {
@@ -1393,7 +1393,7 @@
     "Cafetería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cdS"
   },
   {
@@ -1411,7 +1411,7 @@
     "Bar"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "icS"
   },
   {
@@ -1429,7 +1429,7 @@
     "Logística"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cvS"
   },
   {
@@ -1447,7 +1447,7 @@
     "Recursos humanos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "smS"
   },
   {
@@ -1483,7 +1483,7 @@
     "Eventos retro"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "osS"
   },
   {
@@ -1501,7 +1501,7 @@
     "Programa de lealtad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pxS"
   },
   {
@@ -1519,7 +1519,7 @@
     "Papelería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "drS"
   },
   {
@@ -1537,7 +1537,7 @@
     "Eventos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "y2S"
   },
   {
@@ -1555,7 +1555,7 @@
     "Música electrónica"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "glS"
   },
   {
@@ -1573,7 +1573,7 @@
     "Comunidad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "skkS"
   },
   {
@@ -1591,7 +1591,7 @@
     "Tecnología"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "syS"
   },
   {
@@ -1609,7 +1609,7 @@
     "Turismo"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tlS"
   },
   {
@@ -1627,7 +1627,7 @@
     "Día de muertos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ppS"
   },
   {
@@ -1645,7 +1645,7 @@
     "Lujo"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "wxS"
   },
   {
@@ -1663,7 +1663,7 @@
     "Mueblería"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bhS"
   },
   {
@@ -1915,7 +1915,7 @@
     "Reportes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "hgS"
   },
   {
@@ -1933,7 +1933,7 @@
     "Spa y aromas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cnS"
   },
   {
@@ -1951,7 +1951,7 @@
     "Startups"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "asS"
   },
   {
@@ -1969,7 +1969,7 @@
     "Hosting"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rkS"
   },
   {
@@ -1987,7 +1987,7 @@
     "Apps móviles"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "plS"
   },
   {
@@ -2005,7 +2005,7 @@
     "Primeros pasos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "mbS"
   },
   {
@@ -2023,7 +2023,7 @@
     "Respaldo"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "rgS"
   },
   {
@@ -2041,7 +2041,7 @@
     "Paneles"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "skS"
   },
   {
@@ -2059,7 +2059,7 @@
     "Bebidas"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "lqS"
   },
   {
@@ -2077,7 +2077,7 @@
     "Desarrolladores"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "dcS"
   },
   {
@@ -2095,7 +2095,7 @@
     "Notas"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "agS"
   },
   {

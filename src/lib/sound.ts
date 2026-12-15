@@ -144,3 +144,8 @@ export function noise(dur: number, vol = 0.2, freq = 1200, q = 0.7, delay = 0) {
     s.connect(f); f.connect(g); g.connect(c.destination); s.start(t);
   } catch { /* sin audio */ }
 }
+
+/** Rechinido de hule. */
+export const squeak = () => { tone("sine", 900, 1500, 0.12, 0.08); tone("sine", 1400, 900, 0.1, 0.06, 0.1); };
+/** Clic mecánico de tecla. */
+export const clack = () => { tone("square", 3200, 900, 0.025, 0.08); tone("triangle", 180, 90, 0.06, 0.12, 0.015); };

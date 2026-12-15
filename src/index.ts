@@ -16,6 +16,11 @@ export { MagneticLettersButton, type MagneticAction, type MagneticLettersButtonP
 export { CopyMorphButton, type CopyField, type CopyMorphButtonProps } from "./components/copy-morph-button/CopyMorphButton";
 export { SparklerBorderButton, type SparklerBorderButtonProps } from "./components/sparkler-border-button/SparklerBorderButton";
 export { NeubrutalButton, type NeubrutalButtonProps } from "./components/neubrutal-button/NeubrutalButton";
+export { StepProgressRing, type RingStep, type StepProgressRingProps } from "./components/step-progress-ring/StepProgressRing";
+export { SkeletonToContent, type SkeletonItem, type SkeletonToContentProps } from "./components/skeleton-to-content/SkeletonToContent";
+export { LiquidOrbLoader, type LiquidOrbLoaderProps } from "./components/liquid-orb-loader/LiquidOrbLoader";
+export { DecodeTextSteps, type DecodeTextStepsProps } from "./components/decode-text-steps/DecodeTextSteps";
+export { AutosaveIndicator, type AutosaveDoc, type AutosaveIndicatorProps } from "./components/autosave-indicator/AutosaveIndicator";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

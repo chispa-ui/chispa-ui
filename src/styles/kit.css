@@ -1,0 +1,65 @@
+/* Chispa UI · piezas compartidas de Carga y estados (fondos pf/grain/cgS, botones pb/pb2, escenas 3D) */
+.ch.pf{--p1:#f4f5f7;--pc:#ffffff;--pk:#0f172a;--ps:#64748b;--pl:#e3e7ee;--pm:#f6f7f9;--pg:#0f172a0a;--okc:#16a34a;--erc:#dc2626;
+  background:radial-gradient(var(--pg) 1px,transparent 1.4px) 0 0/18px 18px,var(--p1);display:grid;place-items:center;padding:18px;font-family:"Inter",system-ui,sans-serif;color:var(--pk)}
+.ch[data-skin="noche"].pf{--p1:#090b10;--pc:#11141b;--pk:#e7eaf0;--ps:#8b95a7;--pl:#222836;--pm:#0c0f15;--pg:#ffffff0d;--okc:#22c55e;--erc:#f87171}
+.ch .pfC{width:min(380px,100%);background:var(--pc);border:1px solid var(--pl);border-radius:18px;padding:18px;display:grid;gap:14px;box-shadow:0 1px 0 #0000000a,0 18px 40px -24px #0f172a40}
+.ch .pfH{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ch .pfH b{font:600 15px "Inter",sans-serif}
+.ch .pfH small,.ch .pfS{font-size:13px;color:var(--ps)}
+.ch .pfS{margin:0}
+.ch .pb{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--ac);color:#fff;color:oklch(from var(--ac) clamp(0,(.72 - l)*999,1) 0 0);
+  font:600 15px "Inter",system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff3d,0 1px 2px #0f172a33,0 8px 18px -10px var(--ac);transition:background .3s,transform .12s,filter .2s,box-shadow .3s;white-space:nowrap}
+.ch .pb:hover{filter:brightness(1.07)}
+.ch .pb:active{transform:scale(.98)}
+.ch .pb:focus-visible,.ch .pb2:focus-visible,.ch.pf button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.ch .pb svg,.ch .pb2 svg{width:18px;height:18px;flex:none}
+.ch .pb2{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 16px;border:1px solid var(--pl);border-radius:12px;background:var(--pc);color:var(--pk);font:600 15px "Inter",system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,transform .12s;white-space:nowrap}
+.ch .pb2:hover{background:var(--pm)}
+.ch .pb2:active{transform:scale(.98)}
+.ch .pfIn{height:42px;border:1px solid var(--pl);border-radius:10px;background:var(--pm);color:var(--pk);padding:0 12px;font:500 14px "Inter",sans-serif;outline:0;width:100%}
+.ch .pfIn:focus{border-color:var(--ac);box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 22%,transparent)}
+.ch .pfLb{font-size:13px;font-weight:600;color:var(--ps)}
+.ch .pfSw{position:relative;display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--ps);cursor:pointer}
+.ch .pfSw input{position:absolute;opacity:0;width:34px;height:20px;margin:0;cursor:pointer}
+.ch .pfSw i{width:34px;height:20px;border-radius:99px;background:var(--pl);position:relative;transition:background .2s}
+.ch .pfSw i::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0003;transition:translate .2s}
+.ch .pfSw input:checked+i{background:var(--ac)}
+.ch .pfSw input:checked+i::after{translate:14px 0}
+.ch .pfSw input:focus-visible+i{outline:2px solid var(--ac);outline-offset:2px}
+.ch .pfSpin{width:17px;height:17px;border-radius:50%;border:2.2px solid currentColor;border-right-color:transparent;animation:ch-pfSpin .7s linear infinite;flex:none}
+@keyframes ch-pfSpin{to{rotate:360deg}}
+.ch .pfP{height:8px;border-radius:99px;background:var(--pm);overflow:hidden;border:1px solid var(--pl)}
+.ch .pfP i{display:block;height:100%;width:100%;background:var(--ac);transform-origin:0 50%;transform:scaleX(0);transition:transform .25s}
+.ch .stg{display:grid;place-items:center;position:relative}
+.ch .cgBar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.ch .cgMsg{margin:0;min-height:20px;text-align:center;font-size:14px;font-weight:600}
+.ch [data-tilt]{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);transition:transform .35s cubic-bezier(.2,.8,.3,1);transform-style:preserve-3d;will-change:transform}
+.ch [data-tilt].tlt-on{transition:transform .08s linear}
+.ch .pfC[data-tilt]{position:relative;box-shadow:0 1px 0 #ffffff80 inset,0 1px 2px #0f172a14,0 12px 24px -14px #0f172a33,0 40px 60px -40px #0f172a59}
+.ch[data-skin="noche"] .pfC[data-tilt]{box-shadow:0 1px 0 #ffffff12 inset,0 1px 2px #0006,0 12px 24px -14px #000a,0 40px 70px -40px #000}
+.ch .pfC[data-tilt]::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),#ffffff2e,transparent 45%);opacity:0;transition:opacity .3s;mix-blend-mode:soft-light}
+.ch .pfC[data-tilt].tlt-on::after{opacity:1}
+.ch.grain{position:relative}
+.ch.grain::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ch.grain>*{position:relative;z-index:1}
+.ch.pf{background:radial-gradient(120% 80% at 50% -10%,color-mix(in srgb,var(--ac) 9%,transparent),transparent 60%),radial-gradient(var(--pg) 1px,transparent 1.4px) 0 0/18px 18px,var(--p1)}
+.ch .pb{background:linear-gradient(180deg,color-mix(in srgb,var(--ac) 82%,#fff),var(--ac) 55%,var(--ac-d));box-shadow:inset 0 1px 0 #ffffff59,inset 0 -2px 0 #0000001f,0 1px 2px #0f172a33,0 10px 22px -10px var(--ac)}
+.ch .pb2{box-shadow:inset 0 1px 0 #ffffff80,0 1px 2px #0f172a14}
+.ch[data-skin="noche"] .pb2{box-shadow:inset 0 1px 0 #ffffff10,0 1px 2px #0006}
+.ch.cgS{display:grid;grid-template-rows:1fr auto;justify-items:center;padding:10px 16px 18px;color:var(--ink)}
+.ch .cgInfo{display:grid;gap:6px;justify-items:center;text-align:center;position:relative;z-index:2}
+.ch .cgInfo b{font:700 18px "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.ch .cgInfo span{font-size:13px;color:var(--mute);min-height:18px}
+.ch .cgGo{height:40px;padding:0 18px;border:0;border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--ac) 80%,#fff),var(--ac) 55%,var(--ac-d));color:#fff;color:oklch(from var(--ac) clamp(0,(.72 - l)*999,1) 0 0);font:600 14px "Inter",sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff59,inset 0 -2px 0 #0000001f,0 10px 22px -10px var(--ac);margin-top:4px}
+.ch .cgGo:disabled{opacity:.6;cursor:progress}
+.ch .cgGo:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.ch .cgSvg{width:100%;height:100%;max-height:250px;overflow:visible}
+.ch .cgSc{position:relative;width:100%;min-height:0;display:grid;place-items:center}
+.ch .cgSc.c3{align-self:stretch;height:100%;min-height:180px}
+.ch .cgSc.c3.full{margin:-10px -16px 0;width:calc(100% + 32px)}
+.ch .cgSc.c3.full .cg3d{-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.ch .cg3d{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .7s;touch-action:none}
+.ch .cg3d.on{opacity:1}
+.ch .c3::after{content:'';position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;border:2.5px solid color-mix(in oklab,var(--ac) 30%,transparent);border-top-color:var(--ac);animation:ch-c3s .8s linear infinite;pointer-events:none;transition:opacity .4s}
+.ch .c3:has(.cg3d.on)::after{opacity:0;animation:none}
+@keyframes ch-c3s{to{transform:rotate(1turn)}}

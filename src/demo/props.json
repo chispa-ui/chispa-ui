@@ -1120,5 +1120,357 @@
    }
   ],
   "passesHtml": null
+ },
+ "step-progress-ring": {
+  "summary": "Anillo de progreso con pasos: porcentaje y tiempo restante al centro, lista de pasos que se van palomeando y opción de cancelar.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Importando clientes\""
+   },
+   {
+    "name": "file",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"clientes-2026.csv\""
+   },
+   {
+    "name": "steps",
+    "type": "RingStep[]",
+    "optional": true,
+    "doc": "",
+    "default": "STEPS"
+   },
+   {
+    "name": "run",
+    "type": "(report: (p: number) => void, signal: AbortSignal) => Promise<void>",
+    "optional": true,
+    "doc": "Trabajo real: llama `report(p)` (0 a 1). Se aborta con la señal al cancelar. Sin esta prop, simula el avance."
+   },
+   {
+    "name": "onDone",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "onCancel",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ start?: string; cancel?: string; again?: string; another?: string; idle?: string; waiting?: string; calculating?: string; left?: (s: number) => string; cancelled?: string; cancelledMsg?: string; done?: string; doneMsg?: string; aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#2563eb\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "skeleton-to-content": {
+  "summary": "Lista con esqueleto con brillo que se convierte en contenido real con una entrada escalonada; avisa si la red va lenta.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Más vendidos de la semana\""
+   },
+   {
+    "name": "load",
+    "type": "() => Promise<SkeletonItem[]>",
+    "optional": true,
+    "doc": "Carga real. Si no la pasas, simula la red y muestra `items`."
+   },
+   {
+    "name": "items",
+    "type": "SkeletonItem[]",
+    "optional": true,
+    "doc": "",
+    "default": "ITEMS"
+   },
+   {
+    "name": "rows",
+    "type": "number",
+    "optional": true,
+    "doc": "Cuántos renglones de esqueleto mostrar mientras carga.",
+    "default": "3"
+   },
+   {
+    "name": "showSlowToggle",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Muestra el interruptor de «Conexión lenta» para probar.",
+    "default": "true"
+   },
+   {
+    "name": "labels",
+    "type": "{ reload?: string; slow?: string; stillLoading?: string; loadedIn?: (s: string) => string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#0f766e\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "liquid-orb-loader": {
+  "summary": "Orbe de vidrio que se llena de líquido con olas y burbujas; el porcentaje cambia de color donde lo cubre el líquido.",
+  "props": [
+   {
+    "name": "value",
+    "type": "number",
+    "optional": true,
+    "doc": "Avance controlado (0 a 1). Si lo pasas, el orbe sigue tu valor y el botón se oculta."
+   },
+   {
+    "name": "total",
+    "type": "number",
+    "optional": true,
+    "doc": "Total de elementos para el texto «Subiendo n de total».",
+    "default": "1284"
+   },
+   {
+    "name": "run",
+    "type": "(report: (p: number) => void) => Promise<void>",
+    "optional": true,
+    "doc": "Trabajo real al pulsar el botón: llama `report(p)` (0 a 1). Sin esta prop, simula el avance."
+   },
+   {
+    "name": "onDone",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ idle?: (total: string) => string; uploading?: (n: string, total: string) => string; done?: string; start?: string; again?: string; aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#06b6d4\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "decode-text-steps": {
+  "summary": "Pasos de conexión estilo terminal: cada línea se descifra letra por letra, se palomea y avanza la barra.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Conectando con tu banco\""
+   },
+   {
+    "name": "steps",
+    "type": "string[]",
+    "optional": true,
+    "doc": "Pasos que se descifran uno tras otro.",
+    "default": "STEPS"
+   },
+   {
+    "name": "runStep",
+    "type": "(index: number) => Promise<void> | void",
+    "optional": true,
+    "doc": "Trabajo real de cada paso; se espera antes de palomearlo."
+   },
+   {
+    "name": "onDone",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ waiting?: string; start?: string; again?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#22c55e\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"noche\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "autosave-indicator": {
+  "summary": "Editor con indicador de guardado automático: cambios sin guardar, guardando, guardado hace X y cola de cambios sin conexión.",
+  "props": [
+   {
+    "name": "defaultTitle",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Propuesta para Café La Chispa\""
+   },
+   {
+    "name": "defaultBody",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Hola Mariana: te comparto la propuesta del nuevo menú de temporada. Incluye tres bebidas calientes y dos postres.\""
+   },
+   {
+    "name": "onSave",
+    "type": "(doc: AutosaveDoc) => Promise<void> | void",
+    "optional": true,
+    "doc": "Guardado real. Por defecto simula 700 ms."
+   },
+   {
+    "name": "debounce",
+    "type": "number",
+    "optional": true,
+    "doc": "Milisegundos sin escribir antes de guardar.",
+    "default": "1200"
+   },
+   {
+    "name": "offline",
+    "type": "boolean",
+    "optional": true,
+    "doc": "Sin conexión (controlado). Si no lo pasas, se muestra el interruptor para simularlo."
+   },
+   {
+    "name": "labels",
+    "type": "{ saved?: (ago: string) => string; justNow?: string; secsAgo?: (s: number) => string; minsAgo?: (m: number) => string; saving?: string; dirty?: string; offlineIdle?: string; offlinePending?: (n: number) => string; sending?: (n: number) => string; words?: (n: number) => string; simulate?: string; titleAria?: string; bodyAria?: string; }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#2563eb\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }

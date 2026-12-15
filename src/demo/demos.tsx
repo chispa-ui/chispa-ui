@@ -1,6 +1,11 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  AutosaveIndicator,
+  DecodeTextSteps,
+  LiquidOrbLoader,
+  SkeletonToContent,
+  StepProgressRing,
   NeubrutalButton,
   SparklerBorderButton,
   CopyMorphButton,
@@ -141,5 +146,35 @@ export const ENTRIES: Entry[] = [
     desc: "Bordes gruesos, sombra sólida desplazada y stickers. Al presionar, el botón se hunde hasta tapar su sombra y los stickers brincan.",
     tags: ["Startups", "Creadores", "Agencia", "Gen Z"],
     render: (p) => <NeubrutalButton {...p} className="h-[440px]" />,
+  },
+  {
+    id: "step-progress-ring", title: "Anillo de progreso por pasos", family: "pre", accent: "#2563eb", skin: "dia",
+    desc: "Cuando el avance se puede medir, se muestra: un anillo con porcentaje y tiempo restante, junto a la lista de pasos con el que va en curso. Se puede cancelar, y al terminar el número se convierte en palomita. Lo anuncia a lectores de pantalla.",
+    tags: ["Importaciones", "CRM", "Migraciones", "Respaldo"],
+    render: (p) => <StepProgressRing {...p} className="h-[440px]" />,
+  },
+  {
+    id: "skeleton-to-content", title: "Esqueleto que se vuelve contenido", family: "pre", accent: "#0f766e", skin: "dia",
+    desc: "Mientras carga, la lista muestra su forma con un brillo que la recorre; luego cada producto aparece en su lugar, uno tras otro, sin saltos. Si la red está lenta, a los tres segundos avisa que sigue trabajando.",
+    tags: ["Tiendas en línea", "Catálogos", "Noticias", "Paneles"],
+    render: (p) => <SkeletonToContent {...p} className="h-[440px]" />,
+  },
+  {
+    id: "liquid-orb-loader", title: "Orbe de líquido", family: "efx", accent: "#06b6d4", skin: "dia",
+    desc: "Un orbe de vidrio se llena con dos olas que se cruzan y burbujas que suben. El porcentaje cambia de color justo donde lo toca el líquido. Al llegar a 100% el orbe late. El líquido toma el color de tu marca.",
+    tags: ["Almacenamiento", "Sincronización", "Salud", "Bebidas"],
+    render: (p) => <LiquidOrbLoader {...p} className="h-[440px]" />,
+  },
+  {
+    id: "decode-text-steps", title: "Texto que se decodifica", family: "efx", accent: "#22c55e", skin: "noche",
+    desc: "Cada paso aparece como caracteres revueltos que se ordenan letra por letra hasta leerse, con una barra que avanza debajo. Da sensación de seguridad y de trabajo real en conexiones bancarias, cifrado o verificación de identidad.",
+    tags: ["Fintech", "Ciberseguridad", "Verificación de identidad", "Desarrolladores"],
+    render: (p) => <DecodeTextSteps {...p} className="h-[440px]" />,
+  },
+  {
+    id: "autosave-indicator", title: "Guardado automático", family: "prf", accent: "#2563eb", skin: "dia",
+    desc: "El indicador que responde \"¿ya se guardó?\". Mientras escribes dice \"Cambios sin guardar\", guarda al dejar de teclear un momento y luego marca \"Guardado\" con el tiempo que pasó. Sin conexión cuenta los cambios pendientes y los envía al volver.",
+    tags: ["Editores", "Documentos", "Formularios largos", "Notas"],
+    render: (p) => <AutosaveIndicator {...p} className="h-[440px]" />,
   },
 ];
