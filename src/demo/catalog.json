@@ -3679,7 +3679,7 @@
     "Arte interactivo"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rlS"
   },
   {
@@ -3697,7 +3697,7 @@
     "Partículas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "aeS"
   },
   {
@@ -3715,7 +3715,7 @@
     "Lanzamientos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gcS"
   },
   {
@@ -3733,7 +3733,7 @@
     "Colecciones"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "crS"
   },
   {

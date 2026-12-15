@@ -24,7 +24,7 @@
 
 ## Componentes gratis
 
-Ocho componentes: seis de **Archivos y formularios**, dos de cada familia, y dos de **Botones** de la familia Profesionales.
+25 componentes: ocho de **Archivos y formularios**, siete de **Botones**, cinco de **Carga y estados** y cinco de **Navegación y tarjetas** (dock con lupa, pestañas líquidas, bento con reflector, tarjeta holográfica y menú que baraja letras). Todos se prueban en la [documentación](https://chispa-ui.github.io/chispa-ui/). Abajo hay algunos en movimiento.
 
 | | |
 |:---:|:---:|
@@ -141,7 +141,7 @@ import { setSoundEnabled } from "./chispa/lib/sound";
 
 ## Chispa UI Pro
 
-La colección completa de **Archivos y formularios** tiene 49 componentes, entre ellos una caja fuerte con perilla, una maleta que se empaca, un captcha de perro, una tarjeta 3D para pagos, una contraseña de cromo líquido y seis inicios de sesión con escena viva. La colección de **Botones** ya tiene 55, entre ellos un interruptor con cadena, miel que escurre, una paleta de comandos, pagos aprobados en el celular y un sello de lacre. Vienen más colecciones: tarjetas, navegación y tablas.
+La versión Pro ya tiene 176 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34) y **Navegación y tarjetas** (38). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados y un gafete colgante con física de cuerda. Vienen más colecciones: negocio, dashboards y pantallas completas, fondos animados, tablas de datos, notificaciones y landing pages.
 
 La versión Pro abre muy pronto.
 
