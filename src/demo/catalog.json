@@ -2113,7 +2113,7 @@
     "Apps"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "toS"
   },
   {
@@ -2131,7 +2131,7 @@
     "Onboarding"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cbS"
   },
   {
@@ -2149,7 +2149,7 @@
     "Ciencia de datos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gyS"
   },
   {
@@ -2167,7 +2167,7 @@
     "Tiendas en línea"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "coS"
   },
   {
@@ -2185,7 +2185,7 @@
     "Marketplaces"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bxS"
   },
   {
@@ -2203,7 +2203,7 @@
     "Recursos humanos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "scS"
   },
   {
@@ -2221,7 +2221,7 @@
     "Cosmética"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "tbS"
   },
   {
@@ -2239,7 +2239,7 @@
     "Fintech"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ssS"
   },
   {
@@ -2257,7 +2257,7 @@
     "Accesos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "fpS"
   },
   {
@@ -2275,7 +2275,7 @@
     "Marcas divertidas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rnS"
   },
   {
@@ -2293,7 +2293,7 @@
     "Agencias"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "gfS"
   },
   {
@@ -2311,7 +2311,7 @@
     "Oficinas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "nwS"
   },
   {
