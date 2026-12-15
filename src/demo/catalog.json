@@ -3463,7 +3463,7 @@
     "Reproductores"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "lgS"
   },
   {
@@ -3481,7 +3481,7 @@
     "Editorial"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ctS"
   },
   {
@@ -3499,7 +3499,7 @@
     "Mascotas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ajS"
   },
   {
@@ -3517,7 +3517,7 @@
     "Microinteracciones"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "dzS"
   },
   {
@@ -3535,7 +3535,7 @@
     "Héroes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cbS"
   },
   {
@@ -3553,7 +3553,7 @@
     "Descubrimiento"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "abS"
   },
   {
@@ -3571,7 +3571,7 @@
     "Confirmaciones"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "sbS"
   },
   {
@@ -3589,7 +3589,7 @@
     "Marcas divertidas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "jgS"
   },
   {
@@ -3607,7 +3607,7 @@
     "Portadas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ptS"
   },
   {
@@ -3625,7 +3625,7 @@
     "Menús"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "bjS"
   },
   {
@@ -3643,7 +3643,7 @@
     "Editorial"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "rnS"
   },
   {
@@ -3661,7 +3661,7 @@
     "Editorial"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "ifS"
   },
   {

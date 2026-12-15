@@ -1,6 +1,7 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  ScrambleMenu,
   HolographicCard,
   SpotlightBento,
   LiquidTabs,
@@ -204,5 +205,11 @@ export const ENTRIES: Entry[] = [
     desc: "Una credencial con foil holográfico de verdad: el arcoíris, los destellos y el brillo siguen el ángulo de la tarjeta mientras se inclina hacia el cursor, igual que una carta coleccionable. Al hacer clic se voltea con rebote y muestra el reverso. Sin cursor, se balancea sola.",
     tags: ["Membresías", "Premios", "Coleccionables", "Perfiles"],
     render: (p) => <HolographicCard {...p} className="h-[440px]" />,
+  },
+  {
+    id: "scramble-menu", title: "Menú que baraja letras", family: "nav", accent: "#e11d48", skin: "dia",
+    desc: "Un menú editorial en tipografía monoespaciada: al pasar el cursor, cada palabra baraja sus letras con símbolos aleatorios hasta acomodarse, y a la derecha una pila de miniaturas trae al frente la imagen de esa sección con un giro. Inspirado en los menús con letras que se barajan y pilas de miniaturas de Codrops.",
+    tags: ["Portafolios", "Estudios", "Editorial", "Menús"],
+    render: (p) => <ScrambleMenu {...p} className="h-[440px]" />,
   },
 ];

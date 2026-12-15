@@ -25,6 +25,7 @@ export { MagnifyDock, type DockItem, type MagnifyDockProps } from "./components/
 export { LiquidTabs, type LiquidTab, type LiquidTabsProps } from "./components/liquid-tabs/LiquidTabs";
 export { SpotlightBento, type BentoTile, type SpotlightBentoProps } from "./components/spotlight-bento/SpotlightBento";
 export { HolographicCard, type HolographicCardProps } from "./components/holographic-card/HolographicCard";
+export { ScrambleMenu, type ScrambleItem, type ScrambleMenuProps } from "./components/scramble-menu/ScrambleMenu";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

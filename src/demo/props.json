@@ -1761,5 +1761,71 @@
    }
   ],
   "passesHtml": null
+ },
+ "scramble-menu": {
+  "summary": "Menú editorial con letras que se barajan al pasar el cursor y una pila de miniaturas que pone arriba la de la sección señalada.",
+  "props": [
+   {
+    "name": "items",
+    "type": "ScrambleItem[]",
+    "optional": true,
+    "doc": "",
+    "default": "DEFAULT_ITEMS"
+   },
+   {
+    "name": "brand",
+    "type": "ReactNode",
+    "optional": true,
+    "doc": "Pie izquierdo (marca).",
+    "default": "\"Estudio Brillo ©2026\""
+   },
+   {
+    "name": "city",
+    "type": "string | null",
+    "optional": true,
+    "doc": "Ciudad del reloj del pie; null para ocultarlo.",
+    "default": "\"CDMX\""
+   },
+   {
+    "name": "onSelect",
+    "type": "(index: number, item: ScrambleItem) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ current?: (l: string) => string; aria?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#e11d48\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }
