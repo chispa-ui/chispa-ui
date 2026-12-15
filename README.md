@@ -62,10 +62,10 @@ src/components/   copia solo los componentes que vayas a usar
 import "./chispa/styles/chispa.css";
 ```
 
-**3. Carga las tipografías** (Inter, Space Grotesk y JetBrains Mono). En HTML:
+**3. Carga las tipografías.** Todos usan Inter, Space Grotesk y JetBrains Mono; algunos usan además letras de mano o de estilo (Caveat, Playfair Display, Alfa Slab One, Geist…). Con esta línea quedan todas en HTML:
 
 ```html
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&family=Permanent+Marker&family=Yellowtail&family=Alfa+Slab+One&family=VT323&family=Press+Start+2P&family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 ```
 
 **4. Úsalos:**

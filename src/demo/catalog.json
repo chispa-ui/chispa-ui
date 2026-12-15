@@ -3067,7 +3067,7 @@
     "Intranets"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "arS"
   },
   {
@@ -3085,7 +3085,7 @@
     "Despachos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cpS"
   },
   {
@@ -3103,7 +3103,7 @@
     "Eventos"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "poS"
   },
   {
