@@ -3787,7 +3787,7 @@
     "Héroes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "glS"
   },
   {
@@ -3841,7 +3841,7 @@
     "Inmobiliarias"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "caS"
   },
   {
@@ -4039,7 +4039,7 @@
     "SaaS"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "mdS"
   },
   {
@@ -4057,7 +4057,7 @@
     "Operaciones"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "alS"
   },
   {
@@ -4075,7 +4075,7 @@
     "Apps móviles"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "bmS"
   },
   {
@@ -4111,7 +4111,7 @@
     "Presentaciones"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "hsS"
   }
  ]
