@@ -2301,5 +2301,263 @@
    }
   ],
   "passesHtml": null
+ },
+ "aurora-login": {
+  "summary": "Acceso a dos columnas: aurora animada con testimonio, y formulario con etiquetas flotantes, validación del correo, barra de seguridad de la contraseña, botón para mostrarla y un botón que se vuelve cargador y luego palomita antes de la bienvenida.",
+  "props": [
+   {
+    "name": "brand",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Estelar\""
+   },
+   {
+    "name": "quote",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"“Pasamos de hojas de cálculo eternas a cerrar el mes en una tarde.”\""
+   },
+   {
+    "name": "author",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Daniela Ríos · Directora de operaciones\""
+   },
+   {
+    "name": "defaultEmail",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"\""
+   },
+   {
+    "name": "colors",
+    "type": "string[]",
+    "optional": true,
+    "doc": "Colores de la aurora.",
+    "default": "COLORS"
+   },
+   {
+    "name": "onLogin",
+    "type": "(email: string, password: string, remember: boolean) => boolean | Promise<boolean>",
+    "optional": true,
+    "doc": "Valida las credenciales. Devuelve true para entrar; false o un error muestra el mensaje de error."
+   },
+   {
+    "name": "onPasskey",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "onMagicLink",
+    "type": "(email: string) => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "onForgot",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "onLogout",
+    "type": "() => void",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "labels",
+    "type": "{ title?: string; subtitle?: string; passkey?: string; magicLink?: string; or?: string; email?: string; password?: string; show?: string; hide?: string; strength?: [string, string, string, string, string]; strengthHint?: string; badEmail?: string; noPassword?: string; wrong?: string; remember?: string; forgot?: string; submit?: string; checking?: string; welcome?: string; loading?: string; logout?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#7c3aed\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "pricing-page": {
+  "summary": "Tres planes con interruptor mensual o anual: la pastilla se desliza, los precios ruedan al nuevo monto y aparece cuánto ahorras al año. El plan recomendado lleva un borde de degradado que gira. En celular los planes se vuelven un carrusel con anclaje.",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"Un precio justo para cada etapa\""
+   },
+   {
+    "name": "plans",
+    "type": "PricingPlan[]",
+    "optional": true,
+    "doc": "",
+    "default": "PLANS"
+   },
+   {
+    "name": "yearlyDiscount",
+    "type": "number",
+    "optional": true,
+    "doc": "Descuento del pago anual (0.2 = 20 %).",
+    "default": "0.2"
+   },
+   {
+    "name": "currency",
+    "type": "string",
+    "optional": true,
+    "doc": "",
+    "default": "\"MXN\""
+   },
+   {
+    "name": "onChoose",
+    "type": "(plan: PricingPlan, yearly: boolean, price: number) => void | Promise<void>",
+    "optional": true,
+    "doc": ""
+   },
+   {
+    "name": "format",
+    "type": "(n: number) => string",
+    "optional": true,
+    "doc": "",
+    "default": "(n) => money(Math.round(n))"
+   },
+   {
+    "name": "labels",
+    "type": "{ period?: string; monthly?: string; yearly?: string; free?: string; perMonth?: string; save?: (s: string) => string; popular?: string; done?: string }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#6366f1\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
+ },
+ "cohort-retention": {
+  "summary": "Tabla triangular de cohortes: cada celda se pinta según qué tanto regresó esa generación, con tooltip y resaltado de fila y columna. Cambia entre retención e ingresos y abajo trae un calendario de actividad tipo mapa de calor.",
+  "props": [
+   {
+    "name": "cohorts",
+    "type": "Cohort[]",
+    "optional": true,
+    "doc": "",
+    "default": "COHORTS"
+   },
+   {
+    "name": "revenuePerUser",
+    "type": "number",
+    "optional": true,
+    "doc": "Ingreso promedio por usuario activo, para la vista de ingresos.",
+    "default": "38"
+   },
+   {
+    "name": "activity",
+    "type": "number[]",
+    "optional": true,
+    "doc": "Nivel de actividad de 0 a 4 por día, del más antiguo al más reciente (columnas de 7 días).",
+    "default": "ACTIVITY"
+   },
+   {
+    "name": "months",
+    "type": "string[]",
+    "optional": true,
+    "doc": "",
+    "default": "[\"jun\", \"jul\", \"ago\", \"sep\", \"oct\", \"nov\", \"dic\"]"
+   },
+   {
+    "name": "format",
+    "type": "(n: number) => string",
+    "optional": true,
+    "doc": "",
+    "default": "money"
+   },
+   {
+    "name": "labels",
+    "type": "{ retentionTitle?: string; retentionHint?: string; metric?: string; retention?: string; revenue?: string; cohort?: string; week?: (w: number) => string; users?: (n: string) => string; returned?: (p: number) => string; tipCohort?: (c: string, w: number) => string; tipUsers?: (a: string, b: string) => string; activityTitle?: string; activeDays?: (n: string) => string; less?: string; more?: string; days?: string[] }",
+    "optional": true,
+    "doc": "",
+    "default": "{}"
+   },
+   {
+    "name": "accent",
+    "type": "string",
+    "optional": true,
+    "doc": "Color de marca. Se derivan un tono claro y uno oscuro automáticamente.",
+    "default": "\"#16a34a\""
+   },
+   {
+    "name": "skin",
+    "type": "\"dia\" | \"noche\"",
+    "optional": true,
+    "doc": "Versión de día o de noche.",
+    "default": "\"dia\""
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "optional": true,
+    "doc": "Clases extra para el contenedor."
+   },
+   {
+    "name": "style",
+    "type": "CSSProperties",
+    "optional": true,
+    "doc": "Estilos en línea para el contenedor."
+   }
+  ],
+  "passesHtml": null
  }
 }

@@ -1,6 +1,9 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  CohortRetention,
+  PricingPage,
+  AuroraLogin,
   StarRating,
   LoyaltyStampCard,
   VatQuote,
@@ -246,5 +249,23 @@ export const ENTRIES: Entry[] = [
     desc: "Una calificación que se siente bien: cada estrella rebota y suelta destellos al elegirla, la frase cambia según la nota y aparecen etiquetas para dar detalle sin escribir. Funciona con flechas del teclado. Al enviar, la tarjeta da las gracias.",
     tags: ["Reseñas", "Delivery", "Restaurantes", "Servicio al cliente"],
     render: (p) => <StarRating {...p} className="h-[440px]" />,
+  },
+  {
+    id: "aurora-login", title: "Inicio de sesión con aurora", family: "pan", accent: "#7c3aed", skin: "dia",
+    desc: "Pantalla de acceso a dos columnas: una aurora animada con grano de película y testimonio en tipografía serif, y un formulario con etiquetas flotantes, validación del correo, barra de seguridad de la contraseña, botón para mostrarla y un botón que se vuelve cargador y luego palomita antes de la bienvenida. Opciones de llave de acceso y enlace por correo.",
+    tags: ["Autenticación", "SaaS", "Registro", "Formularios"],
+    render: (p) => <AuroraLogin {...p} className="h-[440px]" />,
+  },
+  {
+    id: "pricing-page", title: "Página de precios", family: "pan", accent: "#6366f1", skin: "dia",
+    desc: "Tres planes con interruptor mensual o anual: la pastilla se desliza, los precios ruedan al nuevo monto y aparece cuánto ahorras al año. El plan recomendado lleva un borde de degradado que gira sin parar. En celular los planes se vuelven un carrusel deslizable con anclaje.",
+    tags: ["Precios", "SaaS", "Suscripciones", "Landing pages"],
+    render: (p) => <PricingPage {...p} className="h-[440px]" />,
+  },
+  {
+    id: "cohort-retention", title: "Cohortes y retención", family: "dash", accent: "#16a34a", skin: "dia",
+    desc: "La tabla triangular de cohortes que usan los equipos de producto: cada celda se pinta según qué tanto regresó esa generación de usuarios, con tooltip y resaltado de fila y columna al pasar el cursor. Cambia entre retención e ingresos con transición, y abajo trae un calendario de actividad estilo mapa de calor con las últimas 26 semanas.",
+    tags: ["Producto", "Analítica", "Retención", "Mapas de calor"],
+    render: (p) => <CohortRetention {...p} className="h-[560px]" />,
   },
 ];

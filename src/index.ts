@@ -31,6 +31,9 @@ export { AppointmentBooking, type BookingService, type Booking, type Appointment
 export { VatQuote, type QuoteLine, type QuoteTotals, type VatQuoteProps } from "./components/vat-quote/VatQuote";
 export { LoyaltyStampCard, type LoyaltyStampCardProps } from "./components/loyalty-stamp-card/LoyaltyStampCard";
 export { StarRating, type StarRatingResult, type StarRatingProps } from "./components/star-rating/StarRating";
+export { AuroraLogin, type AuroraLoginProps } from "./components/aurora-login/AuroraLogin";
+export { PricingPage, type PricingPlan, type PricingPageProps } from "./components/pricing-page/PricingPage";
+export { CohortRetention, type Cohort, type CohortRetentionProps } from "./components/cohort-retention/CohortRetention";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";

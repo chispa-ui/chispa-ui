@@ -3751,7 +3751,7 @@
     "Dashboards"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "fiS"
   },
   {
@@ -3769,7 +3769,7 @@
     "Plantillas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "anS"
   },
   {
@@ -3805,7 +3805,7 @@
     "Tiempo real"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "trS"
   },
   {
@@ -3823,7 +3823,7 @@
     "Wearables"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "saS"
   },
   {
@@ -3859,7 +3859,7 @@
     "Formularios"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "loS"
   },
   {
@@ -3877,7 +3877,7 @@
     "Landing pages"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "prS"
   },
   {
@@ -3895,7 +3895,7 @@
     "Productividad"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "kbS"
   },
   {
@@ -3913,7 +3913,7 @@
     "Agendas"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "clS"
   },
   {
@@ -3931,7 +3931,7 @@
     "Asistentes"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "aiS"
   },
   {
@@ -3949,7 +3949,7 @@
     "Multimedia"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "muS"
   },
   {
@@ -3967,7 +3967,7 @@
     "Back office"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pdS"
   },
   {
@@ -3985,7 +3985,7 @@
     "SaaS"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "sjS"
   },
   {
@@ -4003,7 +4003,7 @@
     "Teclado"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "cmS"
   },
   {
@@ -4021,7 +4021,7 @@
     "Planeación"
    ],
    "tier": "pro",
-   "react": false,
+   "react": true,
    "prototypeId": "pnS"
   },
   {
@@ -4093,7 +4093,7 @@
     "Mapas de calor"
    ],
    "tier": "gratis",
-   "react": false,
+   "react": true,
    "prototypeId": "coS"
   },
   {

@@ -1,0 +1,21 @@
+/* Chispa UI · piezas compartidas de dashboards y pantallas (raíz .dsh, ventana .win, teléfono .phone, tooltip .tip) */
+.ch.dsh{--g1:color-mix(in oklab,var(--ink) 6%,transparent);--g2:color-mix(in oklab,var(--ink) 12%,transparent);position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;min-height:var(--dsh-h,560px);font-family:Geist,Inter,sans-serif;color:var(--ink);display:block;padding:0}
+.ch.dsh .num{font-family:Geist,Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ch.dsh .mono{font-family:"Geist Mono",ui-monospace,monospace}
+.ch.dsh .up{color:#16a34a}.ch.dsh .dn{color:#e11d48}
+.ch.dsh[data-skin="noche"] .up{color:#4ade80}.ch.dsh[data-skin="noche"] .dn{color:#fb7185}
+.ch.dsh .chip{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:11px;font:600 11px Geist,Inter,sans-serif;background:var(--g1)}
+.ch.dsh .seg{display:inline-flex;padding:3px;border-radius:10px;background:var(--g1);gap:2px}
+.ch.dsh .seg button{height:26px;padding:0 10px;border-radius:7px;border:0;background:none;color:inherit;opacity:.65;font:600 11.5px Geist,Inter,sans-serif;cursor:pointer}
+.ch.dsh .seg button[aria-pressed="true"]{opacity:1;background:var(--pan,#fff);box-shadow:0 1px 3px #0002}
+.ch.dsh button:focus-visible,.ch.dsh input:focus-visible,.ch.dsh [tabindex]:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.ch.dsh .tip{position:absolute;pointer-events:none;padding:7px 10px;border-radius:10px;background:#0b0d12ee;color:#fff;font:500 11.5px Geist,Inter,sans-serif;white-space:nowrap;box-shadow:0 10px 24px -10px #000a;opacity:0;transition:opacity .15s;z-index:20}
+.ch.dsh .tip.on{opacity:1}
+.ch.dsh .tip b{display:block;font:700 14px Geist,Inter,sans-serif}
+.ch.dsh .win{position:absolute;inset:14px;border-radius:16px;overflow:hidden;background:var(--pan);box-shadow:0 30px 60px -30px #0008,0 0 0 1px var(--g2);display:grid;grid-template-rows:auto 1fr}
+.ch.dsh .win>.bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-bottom:1px solid var(--g1);font:500 11px Geist,Inter,sans-serif;opacity:.85}
+.ch.dsh .win>.bar i{width:10px;height:10px;border-radius:50%;background:var(--g2)}
+.ch.dsh .win>.bar span{margin:0 auto;padding:3px 30px;border-radius:7px;background:var(--g1);font-size:10.5px}
+.ch.dsh .phone{position:relative;width:min(270px,78%);aspect-ratio:9/18.5;border-radius:38px;padding:9px;background:linear-gradient(145deg,#2b2d33,#0c0d10);box-shadow:0 0 0 1.5px #4a4d55,0 40px 60px -30px #000c,inset 0 0 2px #fff4;justify-self:center;align-self:center}
+.ch.dsh .phone>.scr{position:relative;width:100%;height:100%;border-radius:30px;overflow:hidden;background:var(--pan)}
+.ch.dsh .phone>.scr::before{content:"";position:absolute;left:50%;top:8px;width:78px;height:22px;margin-left:-39px;border-radius:12px;background:#000;z-index:30}
