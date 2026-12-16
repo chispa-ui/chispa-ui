@@ -1,0 +1,56 @@
+/* Chispa UI · expandable-table */
+.ch-expandable-table{--ink:#14161c;--pan:#ffffff;--mute:#6a7080;--ln:#ebedf1;--hv:#f7f8fa;background:#f1f2f5;padding:0}
+.ch-expandable-table[data-skin="noche"]{--ink:#e8eaf0;--pan:#101217;--mute:#8990a1;--ln:#20242e;--hv:#161922;background:#08090c}
+.ch-expandable-table .exW{position:absolute;inset:12px;display:grid;grid-template-rows:auto auto 1fr;background:var(--pan);border-radius:16px;box-shadow:0 0 0 1px var(--ln),0 20px 40px -30px #0006;overflow:hidden}
+.ch-expandable-table .exTop{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px}
+.ch-expandable-table .exTop h4{margin:0;font:700 16px Geist,sans-serif;letter-spacing:-.02em}
+.ch-expandable-table .exTop h4 small{display:block;font:400 12px Geist,sans-serif;color:var(--mute);letter-spacing:0;margin-top:2px}
+.ch-expandable-table .exTop .btn{height:32px;font-size:12px}
+.ch-expandable-table .exHd, .ch-expandable-table .exR{display:grid;grid-template-columns:28px minmax(0,2.2fr) minmax(0,1.3fr) 92px minmax(0,1fr) 90px;align-items:center;gap:12px;padding:0 14px}
+.ch-expandable-table .exHd{height:32px;background:var(--hv);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);font:600 11px Geist,sans-serif;color:var(--mute)}
+.ch-expandable-table .exSc{overflow:auto;scrollbar-width:thin}
+.ch-expandable-table .exG{border-bottom:1px solid var(--ln)}
+.ch-expandable-table .exGh{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:8px;height:36px;padding:0 14px;font:600 12px Geist,sans-serif;cursor:pointer;position:sticky;top:0;z-index:2;background:var(--pan)}
+.ch-expandable-table .exGh:hover{background:var(--hv)}
+.ch-expandable-table .exGh svg{width:13px;height:13px;transition:transform .25s}
+.ch-expandable-table .exGh[aria-expanded=false] svg{transform:rotate(-90deg)}
+.ch-expandable-table .exGh i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.ch-expandable-table .exGh span{font:600 10.5px "Geist Mono",monospace;color:var(--mute);background:var(--hv);padding:1px 7px;border-radius:999px}
+.ch-expandable-table .exGb{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s cubic-bezier(.2,.8,.2,1)}
+.ch-expandable-table .exGb.cl{grid-template-rows:0fr}
+.ch-expandable-table .exGb>div{overflow:hidden}
+.ch-expandable-table .exR{min-height:58px;border-top:1px solid var(--ln);cursor:pointer;font:400 13px Geist,sans-serif;transition:background .15s}
+.ch-expandable-table .exR:hover, .ch-expandable-table .exR[aria-expanded=true]{background:var(--hv)}
+.ch-expandable-table .exTg{width:24px;height:24px;border-radius:7px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.ch-expandable-table .exTg svg{width:14px;height:14px;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.ch-expandable-table .exR[aria-expanded=true] .exTg svg{transform:rotate(90deg)}
+.ch-expandable-table .exN{min-width:0}
+.ch-expandable-table .exN b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch-expandable-table .exN small{color:var(--mute);font-size:11.5px}
+.ch-expandable-table .exPr{display:grid;grid-template-columns:1fr 34px;align-items:center;gap:8px;font:600 11.5px "Geist Mono",monospace}
+.ch-expandable-table .exPr div{height:6px;border-radius:3px;background:var(--ln);overflow:hidden}
+.ch-expandable-table .exPr div i{display:block;height:100%;border-radius:3px;background:var(--ac);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ch-expandable-table .exAv{display:flex}
+.ch-expandable-table .exAv i{width:26px;height:26px;border-radius:50%;margin-left:-7px;border:2px solid var(--pan);display:grid;place-items:center;font:700 9.5px Geist,sans-serif;font-style:normal;color:#fff;background:var(--c)}
+.ch-expandable-table .exAv i:first-child{margin-left:0}
+.ch-expandable-table .exDu{font:500 12px Geist,sans-serif}
+.ch-expandable-table .exDu small{display:block;font-size:11px;color:var(--mute)}
+.ch-expandable-table .exDu small.hot{color:#e11d48;font-weight:600}
+.ch-expandable-table .exSp svg{width:90px;height:28px;display:block}
+.ch-expandable-table .exD{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.8,.2,1);background:var(--hv)}
+.ch-expandable-table .exD.on{grid-template-rows:1fr}
+.ch-expandable-table .exD>div{overflow:hidden}
+.ch-expandable-table .exDi{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;padding:6px 14px 16px 54px;opacity:0;transform:translateY(-6px);transition:opacity .3s .1s,transform .35s .1s}
+.ch-expandable-table .exD.on .exDi{opacity:1;transform:none}
+.ch-expandable-table .exDi h5{margin:8px 0;font:600 11px Geist,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.ch-expandable-table .exTk{display:grid;gap:2px}
+.ch-expandable-table .exTk label{display:flex;align-items:center;gap:9px;padding:6px 8px;border-radius:8px;font:500 12.5px Geist,sans-serif;cursor:pointer}
+.ch-expandable-table .exTk label:hover{background:var(--pan)}
+.ch-expandable-table .exTk input{width:16px;height:16px;accent-color:var(--ac);margin:0}
+.ch-expandable-table .exTk input:checked+span{text-decoration:line-through;color:var(--mute)}
+.ch-expandable-table .exAc{list-style:none;margin:0;padding:0;display:grid;gap:10px;border-left:2px solid var(--ln);padding-left:12px}
+.ch-expandable-table .exAc li{position:relative;font:400 12px/1.4 Geist,sans-serif}
+.ch-expandable-table .exAc li::before{content:"";position:absolute;left:-17px;top:4px;width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 3px var(--hv)}
+.ch-expandable-table .exAc small{display:block;color:var(--mute);font-size:11px}
+@container (max-width:600px){.ch-expandable-table .exHd{display:none}.ch-expandable-table .exR{grid-template-columns:24px 1fr auto;padding:10px 12px;row-gap:6px}.ch-expandable-table .exR>.exPr{grid-column:2/4}.ch-expandable-table .exR>.exAv,.ch-expandable-table .exR>.exSp{display:none}.ch-expandable-table .exR>.exDu{grid-column:3;grid-row:1;text-align:right}.ch-expandable-table .exDi{grid-template-columns:1fr;padding-left:14px}}
+

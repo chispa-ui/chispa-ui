@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 227,
+ "total": 247,
  "sections": [
   {
    "slug": "archivos-formularios",
@@ -25,6 +25,10 @@
   {
    "slug": "dashboards-pantallas",
    "name": "Dashboards y pantallas"
+  },
+  {
+   "slug": "heroes-tablas-avisos",
+   "name": "Héroes, tablas, avisos y landings"
   }
  ],
  "components": [
@@ -4113,6 +4117,363 @@
    "tier": "pro",
    "react": true,
    "prototypeId": "hsS"
+  },
+  {
+   "slug": "mesh-gradient-hero",
+   "name": "MeshGradientHero",
+   "title": "Héroe con malla de degradado viva",
+   "description": "Fondo WebGL hecho a mano (sin librerías) con ruido fractal deformado que se arremolina alrededor del cursor, grano de película y viñeta. La paleta sale del color de tu marca o de cuatro preajustes, el titular cambia de palabra letra por letra y hay botón para pausar. Con movimiento reducido se dibuja un solo cuadro.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "hero",
+   "tags": [
+    "WebGL",
+    "Shader",
+    "Hero",
+    "Degradado"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "mlS"
+  },
+  {
+   "slug": "particle-text-hero",
+   "name": "ParticleTextHero",
+   "title": "Héroe de partículas que forman texto",
+   "description": "Lienzo 2D donde miles de partículas leen la forma de una palabra y viajan a su lugar con física de resorte. El cursor las empuja como un imán, un toque las hace explotar y vuelven solas. El visitante puede escribir su propia palabra. La densidad se ajusta al tamaño y la animación se detiene fuera de pantalla.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "hero",
+   "tags": [
+    "Canvas",
+    "Partículas",
+    "Hero",
+    "Interactivo"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "paS"
+  },
+  {
+   "slug": "kinetic-type-hero",
+   "name": "KineticTypeHero",
+   "title": "Héroe de tipografía cinética",
+   "description": "Titular gigante con fuente variable: cada letra sube de peso y se estira según la distancia al cursor (en celular, al arrastrar el dedo, y respira sola si nadie la toca). Marquesinas en contorno y una banda inclinada del color de marca, reloj local y ligas que se descifran letra por letra al pasar el cursor.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "hero",
+   "tags": [
+    "Tipografía",
+    "Fuente variable",
+    "Hero",
+    "Editorial"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "kiS"
+  },
+  {
+   "slug": "spotlight-grid-hero",
+   "name": "SpotlightGridHero",
+   "title": "Héroe con rejilla de puntos y linterna",
+   "description": "Rejilla de puntos en lienzo que se ilumina con el color de marca bajo una linterna que sigue al cursor; cada clic lanza una onda que levanta los puntos a su paso. Comando con botón de copiar, insignia de estado que late y tres métricas con un haz de luz que recorre su borde y números que cuentan en vivo.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "hero",
+   "tags": [
+    "Canvas",
+    "Hero",
+    "Developer"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "rjS"
+  },
+  {
+   "slug": "glass-orb-hero",
+   "name": "GlassOrbHero",
+   "title": "Héroe con orbe de cristal 3D",
+   "description": "Escena Three.js con una esfera que se deforma con ruido orgánico y material físico de cristal tornasol, más esferas de luz que orbitan detrás para que la refracción tenga vida. Se arrastra con inercia, un toque la hace vibrar, el cursor la inclina y puedes cambiarla a cromo o arcilla. Tarjetas flotantes en efecto vidrio que siguen el movimiento.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "hero",
+   "tags": [
+    "Three.js",
+    "3D",
+    "Hero",
+    "Cristal"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "obS"
+  },
+  {
+   "slug": "data-table",
+   "name": "DataTable",
+   "title": "Tabla de datos completa",
+   "description": "Todo lo que una tabla de verdad necesita: búsqueda con resaltado, filtros por estado con conteos, orden por columna, columnas que se ocultan y se ensanchan arrastrando su borde, densidad cómoda o compacta, paginación y exportar a CSV. Al seleccionar filas aparece una barra de acciones en bloque con deshacer. Encabezado y primera columna fijos; en celular cada fila se vuelve tarjeta.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "tab",
+   "tags": [
+    "Tabla",
+    "Datos",
+    "Filtros",
+    "Acciones en bloque"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "tdS"
+  },
+  {
+   "slug": "spreadsheet-table",
+   "name": "SpreadsheetTable",
+   "title": "Hoja editable con fórmulas",
+   "description": "Tabla que se maneja como hoja de cálculo: flechas, Tab y Enter para moverte y editar, escribir directo para reemplazar, Esc para cancelar. Valida números al vuelo con aviso en rojo, recalcula totales e IVA con destello, tiene historial de deshacer y rehacer, copiar y pegar celdas, barra de fórmula con la dirección activa y una barra de presupuesto que se pone roja al pasarte.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "tab",
+   "tags": [
+    "Tabla",
+    "Edición en línea",
+    "Teclado",
+    "Hoja de cálculo"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "hjS"
+  },
+  {
+   "slug": "virtual-log-table",
+   "name": "VirtualLogTable",
+   "title": "Tabla virtualizada de 10,000 filas en vivo",
+   "description": "Solo pinta las filas que se ven, así que diez mil eventos se desplazan a 60 cuadros. Llegan eventos nuevos en vivo con destello (y un aviso de “nuevos” si estás más abajo), se filtran por nivel o texto al instante mostrando cuánto tardó, un histograma resume los últimos minutos y cada fila abre su detalle en JSON coloreado.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "tab",
+   "tags": [
+    "Tabla",
+    "Virtualización",
+    "Tiempo real",
+    "Logs"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "vrS"
+  },
+  {
+   "slug": "expandable-table",
+   "name": "ExpandableTable",
+   "title": "Tabla con filas expandibles y grupos",
+   "description": "Filas agrupadas por estado con encabezados fijos que se pliegan. Cada fila trae avance, equipo en avatares encimados, fecha de entrega con alerta cuando está cerca y una mini gráfica de gasto; al abrirla se despliega con animación su lista de tareas (marcarlas mueve la barra de avance) y una línea de actividad reciente. Botón para expandir todo y manejo completo con teclado.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "tab",
+   "tags": [
+    "Tabla",
+    "Expandible",
+    "Proyectos"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "exS"
+  },
+  {
+   "slug": "live-leaderboard",
+   "name": "LiveLeaderboard",
+   "title": "Tabla de clasificación en vivo",
+   "description": "Ranking que se reordena solo: cada venta nueva suma puntos y las filas se deslizan a su nuevo lugar con animación FLIP, con flechas de cuántos puestos subió o bajó. Podio animado para los tres primeros, rachas, barras proporcionales y tu propia fila fija abajo cuando se sale de la vista. Cambia entre hoy, semana y mes.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "tab",
+   "tags": [
+    "Tabla",
+    "Ranking",
+    "FLIP",
+    "Gamificación"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "clS"
+  },
+  {
+   "slug": "toast-stack",
+   "name": "ToastStack",
+   "title": "Avisos emergentes apilados",
+   "description": "Sistema de toasts al estilo de las mejores apps: los avisos se apilan encogidos y se abren en abanico al pasar el cursor o con el teclado. Tipos de éxito, error, con botón de deshacer, mensajes con avatar y promesas que pasan de cargando a listo. Barra de tiempo que se pausa al leer, arrastrar de lado para descartar y tres posiciones.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "not",
+   "tags": [
+    "Notificaciones",
+    "Toast",
+    "Accesible"
+   ],
+   "tier": "gratis",
+   "react": true,
+   "prototypeId": "toS"
+  },
+  {
+   "slug": "notification-center",
+   "name": "NotificationCenter",
+   "title": "Centro de notificaciones",
+   "description": "Bandeja completa detrás de la campana: pestañas con conteos y subrayado que se desliza, grupos por día, puntos de no leído y avisos que se resuelven ahí mismo (aprobar o rechazar, responder una mención, abrir un archivo). Al pasar el cursor salen acciones para marcar leído, posponer o archivar. Llegan avisos nuevos con la campana sonando y el contador rebotando.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "not",
+   "tags": [
+    "Notificaciones",
+    "Bandeja",
+    "SaaS",
+    "Pestañas"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "cnS"
+  },
+  {
+   "slug": "dynamic-island",
+   "name": "DynamicIsland",
+   "title": "Isla dinámica",
+   "description": "La píldora negra que vive en la parte de arriba del teléfono y se transforma con física de resorte: temporizador, música con ondas y controles, llamada entrante, pago con Face ID que escanea y confirma, repartidor en camino con anillo de progreso y audífonos conectados. Se toca para abrir o cerrar; el contenido aparece con desenfoque mientras cambia de forma.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "not",
+   "tags": [
+    "Notificaciones",
+    "Móvil",
+    "Resorte",
+    "Live Activity"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "isS"
+  },
+  {
+   "slug": "site-notices",
+   "name": "SiteNotices",
+   "title": "Avisos, banners y consentimiento",
+   "description": "Los avisos que vive una página: barra de anuncio con mensajes que rotan y cuenta regresiva, banner de estado del servicio con tres niveles y línea de tiempo del incidente, alertas en línea de información, éxito, advertencia y error que se descartan con animación, aviso de cookies con botones del mismo peso y preferencias por categoría, y una píldora de “versión nueva” que actualiza.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "not",
+   "tags": [
+    "Notificaciones",
+    "Banner",
+    "Cookies",
+    "Estado"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "avS"
+  },
+  {
+   "slug": "live-social-proof",
+   "name": "LiveSocialProof",
+   "title": "Actividad de compra en vivo",
+   "description": "Ficha de producto con señales en vivo que conectas a tus pedidos reales: cuántas personas la están viendo, existencias que bajan con cada compra, cinta de actividad y avisos de “alguien en tu ciudad compró” con verificación. La frecuencia se ajusta o se apaga, y al agregar al carrito el botón confirma con animación. En la demo los datos son simulados.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "not",
+   "tags": [
+    "Notificaciones",
+    "E-commerce",
+    "Prueba social",
+    "Conversión"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "evS"
+  },
+  {
+   "slug": "saas-landing",
+   "name": "SaasLanding",
+   "title": "Landing SaaS completa",
+   "description": "Página de producto lista para publicar, de arriba a abajo: barra de progreso de lectura, menú fijo que se vuelve vidrio al bajar (con menú móvil), héroe con captura de correo y una captura de la app que se endereza al desplazarte, logos en marquesina, rejilla bento con mini animaciones, métricas que cuentan, testimonios, precios mensual o anual, preguntas frecuentes, llamada final y pie de página.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "lan",
+   "tags": [
+    "Landing page",
+    "SaaS",
+    "Bento",
+    "Precios"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "lsS"
+  },
+  {
+   "slug": "app-landing",
+   "name": "AppLanding",
+   "title": "Landing de app móvil con teléfono fijo",
+   "description": "Landing para lanzar una app: héroe con botones de tiendas, calificación y un teléfono flotante; luego una sección de historia donde el teléfono se queda fijo mientras bajas y su pantalla cambia sola con cada paso (meta que se llena, envío de dinero con teclado, tarjeta virtual, recompensas). Cierra con código QR y botones de descarga. En celular el teléfono se encoge arriba.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "lan",
+   "tags": [
+    "Landing page",
+    "App móvil",
+    "Scroll",
+    "Storytelling"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "laS"
+  },
+  {
+   "slug": "local-business-landing",
+   "name": "LocalBusinessLanding",
+   "title": "Landing de negocio local con pedido por WhatsApp",
+   "description": "Así llegará tu pedido. Conecta el número de tu negocio para abrir WhatsApp.</p><footer><button class=\"btn g\" id=\"ltNo\" style=\"background:#fff\">Editar</button><button class=\"btn p ltWa\" id=\"ltOk\">Enviar pedido</button></footer></div></div>\n  </div>\n  <div class=\"ci\"><div class=\"r\"><h3>Landing de negocio local con pedido por WhatsApp</h3><span><span class=\"tier nw\">Nuevo</span> <span class=\"tier pro\">Pro</span></span></div><p>Página para la taquería, la cafetería o la tienda de la esquina: papel picado que se mece, aviso de abierto o cerrado según la hora real de México, menú por pestañas con cantidades, un carrito que aparece abajo y arma el mensaje del pedido para WhatsApp con vista previa, horario con el día de hoy marcado, mapa ilustrado con pin y reseñas en marquesina.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "lan",
+   "tags": [
+    "Landing page",
+    "Negocio local",
+    "WhatsApp",
+    "Menú"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "ltS"
+  },
+  {
+   "slug": "launch-waitlist-landing",
+   "name": "LaunchWaitlistLanding",
+   "title": "Landing de lanzamiento con lista de espera",
+   "description": "Página para un evento o lanzamiento: haz de luz que gira sobre una rejilla, titular con brillo que recorre las letras y cuenta regresiva con dígitos que voltean. Al apartar lugar muestra tu posición en la fila, un enlace para invitar con botón de copiar y una barra de referidos que te sube lugares, con confeti. Agenda con horarios y ponentes.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "lan",
+   "tags": [
+    "Landing page",
+    "Evento",
+    "Lista de espera",
+    "Cuenta regresiva"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "llS"
+  },
+  {
+   "slug": "studio-landing",
+   "name": "StudioLanding",
+   "title": "Landing editorial de estudio creativo",
+   "description": "Portafolio con aire de revista: titular serif gigante que entra línea por línea, cursor propio que crece y dice “Ver” sobre los proyectos, lista de trabajos que al pasar muestra una vista previa flotante que sigue al cursor, servicios en acordeón numerado, marquesina final y correo que se copia con un clic. En pantallas táctiles vuelve el cursor normal.",
+   "section": "heroes-tablas-avisos",
+   "sectionName": "Héroes, tablas, avisos y landings",
+   "kind": "lan",
+   "tags": [
+    "Landing page",
+    "Portafolio",
+    "Editorial",
+    "Cursor"
+   ],
+   "tier": "pro",
+   "react": true,
+   "prototypeId": "lgS"
   }
  ]
 }

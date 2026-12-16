@@ -24,7 +24,7 @@
 
 ## Componentes gratis
 
-33 componentes: ocho de **Archivos y formularios**, siete de **Botones**, cinco de **Carga y estados**, cinco de **Navegación y tarjetas** (dock con lupa, pestañas líquidas, bento con reflector, tarjeta holográfica y menú que baraja letras) cinco de **Negocio** (cartulina de precios de tianguis, agenda de citas, cotizador con IVA, tarjeta de sellos y calificación con estrellas) y tres de **Dashboards y pantallas** (inicio de sesión con aurora, página de precios y cohortes de retención). Todos se prueban en la [documentación](https://chispa-ui.github.io/chispa-ui/). Abajo hay algunos en movimiento.
+36 componentes: ocho de **Archivos y formularios**, siete de **Botones**, cinco de **Carga y estados**, cinco de **Navegación y tarjetas** (dock con lupa, pestañas líquidas, bento con reflector, tarjeta holográfica y menú que baraja letras), cinco de **Negocio** (cartulina de precios de tianguis, agenda de citas, cotizador con IVA, tarjeta de sellos y calificación con estrellas) tres de **Dashboards y pantallas** (inicio de sesión con aurora, página de precios y cohortes de retención) y tres de **Héroes, tablas, avisos y landings** (héroe con rejilla y linterna, tabla con filas expandibles y avisos emergentes apilados). Todos se prueban en la [documentación](https://chispa-ui.github.io/chispa-ui/). Abajo hay algunos en movimiento.
 
 | | |
 |:---:|:---:|
@@ -65,7 +65,7 @@ import "./chispa/styles/chispa.css";
 **3. Carga las tipografías.** Todos usan Inter, Space Grotesk y JetBrains Mono; algunos usan además letras de mano o de estilo (Caveat, Playfair Display, Alfa Slab One, Geist…). Con esta línea quedan todas en HTML:
 
 ```html
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&family=Permanent+Marker&family=Yellowtail&family=Alfa+Slab+One&family=VT323&family=Press+Start+2P&family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&family=Permanent+Marker&family=Yellowtail&family=Alfa+Slab+One&family=VT323&family=Press+Start+2P&family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
 ```
 
 **4. Úsalos:**
@@ -125,6 +125,9 @@ import { SaveButton } from "./chispa/components/save-button/SaveButton";
 | `AuroraLogin` | `onLogin` (devuelve true o false; puede ser promesa), `onPasskey`, `onMagicLink`, `onForgot`, `defaultEmail` |
 | `PricingPage` | `plans`, `yearlyDiscount`, `currency`, `onChoose` |
 | `CohortRetention` | `cohorts`, `revenuePerUser`, `activity`, `months` |
+| `SpotlightGridHero` | `title`, `subtitle`, `command`, `stats`, `live`, `gap` |
+| `ExpandableTable` | `projects`, `groups`, `defaultOpen`, `urgentDays`, `onTaskToggle` |
+| `ToastStack` | `toaster` (o el global `toast`), `position`, `showcase` (con `false` queda fija en la ventana), `max` |
 | `TianguisPriceSign` | `defaultProduct`, `defaultPrice`, `unit`, `colors`, `editable`, `onWrite` |
 
 `onVerify` recibe el código y devuelve `true` o `false` (también puede ser una promesa). Si no lo pasas, el componente funciona en modo demo con un código de prueba visible.
@@ -149,7 +152,7 @@ import { setSoundEnabled } from "./chispa/lib/sound";
 
 ## Chispa UI Pro
 
-La versión Pro tiene 227 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34), **Navegación y tarjetas** (38), **Negocio** (30) y **Dashboards y pantallas** (21). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados, un gafete colgante con física de cuerda, una caja registradora antigua, un trompo al pastor en 3D, un globo de operaciones en vivo y una terminal de trading. Viene una colección más: fondos animados, tablas de datos, notificaciones y landing pages.
+La versión Pro tiene 247 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34), **Navegación y tarjetas** (38), **Negocio** (30), **Dashboards y pantallas** (21) y **Héroes, tablas, avisos y landings** (20). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados, un gafete colgante con física de cuerda, una caja registradora antigua, un trompo al pastor en 3D, un globo de operaciones en vivo y una terminal de trading. La última colección trae un héroe con malla de degradado en WebGL, un orbe de cristal en 3D, una hoja de cálculo editable, una tabla de diez mil filas en vivo, una isla dinámica y cinco landing pages completas.
 
 La versión Pro abre muy pronto.
 

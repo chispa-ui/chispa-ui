@@ -1,6 +1,9 @@
 /** Demos en vivo de los componentes que ya están en React. El sitio de documentación los busca por slug. */
 import { useState, type ReactNode } from "react";
 import {
+  ToastStack,
+  ExpandableTable,
+  SpotlightGridHero,
   CohortRetention,
   PricingPage,
   AuroraLogin,
@@ -267,5 +270,23 @@ export const ENTRIES: Entry[] = [
     desc: "La tabla triangular de cohortes que usan los equipos de producto: cada celda se pinta según qué tanto regresó esa generación de usuarios, con tooltip y resaltado de fila y columna al pasar el cursor. Cambia entre retención e ingresos con transición, y abajo trae un calendario de actividad estilo mapa de calor con las últimas 26 semanas.",
     tags: ["Producto", "Analítica", "Retención", "Mapas de calor"],
     render: (p) => <CohortRetention {...p} className="h-[560px]" />,
+  },
+  {
+    id: "spotlight-grid-hero", title: "Héroe con rejilla de puntos y linterna", family: "hero", accent: "#10b981", skin: "dia",
+    desc: "Rejilla de puntos en lienzo que se ilumina con el color de marca bajo una linterna que sigue al cursor; cada clic lanza una onda que levanta los puntos a su paso. Comando con botón de copiar, insignia de estado que late y tres métricas con un haz de luz que recorre su borde y números que cuentan en vivo.",
+    tags: ["Canvas", "Hero", "Developer"],
+    render: (p) => <SpotlightGridHero {...p} className="h-[540px]" />,
+  },
+  {
+    id: "expandable-table", title: "Tabla con filas expandibles y grupos", family: "tab", accent: "#0ea5e9", skin: "dia",
+    desc: "Filas agrupadas por estado con encabezados fijos que se pliegan. Cada fila trae avance, equipo en avatares encimados, fecha de entrega con alerta cuando está cerca y una mini gráfica de gasto; al abrirla se despliega con animación su lista de tareas (marcarlas mueve la barra de avance) y una línea de actividad reciente. Botón para expandir todo y manejo completo con teclado.",
+    tags: ["Tabla", "Expandible", "Proyectos"],
+    render: (p) => <ExpandableTable {...p} className="h-[640px]" />,
+  },
+  {
+    id: "toast-stack", title: "Avisos emergentes apilados", family: "not", accent: "#111827", skin: "dia",
+    desc: "Sistema de toasts al estilo de las mejores apps: los avisos se apilan encogidos y se abren en abanico al pasar el cursor o con el teclado. Tipos de éxito, error, con botón de deshacer, mensajes con avatar y promesas que pasan de cargando a listo. Barra de tiempo que se pausa al leer, arrastrar de lado para descartar y tres posiciones.",
+    tags: ["Notificaciones", "Toast", "Accesible"],
+    render: (p) => <ToastStack {...p} className="h-[540px]" />,
   },
 ];

@@ -190,7 +190,7 @@ function Home() {
             Componentes con peso, luz y <span className="text-chispa">sonido</span>
           </h1>
           <p className="mt-5 max-w-[60ch] text-lg text-zinc-500 dark:text-zinc-400">
-            {CATALOG.total} componentes animados en {CATALOG.sections.length} secciones: formularios, botones, cargas, negocio, navegación y dashboards. Cada uno trae versión de día y de noche y se pinta con el color de tu marca.
+            {CATALOG.total} componentes animados en {CATALOG.sections.length} secciones: formularios, botones, cargas, negocio, navegación, dashboards, héroes, tablas, avisos y landing pages. Cada uno trae versión de día y de noche y se pinta con el color de tu marca.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href="#/componentes" className="inline-flex min-h-12 items-center rounded-full bg-zinc-900 px-6 font-semibold text-white no-underline dark:bg-white dark:text-zinc-900">Ver los {CATALOG.total} componentes</a>

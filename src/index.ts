@@ -34,6 +34,9 @@ export { StarRating, type StarRatingResult, type StarRatingProps } from "./compo
 export { AuroraLogin, type AuroraLoginProps } from "./components/aurora-login/AuroraLogin";
 export { PricingPage, type PricingPlan, type PricingPageProps } from "./components/pricing-page/PricingPage";
 export { CohortRetention, type Cohort, type CohortRetentionProps } from "./components/cohort-retention/CohortRetention";
+export { SpotlightGridHero, type SpotlightStat, type SpotlightGridHeroProps } from "./components/spotlight-grid-hero/SpotlightGridHero";
+export { ExpandableTable, type ProjectTask, type ProjectActivity, type Project, type ProjectGroup, type ExpandableTableProps } from "./components/expandable-table/ExpandableTable";
+export { ToastStack, toast, createToaster, type ToastStackKind, type ToastStackOptions, type ToastStackItem, type Toaster, type ToastStackProps } from "./components/toast-stack/ToastStack";
 export { setSoundEnabled, isSoundEnabled, onSoundChange, sfx, type SfxName } from "./lib/sound";
 export { burst, type BurstOptions } from "./lib/burst";
 export { createParticles, type ParticlesApi } from "./lib/particles";
