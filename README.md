@@ -149,7 +149,7 @@ import { setSoundEnabled } from "./chispa/lib/sound";
 
 ## Chispa UI Pro
 
-La versión Pro tiene 227 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34), **Navegación y tarjetas** (38), **Negocio** (30) y **Dashboards y pantallas** (21). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados un gafete colgante con física de cuerda, una caja registradora antigua, un trompo al pastor en 3D, un globo de operaciones en vivo y una terminal de trading. Viene una colección más: fondos animados, tablas de datos, notificaciones y landing pages.
+La versión Pro tiene 227 componentes en React: las colecciones completas de **Archivos y formularios** (49), **Botones** (55), **Carga y estados** (34), **Navegación y tarjetas** (38), **Negocio** (30) y **Dashboards y pantallas** (21). Entre ellos hay una caja fuerte con perilla, un interruptor con cadena, un péndulo de Newton en 3D, un archivero de secciones, una vitrina de lujo con acabados, un gafete colgante con física de cuerda, una caja registradora antigua, un trompo al pastor en 3D, un globo de operaciones en vivo y una terminal de trading. Viene una colección más: fondos animados, tablas de datos, notificaciones y landing pages.
 
 La versión Pro abre muy pronto.
 
